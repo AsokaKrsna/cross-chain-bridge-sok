@@ -1,0 +1,306 @@
+Publication_ID,Technique_or_design_name,Defense_category,Focus,Analysis_approach,Target_class_IDs,Target_runtimes,Analysis_scope,Evaluation_evidence,Verification_mechanism,Design_goal,Trust_assumptions,Upgrade_authority_stated,Infrastructure_reliance_stated
+XCL-002,Chen et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-003,Li et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-004,Saad et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-005,Blockchain Security,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-006,Qin et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-007,SoK,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-008,Trusted Execution Environments,Other work,Neither,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-009,ETH Relay,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Light client or SPV; Optimistic (fraud proof),Secure cross-chain verification,Source-chain consensus; One honest watcher,No,No
+XCL-010,Deshpande et al. (2020),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Other property,Source-chain consensus,N/A,N/A
+XCL-011,Zakhary et al. (2020),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Secure cross-chain verification,Committee honesty,No,No
+XCL-012,Thyagarajan et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-013,Putz et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-014,Dai et al. (2020),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Hash-time-locked swap; Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-015,Graf et al. (2020),Analysis technique,Contract-specific,Formal verification,Other,Hyperledger Fabric,"Multiple contracts, single chain",Formal proof,N/A,N/A,N/A,N/A,N/A
+XCL-017,Eizinger et al. (2021),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-018,JugglingSwap,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Secure cross-chain verification,Source-chain consensus,No,No
+XCL-020,Tolmach et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-021,Thibault et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-022,Universal Atomic Swaps,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Secure cross-chain verification,Source-chain consensus,No,No
+XCL-023,Tian et al. (2021),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-026,Haugum et al. (2022),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-027,Herlihy et al. (2021),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Hash-time-locked swap; Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-028,Security Analysis of DeFi,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-029,HyperMaze,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,ZK proof,Other property,Cryptographic setup,N/A,N/A
+XCL-030,Xue et al. (2021),Other bridge contribution,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-031,Krupa et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-032,SoK,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-033,Narayanam et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Secure cross-chain verification,Source-chain consensus,No,No
+XCL-034,TrustCross,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"TEE; Committee, threshold or MPC",Other property,TEE integrity; Committee honesty,N/A,N/A
+XCL-035,TWAP Oracle Attacks,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-036,Tjiam et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-037,Manevich et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Other property,Source-chain consensus,N/A,N/A
+XCL-038,ARC,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty; Off-chain infrastructure,No,Yes
+XCL-039,Bridging Sapling,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Light client or SPV,Other property,Source-chain consensus,N/A,N/A
+XCL-040,Zhang et al. (2021),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap; ZK proof,Other property,Source-chain consensus; Cryptographic setup,N/A,N/A
+XCL-042,Lv et al. (2022),Analysis technique,Bridge-specific,Runtime enforcement,VC-01; VC-02; VC-10; Other,Hyperledger Fabric,Cross-chain,Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-043,Engel et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-044,Putz et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-045,Charoenwong et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-046,Drew Stone (2021),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,ZK proof,Other property,Cryptographic setup,N/A,N/A
+XCL-047,Gravity,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty; Upgrade or admin authority,Yes,No
+XCL-049,Belchior et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Not stated,N/A,N/A
+XCL-050,SoK,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-051,Xie et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,ZK proof; Light client or SPV,Secure cross-chain verification,Source-chain consensus; Cryptographic setup,No,No
+XCL-052,Wang et al. (2023),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-053,Belchior et al. (2022),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-054,Bool Network,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC; TEE",Secure cross-chain verification,Committee honesty; TEE integrity,No,No
+XCL-055,Duan et al. (2023),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-056,Mao et al. (2022),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-057,SoK,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-058,Yin et al. (2023),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-059,Li et al. (2023),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-061,Xscope,Analysis technique,Bridge-specific,Runtime detection,VC-01; VC-07,EVM,Cross-chain,Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-062,Sun et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Hash-time-locked swap; Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-063,Yang et al. (2023),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,ZK proof,Other property,Cryptographic setup,N/A,N/A
+XCL-064,Belchior et al. (2024),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-067,Subhra Mazumdar (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Other property,Source-chain consensus,N/A,N/A
+XCL-068,MP‐HTLC,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Hash-time-locked swap; Committee, threshold or MPC",Secure cross-chain verification,Source-chain consensus; Committee honesty,No,No
+XCL-069,Sweep-UC,Other work,Neither,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-070,Ganguly et al. (2022),Analysis technique,Bridge-specific,Runtime detection,Class-agnostic,Model level,Cross-chain,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-071,PTLC,Other bridge contribution,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-072,PXCrypto,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Other property,Committee honesty,N/A,N/A
+XCL-073,Augusto et al. (2023),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty; Off-chain infrastructure,No,Yes
+XCL-074,Tao et al. (2023),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Secure cross-chain verification,Committee honesty,No,No
+XCL-075,BxTB,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Light client or SPV,Secure cross-chain verification,Source-chain consensus,No,No
+XCL-076,Invited Paper,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Other property,Source-chain consensus,N/A,N/A
+XCL-077,CrossLedger,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-078,Sidhu et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Committee honesty,N/A,N/A
+XCL-079,Lilac,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Other property,Source-chain consensus,N/A,N/A
+XCL-080,AbitBridge,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-081,Li et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Hash-time-locked swap; TEE; Committee, threshold or MPC",Other property,Source-chain consensus; TEE integrity; Committee honesty,N/A,N/A
+XCL-082,CrossTrustchain,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Not stated,N/A,N/A
+XCL-083,Chan et al. (2023),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Other property,Source-chain consensus,N/A,N/A
+XCL-084,Su et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-086,SoK,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-087,Zhao et al. (2023),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-090,SurferMonkey,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,ZK proof,Other property,Cryptographic setup,N/A,N/A
+XCL-091,Belchior et al. (2023),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-092,Harmonia,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,ZK proof; Light client or SPV,Secure cross-chain verification,Source-chain consensus; Cryptographic setup; Upgrade or admin authority,Yes,No
+XCL-093,Echidna,Analysis technique,Contract-specific,Pre-deployment analysis,Class-agnostic,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-094,Kiayias et al. (2020),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Light client or SPV; Optimistic (fraud proof),Secure cross-chain verification,Source-chain consensus; One honest watcher,No,No
+XCL-095,Shadab et al. (2020),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Secure cross-chain verification,Source-chain consensus,No,No
+XCL-096,Hephaestus,Analysis technique,Bridge-specific,Runtime detection,VC-07,EVM; Hyperledger Fabric,Cross-chain,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-097,Liang et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Not stated,N/A,N/A
+XCL-098,Su et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Source-chain consensus,N/A,N/A
+XCL-099,Xiao et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-100,SoK,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-101,An overview on cross-chain,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-102,Jensen et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-103,Iqbal et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-104,Blockchain Oracles,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-105,Han et al. (2023),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-106,Abebe et al. (2021),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-108,Sato et al. (2021),Analysis technique,Contract-specific,Formal verification,VC-04,Tezos (OCaml),Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-109,Li et al. (2024),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-110,Cross-Chain Bridges,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-111,Blockchain Security in Focus,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-114,Xiong et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-116,Bridges Between Islands,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-118,SoK,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-119,Karaduman et al. (2025),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-125,Shengnan Chen (2025),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-130,SmartAxe,Analysis technique,Bridge-specific,Pre-deployment analysis,VC-11; VC-07,EVM,Cross-chain,Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-132,Han et al. (2024),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Not stated,N/A,N/A
+XCL-136,Horizon,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Light client or SPV,Secure cross-chain verification,Source-chain consensus,No,No
+XCL-140,ConneX,Other bridge contribution,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-141,Ding et al. (2023),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Secure cross-chain verification,Committee honesty,No,No
+XCL-147,Cross-Blockchain Technology,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-173,SoK,Other work,Neither,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-175,BridgeShield,Analysis technique,Bridge-specific,Runtime detection,Class-agnostic,EVM,Cross-chain,Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-183,Khan et al. (2023),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Not stated,N/A,N/A
+XCL-190,Muñoz et al. (2023),Other work,Neither,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-195,SoK,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-203,Bhutta et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-235,Homoliak et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-251,Khan et al. (2021),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-268,Merkle trees in blockchain,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-276,Belchior et al. (2021),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-277,Teutsch et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-291,Yan Pang (2020),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-293,Interoperability in Blockchain,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-297,Cross-Channel,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Not stated,N/A,N/A
+XCL-305,Bellavista et al. (2021),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,TEE,Secure cross-chain verification,TEE integrity,No,No
+XCL-311,Singh et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-314,Decentralized Finance,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-315,Blockchain Technology,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-316,Pillai et al. (2020),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Secure cross-chain verification,Source-chain consensus,No,No
+XCL-317,Xu et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-318,appXchain,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Secure cross-chain verification,Not stated,No,No
+XCL-319,Gao et al. (2020),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty; Off-chain infrastructure,No,Yes
+XCL-321,Sonkamble et al. (2021),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Not stated,N/A,N/A
+XCL-322,HCNCT,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Hash-time-locked swap; Committee, threshold or MPC",Secure cross-chain verification,Source-chain consensus; Committee honesty,No,No
+XCL-323,CCIO,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Other property,Committee honesty,N/A,N/A
+XCL-324,Blockchain Interoperability,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-325,Chen et al. (2023),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-327,LayerZero,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty; Off-chain infrastructure,No,Yes
+XCL-332,Revathi et al. (2024),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Not stated,N/A,N/A
+XCL-334,Wang et al. (2020),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-339,Hao et al. (2023),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-340,Alshudukhi et al. (2023),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Other,Other property,Not stated,N/A,N/A
+XCL-343,MAP the Blockchain World,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,ZK proof; Light client or SPV,Secure cross-chain verification,Source-chain consensus; Cryptographic setup,No,No
+XCL-347,Blockchain interoperability,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-349,Cheng et al. (2024),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Hash-time-locked swap,Secure cross-chain verification,Source-chain consensus,No,No
+XCL-351,Wu et al. (2025),Analysis technique,Bridge-specific,Runtime detection,Class-agnostic,EVM,Cross-chain,Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-356,Lin et al. (2024),Analysis technique,Bridge-specific,Runtime detection,VC-01,EVM,"Multiple contracts, single chain",Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-372,XChainWatcher,Analysis technique,Bridge-specific,Runtime detection,VC-01; VC-07,EVM,Cross-chain,Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-392,Hu et al. (2024),Analysis technique,Bridge-specific,Runtime detection; Enabler (data or tracing infrastructure),VC-07; VC-01,EVM,Cross-chain,Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-397,Clifford Halim (2026),Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-410,RAC-Chain,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-411,Wang et al. (2020),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Secure cross-chain verification,Committee honesty,No,No
+XCL-413,Guo et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-415,Lashkari et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-416,Survey,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-418,Kushwaha et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-419,Peng et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-427,Allende et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-434,Testimonium,Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,Light client or SPV; Optimistic (fraud proof),Secure cross-chain verification,Source-chain consensus; One honest watcher,No,No
+XCL-470,Jin et al. (2021),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Other property,Committee honesty,N/A,N/A
+XCL-471,Rožman et al. (2021),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Committee, threshold or MPC",Other property,Committee honesty,N/A,N/A
+XCL-475,Besançon et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-478,Peng et al. (2022),Verification design,Bridge-specific,N/A,N/A,N/A,N/A,N/A,"Hash-time-locked swap; Committee, threshold or MPC",Other property,Committee honesty,N/A,N/A
+XCL-481,Saini et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-482,Fabric-iot,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-483,VerX,Analysis technique,Contract-specific,Formal verification,VC-11,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-485,Zhifeng Guo (2025),Analysis technique,Contract-specific,Formal verification,VC-11,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-486,Smart Contract,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-487,Hamed Taherdoost (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-488,Schiffl et al. (2021),Analysis technique,Contract-specific,Formal verification,VC-11,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-489,Almakhour et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-491,Kamboj et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-493,Wang et al. (2020),Analysis technique,Contract-specific,Formal verification,VC-11,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-495,Qian et al. (2020),Analysis technique,Contract-specific,Pre-deployment analysis,Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-502,Kushwaha et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-506,Sun et al. (2020),Analysis technique,Contract-specific,Formal verification,VC-10; VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-509,GPTScan,Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; VC-09; Other,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-510,John et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-511,Smarter Contracts,Analysis technique,Contract-specific,Pre-deployment analysis,VC-09; VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-512,Al-Azzoni et al. (2024),Analysis technique,Contract-specific,Formal verification,VC-11,DAML,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-519,Gupta et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-520,SODA,Analysis technique,Contract-specific,Runtime detection,VC-11; VC-09; Other,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-521,Eth2Vec,Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-522,Kemmoe et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-525,Gan et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-527,Kannengieser et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-532,ItyFuzz,Analysis technique,Contract-specific,Pre-deployment analysis,Other,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-536,Reiche et al. (2021),Analysis technique,Contract-specific,Formal verification,VC-11,EVM,"Multiple contracts, single chain",Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-537,Wesley et al. (2022),Analysis technique,Contract-specific,Formal verification,VC-10; VC-11,EVM,"Multiple contracts, single chain",Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-546,Zhou et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-547,CBGRU,Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-551,Töberg et al. (2022),Analysis technique,Contract-specific,Formal verification; Pre-deployment analysis,VC-11,EVM,"Multiple contracts, single chain",Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-560,Wu et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-567,Huang et al. (2022),Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-568,PropertyGPT,Analysis technique,Contract-specific,Formal verification,Class-agnostic,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-569,Liu et al. (2021),Analysis technique,Contract-specific,Pre-deployment analysis,Other,EVM; VNT Chain,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-572,Amri et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-573,Aroc,Analysis technique,Contract-specific,Runtime enforcement,VC-09; VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-574,Smart contract languages,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-575,Chen et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-576,Sun et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-577,Chen et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-579,Elysium,Analysis technique,Contract-specific,Runtime enforcement,VC-09; VC-10; VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-580,Meisami et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-583,Vulpen et al. (2024),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-584,Ruaro et al. (2024),Analysis technique,Contract-specific,Pre-deployment analysis,VC-08,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-586,Tomasz Górski (2024),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-588,Fang et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-589,Ebrahimi et al. (2024),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-591,Liu et al. (2024),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-597,Qasse et al. (2024),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-599,Li et al. (2022),Analysis technique,Contract-specific,Formal verification,Class-agnostic,Model level,Single contract,Formal proof,N/A,N/A,N/A,N/A,N/A
+XCL-600,Marchesi et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-603,Aegis,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-605,Capretto et al. (2024),Analysis technique,Contract-specific,Runtime detection,Class-agnostic,EVM,"Multiple contracts, single chain",Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-608,Liu et al. (2025),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-609,Liu et al. (2025),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-612,Lyu et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-613,AEGIS,Analysis technique,Contract-specific,Runtime enforcement; Runtime detection,VC-11; Other,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-619,Sharma et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-621,Specification is Law,Analysis technique,Contract-specific,Formal verification,VC-08,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-623,Eshghie et al. (2023),Analysis technique,Contract-specific,Formal verification,VC-11; Other,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-624,Kim et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-628,Proxion,Analysis technique,Contract-specific,Pre-deployment analysis,VC-08,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-631,Daniel Connelly (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-633,Adjei et al. (2025),Analysis technique,Contract-specific,Pre-deployment analysis,VC-09; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-635,Bridging the gap,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-639,Alsunaidi et al. (2025),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-644,Chen et al. (2020),Analysis technique,Contract-specific,Pre-deployment analysis,VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-645,Mesut Ozdag (2025),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-646,DAppSCAN,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-647,OpenSCV,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-648,ACFIX,Analysis technique,Contract-specific,Pre-deployment analysis,VC-11,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-651,SAILFISH,Analysis technique,Contract-specific,Pre-deployment analysis,Other,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-655,SigVM,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-659,Lin et al. (2024),Analysis technique,Contract-specific,Pre-deployment analysis,Other,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-660,Liu et al. (2023),Analysis technique,Contract-specific,Pre-deployment analysis,VC-09; VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-661,Rameder et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-664,WASAI,Analysis technique,Contract-specific,Pre-deployment analysis,VC-01; VC-11; Other,EOSIO (Wasm),Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-665,Ghosh et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-666,Zhang et al. (2022),Analysis technique,Contract-specific,Pre-deployment analysis,VC-08; VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-667,Shmatko et al. (2023),Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-668,Chen et al. (2024),Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-669,Su et al. (2022),Analysis technique,Contract-specific,Pre-deployment analysis,VC-09; VC-11; Other,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-672,Deng et al. (2023),Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-673,Ivanov et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-674,SPCBIG-EC,Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-676,Jiao et al. (2020),Analysis technique,Contract-specific,Formal verification,Class-agnostic,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-677,Colin et al. (2024),Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-678,Sun et al. (2021),Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-679,Liu et al. (2023),Analysis technique,Contract-specific,Runtime enforcement; Pre-deployment analysis,VC-09; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-680,Wu et al. (2023),Analysis technique,Contract-specific,Pre-deployment analysis,VC-09; VC-10; VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-683,Vivar et al. (2021),Analysis technique,Contract-specific,Pre-deployment analysis; Runtime detection,VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-685,Hu et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-691,Yang et al. (2023),Analysis technique,Contract-specific,Pre-deployment analysis,VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-692,Chaliasos et al. (2024),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-694,SmartGift,Analysis technique,Contract-specific,Pre-deployment analysis,Class-agnostic,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-697,Shah et al. (2023),Analysis technique,Contract-specific,Pre-deployment analysis,Class-agnostic,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-700,VulHunter,Analysis technique,Contract-specific,Pre-deployment analysis,VC-08; VC-10; VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-702,sGuard+,Analysis technique,Contract-specific,Runtime enforcement; Pre-deployment analysis,VC-09; VC-10; VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-703,Qian et al. (2022),Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-704,Moez Krichen (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-705,Alkhalifah et al. (2021),Analysis technique,Contract-specific,Runtime enforcement,Other,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-709,Hossain et al. (2025),Analysis technique,Contract-specific,Pre-deployment analysis,VC-09; VC-10; Other,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-710,HGAT,Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-711,Smart-LLaMA-DPO,Analysis technique,Contract-specific,Pre-deployment analysis,VC-09; VC-10; Other,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-713,Mollajafari et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-717,PrettySmart,Analysis technique,Contract-specific,Pre-deployment analysis,VC-09; VC-11,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-719,Sun et al. (2021),Analysis technique,Contract-specific,Runtime enforcement,VC-09,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-722,Changjin Zhang (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-727,Guo et al. (2023),Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-729,Azimi et al. (2025),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-746,Do not rug on me,Analysis technique,Contract-specific,Runtime detection,Other,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-754,Zhu et al. (2022),Analysis technique,Contract-specific,Pre-deployment analysis,Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-783,Poster,Analysis technique,Contract-specific,Runtime detection; Runtime enforcement,Class-agnostic,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-785,Haouari et al. (2024),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-787,Chen et al. (2025),Analysis technique,Contract-specific,Runtime detection,Other,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-788,SolGen,Analysis technique,Contract-specific,Pre-deployment analysis,Other,EVM,Single contract,Synthetic or benchmark code,N/A,N/A,N/A,N/A,N/A
+XCL-793,Alhaidari et al. (2024),Analysis technique,Contract-specific,Runtime detection; Runtime enforcement,VC-08; VC-09; Other,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-798,Chen et al. (2022),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-807,Fernández‐Caramés et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-811,Scaling Blockchains,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-851,Kolb et al. (2020),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-861,Qian et al. (2023),Analysis technique,Contract-specific,Pre-deployment analysis,VC-09; VC-10; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-864,Jiao et al. (2024),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-868,TxT,Analysis technique,Contract-specific,Runtime detection,Class-agnostic,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-869,Fuzz on the Beach,Analysis technique,Contract-specific,Pre-deployment analysis,VC-03; VC-09; VC-10; VC-11,SVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-872,Kiani et al. (2024),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-875,EOSAFE,Analysis technique,Contract-specific,Pre-deployment analysis,VC-01; VC-11; Other,EOSIO (Wasm),Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-889,Olivieri et al. (2025),Analysis technique,Contract-specific,Pre-deployment analysis,VC-09,Hyperledger Fabric,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-894,SoK,Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-895,Zaazaa et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-903,Zaazaa et al. (2023),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-913,DLVA,Analysis technique,Contract-specific,Pre-deployment analysis,VC-10; VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-917,EF/CF,Analysis technique,Contract-specific,Pre-deployment analysis,VC-11; Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-923,Chen et al. (2024),Analysis technique,Contract-specific,Runtime enforcement,VC-11; VC-10; Other,EVM,"Multiple contracts, single chain",Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-928,Ziqi Tang (2024),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-936,Qin et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-938,Know Your Transactions,Analysis technique,Contract-specific,Runtime detection; Enabler (data or tracing infrastructure),Class-agnostic,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-939,DeFiScanner,Analysis technique,Contract-specific,Runtime detection,Class-agnostic,EVM,"Multiple contracts, single chain",Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-940,Liu et al. (2021),Other work,Contract-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-941,Stop Pulling my Rug,Analysis technique,Contract-specific,Pre-deployment analysis,Other,EVM,Single contract,Real non-bridge code,N/A,N/A,N/A,N/A,N/A
+XCL-942,SoK,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-943,Hedge Funds on a Swamp,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+XCL-944,Count of Monte Crypto,Analysis technique,Bridge-specific,Runtime detection; Runtime enforcement,VC-07,EVM,Cross-chain,Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-945,BridgeFuzz,Analysis technique,Bridge-specific,Pre-deployment analysis,VC-01; VC-07; VC-09; Other,EVM,Cross-chain,Real bridge code or attacks,N/A,N/A,N/A,N/A,N/A
+XCL-947,SoK,Other work,Bridge-specific,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A

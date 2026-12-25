@@ -1,0 +1,18 @@
+Dataset,Step,Method,Input_count,Input_unit,Output_count,Output_unit,Removed_count,Period_start,Period_end
+Attacks and disclosures,Collection: DeFiLlama Hacks Dataset,Automated collection from the feed,,N/A,956,Report,,2021,2026-08-22
+Attacks and disclosures,Collection: Rekt News Leaderboard,Automated collection from the feed,,N/A,312,Report,,2021,2026-08-22
+Attacks and disclosures,Collection: SlowMist Hacked (Bridge Category),Automated collection from the feed,,N/A,19,Report,,2021,2026-08-22
+Attacks and disclosures,Collection: Immunefi Bug Bounty Reviews,Automated collection from the feed,,N/A,6,Report,,2021,2026-08-22
+Attacks and disclosures,Collection: Web search,Automated web search,,N/A,10,Report,,2021,2026-08-22
+Attacks and disclosures,LLM screen,"GPT-5.3, Claude Opus 4.6 and Gemini 3.1 Pro classified each report independently; a report was excluded only when all three classified it as out of scope.",1303,Report,235,Report,1068,N/A,N/A
+Attacks and disclosures,Duplicate removal and split,Reports of the same event were merged; one report that described two attacks was split into two events.,235,Report,217,Event,19,N/A,N/A
+Attacks and disclosures,Preliminary manual screening,"Events that were out of scope, and one operational failure without an attack, were removed.",217,Event,184,Candidate event,33,N/A,N/A
+Attacks and disclosures,Targeted search,"Searches of security advisories, post-mortems, bug-bounty reports and primary sources.",,N/A,69,Candidate event,,2021,2026-08-22
+Attacks and disclosures,Admission,"Scope test, threat-enabler test and stage test; at least two independent sources per admitted record.",253,Candidate event,107,Admitted record,146,N/A,N/A
+Defense census,OpenAlex search: Bridge-security query,"At most 100 results for each of 5 queries: ""cross-chain bridge security""; ""blockchain bridge vulnerability""; ""cross-chain interoperability protocol security""; ""cross-chain bridge attack""; ""blockchain relay verification""",,N/A,372,Publication record,,2020-01-01,2026-06-30
+Defense census,OpenAlex search: Smart-contract security query,"At most 100 results for each of 6 queries: ""smart contract access control verification""; ""smart contract proxy upgrade safety""; ""smart contract initialization vulnerability""; ""token approval allowance vulnerability""; ""blockchain event log verification""; ""smart contract patch propagation deployment""",,N/A,455,Publication record,,2020-01-01,2026-06-30
+Defense census,Reference lists of prior studies,"References of earlier bridge-security studies: SoK: Security and Privacy of Blockchain Interoperability; Cross-Chain Bridges: Attack Taxonomy, Defenses, and Open Problems; Safeguarding Blockchain Ecosystem; SoK: A Review of Cross-Chain Bridge Hacks; Hedge Funds on a Swamp; Security Threats Interoperability blockchain",,N/A,114,Publication record,,N/A,N/A
+Defense census,Citation snowballing,"One round of citations from 8 seed works, together with works identified later.",,N/A,6,Publication record,,N/A,N/A
+Defense census,Keyword pre-screen,"Records with an off-domain term and no blockchain, contract or security term were removed.",947,Publication record,916,Publication record,31,N/A,N/A
+Defense census,Title and abstract screening,Two reviewers screened each record independently by title and abstract; a work was included when it offers a contribution that a bridge could use.,916,Publication record,305,Included work,611,N/A,N/A
+Defense census,Contribution classification,"Each included work was classified as an analysis technique, a verification design, another bridge contribution, or other work.",305,Included work,166,Defense work,139,N/A,N/A

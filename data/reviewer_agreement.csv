@@ -1,0 +1,791 @@
+Task,Record_ID,Field,Reviewer1_value,Reviewer2_value,Final_value,Decision_rationale
+Attack labels,EXP-001,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-001,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-001,Affected_component,Off-chain relayer,Deposit contract or observer,Off-chain relayer,"The off-chain relayer/observer misread the crafted ERC-20 token as native ETH, so the flaw sits in the off-chain relayer."
+Attack labels,EXP-001,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-001,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-001,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-002,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-002,Vulnerability_class_ID,VC-06,VC-03,VC-03,"Nonce reuse in MPC signing is a signing-protocol implementation flaw, which fits VC-03 rather than VC-06."
+Attack labels,EXP-002,Affected_component,Cryptographic primitive,Signature or threshold verification,Signature or threshold verification,"The nonce reuse occurred in the MPC signing logic, so the affected component is signature or threshold verification."
+Attack labels,EXP-002,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-002,CVSS_attack_complexity,High,High,High,N/A
+Attack labels,EXP-002,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,EXP-003,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-003,Vulnerability_class_ID,VC-03,VC-03,VC-03,N/A
+Attack labels,EXP-003,Affected_component,Signature or threshold verification,Signature or threshold verification,Signature or threshold verification,N/A
+Attack labels,EXP-003,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-003,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-003,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-004,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-004,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-004,Affected_component,Off-chain relayer,Deposit contract or observer,Off-chain relayer,"Bifrost (the off-chain relayer) read msg.value on a zero-amount router call, placing the flaw in the off-chain relayer."
+Attack labels,EXP-004,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-004,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-004,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-005,Transaction_stage,Observation,Execution,Observation,"The observer accepted a forged deposit event from an untrusted contract, defeating the observation check."
+Attack labels,EXP-005,Vulnerability_class_ID,VC-01,VC-10,VC-01,Accepting a fake deposit event from an untrusted contract is deposit and event spoofing (VC-01).
+Attack labels,EXP-005,Affected_component,Deposit contract or observer,Accounting logic,Deposit contract or observer,"The false event was accepted by the deposit observer logic, not accounting logic."
+Attack labels,EXP-005,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-005,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-005,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-006,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-006,Vulnerability_class_ID,VC-11,VC-11,VC-11,N/A
+Attack labels,EXP-006,Affected_component,Signature or threshold verification,Signature or threshold verification,Signature or threshold verification,N/A
+Attack labels,EXP-006,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-006,CVSS_attack_complexity,High,High,High,N/A
+Attack labels,EXP-006,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-007,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-007,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-007,Affected_component,Off-chain relayer,Off-chain relayer,Off-chain relayer,N/A
+Attack labels,EXP-007,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-007,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-007,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-008,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-008,Vulnerability_class_ID,VC-10,VC-10,VC-10,N/A
+Attack labels,EXP-008,Affected_component,Accounting logic,Accounting logic,Accounting logic,N/A
+Attack labels,EXP-008,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-008,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-008,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-009,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-009,Vulnerability_class_ID,VC-10,VC-10,VC-10,N/A
+Attack labels,EXP-009,Affected_component,Accounting logic,Accounting logic,Accounting logic,N/A
+Attack labels,EXP-009,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-009,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-009,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-011,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-011,Vulnerability_class_ID,VC-09,VC-09,VC-09,N/A
+Attack labels,EXP-011,Affected_component,Approval and external-call handling,Approval and external-call handling,Approval and external-call handling,N/A
+Attack labels,EXP-011,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-011,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-011,CVSS_attack_requirements,None,Present,None,N/A
+Attack labels,EXP-012,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-012,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-012,Affected_component,Deposit contract or observer,Deposit contract or observer,Deposit contract or observer,N/A
+Attack labels,EXP-012,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-012,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-012,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-013,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-013,Vulnerability_class_ID,VC-03,VC-03,VC-03,N/A
+Attack labels,EXP-013,Affected_component,Signature or threshold verification,Signature or threshold verification,Signature or threshold verification,N/A
+Attack labels,EXP-013,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-013,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-013,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-014,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-014,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-014,Affected_component,Deposit contract or observer,Deposit contract or observer,Deposit contract or observer,N/A
+Attack labels,EXP-014,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-014,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-014,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-015,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-015,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-015,Affected_component,Off-chain relayer,Off-chain relayer,Off-chain relayer,N/A
+Attack labels,EXP-015,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-015,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-015,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-016,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-016,Vulnerability_class_ID,VC-08,VC-04,VC-08,"The zero trusted root was introduced by a routine upgrade initializer, so VC-08 takes precedence over VC-04."
+Attack labels,EXP-016,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,EXP-016,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-016,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-016,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-017,Transaction_stage,Attestation,Execution,Attestation,Replaying an Ethereum transfer on EthereumPoW defeated cross-chain domain checks at attestation.
+Attack labels,EXP-017,Vulnerability_class_ID,VC-02,VC-02,VC-02,N/A
+Attack labels,EXP-017,Affected_component,Message attestation,Mint or release contract,Message attestation,The hardcoded chain ID sat in the message attestation check rather than the release contract.
+Attack labels,EXP-017,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-017,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-017,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,EXP-018,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-018,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,EXP-018,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,EXP-018,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-018,CVSS_attack_complexity,Low,High,Low,N/A
+Attack labels,EXP-018,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-020,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-020,Vulnerability_class_ID,VC-09,VC-09,VC-09,N/A
+Attack labels,EXP-020,Affected_component,Approval and external-call handling,Approval and external-call handling,Approval and external-call handling,N/A
+Attack labels,EXP-020,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-020,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-020,CVSS_attack_requirements,None,Present,None,N/A
+Attack labels,EXP-021,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-021,Vulnerability_class_ID,VC-10,VC-10,VC-10,N/A
+Attack labels,EXP-021,Affected_component,Accounting logic,Accounting logic,Accounting logic,N/A
+Attack labels,EXP-021,CVSS_privileges_required,Low,None,Low,N/A
+Attack labels,EXP-021,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-021,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-022,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-022,Vulnerability_class_ID,VC-08,VC-08,VC-08,N/A
+Attack labels,EXP-022,Affected_component,Upgrade management,Upgrade management,Upgrade management,N/A
+Attack labels,EXP-022,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-022,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-022,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-023,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-023,Vulnerability_class_ID,VC-08,VC-11,VC-11,"listToken() lacked access control and let any caller claim token ownership, fitting VC-11 rather than VC-08."
+Attack labels,EXP-023,Affected_component,Mint or release contract,Approval and external-call handling,Mint or release contract,The unprotected listToken() and withdrawal owner check sit in the mint or release contract.
+Attack labels,EXP-023,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-023,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-023,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-024,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-024,Vulnerability_class_ID,VC-07,VC-07,VC-07,N/A
+Attack labels,EXP-024,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,EXP-024,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-024,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-024,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-025,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-025,Vulnerability_class_ID,VC-08,VC-08,VC-08,N/A
+Attack labels,EXP-025,Affected_component,Upgrade management,Upgrade management,Upgrade management,N/A
+Attack labels,EXP-025,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-025,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-025,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-026,Transaction_stage,Attestation,Execution,Attestation,"Leaving operator weight at zero reduced the withdrawal vote threshold to zero, defeating attestation."
+Attack labels,EXP-026,Vulnerability_class_ID,VC-08,VC-08,VC-08,N/A
+Attack labels,EXP-026,Affected_component,Signature or threshold verification,Upgrade management,Signature or threshold verification,"The missing initializer zeroed the threshold-verification weight, so the affected component is signature or threshold verification."
+Attack labels,EXP-026,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-026,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-026,CVSS_attack_requirements,None,Present,None,N/A
+Attack labels,EXP-027,Transaction_stage,Attestation,Execution,Attestation,"The flaw in message verification allowed whitelisting an attacker contract, defeating the attestation check."
+Attack labels,EXP-027,Vulnerability_class_ID,VC-11,VC-11,VC-11,N/A
+Attack labels,EXP-027,Affected_component,Message attestation,Mint or release contract,Message attestation,The logic error sat in message attestation rather than the mint or release contract.
+Attack labels,EXP-027,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-027,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-027,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-028,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-028,Vulnerability_class_ID,VC-07,VC-07,VC-07,N/A
+Attack labels,EXP-028,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,EXP-028,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-028,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-028,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-029,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-029,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-029,Affected_component,Deposit contract or observer,Deposit contract or observer,Deposit contract or observer,N/A
+Attack labels,EXP-029,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-029,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-029,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-030,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-030,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,EXP-030,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,EXP-030,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-030,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-030,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,EXP-031,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-031,Vulnerability_class_ID,VC-03,VC-03,VC-03,N/A
+Attack labels,EXP-031,Affected_component,Signature or threshold verification,Signature or threshold verification,Signature or threshold verification,N/A
+Attack labels,EXP-031,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-031,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-031,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-033,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-033,Vulnerability_class_ID,VC-09,VC-09,VC-09,N/A
+Attack labels,EXP-033,Affected_component,Approval and external-call handling,Approval and external-call handling,Approval and external-call handling,N/A
+Attack labels,EXP-033,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-033,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-033,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-034,Transaction_stage,Attestation,Execution,Attestation,"Public expressExecute() bypassed gateway validation, defeating attestation."
+Attack labels,EXP-034,Vulnerability_class_ID,VC-11,VC-11,VC-11,N/A
+Attack labels,EXP-034,Affected_component,Message attestation,Mint or release contract,Message attestation,The bypassed gateway validation sits in message attestation.
+Attack labels,EXP-034,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-034,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-034,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-036,Transaction_stage,Attestation,Execution,Execution,"hop() multiplied transfer approvals during destination payout, so the defeated check is at execution."
+Attack labels,EXP-036,Vulnerability_class_ID,VC-02,VC-10,VC-02,Reusing one deposit to generate repeated transfer approvals fits VC-02 rather than VC-10.
+Attack labels,EXP-036,Affected_component,Mint or release contract,Accounting logic,Mint or release contract,"The hop() function released locked funds against multiplied approvals, so the flaw sits in the mint and release logic."
+Attack labels,EXP-036,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-036,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-036,CVSS_attack_requirements,Present,None,Present,N/A
+Attack labels,EXP-038,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-038,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,EXP-038,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,EXP-038,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-038,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-038,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-039,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-039,Vulnerability_class_ID,VC-09,VC-09,VC-09,N/A
+Attack labels,EXP-039,Affected_component,Approval and external-call handling,Approval and external-call handling,Approval and external-call handling,N/A
+Attack labels,EXP-039,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-039,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-039,CVSS_attack_requirements,None,Present,None,N/A
+Attack labels,EXP-040,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-040,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-040,Affected_component,Off-chain relayer,Off-chain relayer,Off-chain relayer,N/A
+Attack labels,EXP-040,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-040,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-040,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-041,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-041,Vulnerability_class_ID,VC-03,VC-03,VC-03,N/A
+Attack labels,EXP-041,Affected_component,Signature or threshold verification,Signature or threshold verification,Signature or threshold verification,N/A
+Attack labels,EXP-041,CVSS_privileges_required,Low,Low,Low,N/A
+Attack labels,EXP-041,CVSS_attack_complexity,High,High,High,N/A
+Attack labels,EXP-041,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,EXP-042,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-042,Vulnerability_class_ID,VC-07,VC-07,VC-07,N/A
+Attack labels,EXP-042,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,EXP-042,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-042,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-042,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-043,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-043,Vulnerability_class_ID,VC-06,VC-06,VC-06,N/A
+Attack labels,EXP-043,Affected_component,Cryptographic primitive,Cryptographic primitive,Cryptographic primitive,N/A
+Attack labels,EXP-043,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-043,CVSS_attack_complexity,High,High,High,N/A
+Attack labels,EXP-043,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,EXP-044,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-044,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-044,Affected_component,Off-chain relayer,Off-chain relayer,Off-chain relayer,N/A
+Attack labels,EXP-044,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-044,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-044,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-045,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-045,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-045,Affected_component,Deposit contract or observer,Deposit contract or observer,Deposit contract or observer,N/A
+Attack labels,EXP-045,CVSS_privileges_required,Low,Low,Low,N/A
+Attack labels,EXP-045,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-045,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-046,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-046,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,EXP-046,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,EXP-046,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-046,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-046,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-047,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-047,Vulnerability_class_ID,VC-07,VC-02,VC-07,"Removing IBC channel checks allowed unbacked mints without a matching source lock, fitting VC-07 rather than VC-02."
+Attack labels,EXP-047,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,EXP-047,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-047,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-047,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-048,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-048,Vulnerability_class_ID,VC-07,VC-07,VC-07,N/A
+Attack labels,EXP-048,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,EXP-048,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-048,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-048,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-049,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-049,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,EXP-049,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,EXP-049,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-049,CVSS_attack_complexity,Low,High,Low,N/A
+Attack labels,EXP-049,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,EXP-050,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-050,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-050,Affected_component,Off-chain relayer,Off-chain relayer,Off-chain relayer,N/A
+Attack labels,EXP-050,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-050,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-050,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-051,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-051,Vulnerability_class_ID,VC-10,VC-10,VC-10,N/A
+Attack labels,EXP-051,Affected_component,Accounting logic,Accounting logic,Accounting logic,N/A
+Attack labels,EXP-051,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-051,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-051,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-052,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,EXP-052,Vulnerability_class_ID,VC-06,VC-06,VC-06,N/A
+Attack labels,EXP-052,Affected_component,Cryptographic primitive,Cryptographic primitive,Cryptographic primitive,N/A
+Attack labels,EXP-052,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-052,CVSS_attack_complexity,High,High,High,N/A
+Attack labels,EXP-052,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,EXP-053,Transaction_stage,Execution,Attestation,Execution,"Payouts were released without matching locked source-chain value, defeating execution."
+Attack labels,EXP-053,Vulnerability_class_ID,VC-07,VC-04,VC-07,Releasing funds without checking source-chain value fits VC-07 rather than VC-04.
+Attack labels,EXP-053,Affected_component,Mint or release contract,Proof verification,Mint or release contract,The missing value check sat in the mint or release contract.
+Attack labels,EXP-053,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-053,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-053,CVSS_attack_requirements,None,Present,None,N/A
+Attack labels,EXP-054,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-054,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-054,Affected_component,Off-chain relayer,Off-chain relayer,Off-chain relayer,N/A
+Attack labels,EXP-054,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-054,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-054,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-055,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-055,Vulnerability_class_ID,VC-10,VC-10,VC-10,N/A
+Attack labels,EXP-055,Affected_component,Accounting logic,Accounting logic,Accounting logic,N/A
+Attack labels,EXP-055,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-055,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-055,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-001,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,DSC-001,Vulnerability_class_ID,VC-02,VC-02,VC-02,N/A
+Attack labels,DSC-001,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,DSC-001,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-001,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-001,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,DSC-002,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,DSC-002,Vulnerability_class_ID,VC-03,VC-03,VC-03,N/A
+Attack labels,DSC-002,Affected_component,Signature or threshold verification,Signature or threshold verification,Signature or threshold verification,N/A
+Attack labels,DSC-002,CVSS_privileges_required,Low,Low,Low,N/A
+Attack labels,DSC-002,CVSS_attack_complexity,High,High,High,N/A
+Attack labels,DSC-002,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,DSC-003,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,DSC-003,Vulnerability_class_ID,VC-08,VC-08,VC-08,N/A
+Attack labels,DSC-003,Affected_component,Upgrade management,Upgrade management,Upgrade management,N/A
+Attack labels,DSC-003,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-003,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-003,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-004,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,DSC-004,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,DSC-004,Affected_component,Deposit contract or observer,Deposit contract or observer,Deposit contract or observer,N/A
+Attack labels,DSC-004,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-004,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-004,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-005,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,DSC-005,Vulnerability_class_ID,VC-10,VC-09,VC-10,"Unchecked recipient and relayer fee fields corrupted fee calculation, fitting VC-10 rather than VC-09."
+Attack labels,DSC-005,Affected_component,Accounting logic,Approval and external-call handling,Accounting logic,The flaw lies in fee accounting logic rather than external-call handling.
+Attack labels,DSC-005,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-005,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-005,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-006,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,DSC-006,Vulnerability_class_ID,VC-08,VC-08,VC-08,N/A
+Attack labels,DSC-006,Affected_component,Upgrade management,Upgrade management,Upgrade management,N/A
+Attack labels,DSC-006,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-006,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-006,CVSS_attack_requirements,None,Present,None,N/A
+Attack labels,DSC-007,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,DSC-007,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,DSC-007,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,DSC-007,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-007,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-007,CVSS_attack_requirements,None,Present,None,N/A
+Attack labels,DSC-008,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,DSC-008,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,DSC-008,Affected_component,Deposit contract or observer,Deposit contract or observer,Deposit contract or observer,N/A
+Attack labels,DSC-008,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-008,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-008,CVSS_attack_requirements,None,Present,None,N/A
+Attack labels,DSC-009,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,DSC-009,Vulnerability_class_ID,VC-03,VC-03,VC-03,N/A
+Attack labels,DSC-009,Affected_component,Signature or threshold verification,Signature or threshold verification,Signature or threshold verification,N/A
+Attack labels,DSC-009,CVSS_privileges_required,Low,Low,Low,N/A
+Attack labels,DSC-009,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-009,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-010,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,DSC-010,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,DSC-010,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,DSC-010,CVSS_privileges_required,High,High,High,N/A
+Attack labels,DSC-010,CVSS_attack_complexity,High,High,High,N/A
+Attack labels,DSC-010,CVSS_attack_requirements,None,Present,None,N/A
+Attack labels,DSC-011,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,DSC-011,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,DSC-011,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,DSC-011,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-011,CVSS_attack_complexity,Low,High,Low,N/A
+Attack labels,DSC-011,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-012,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,DSC-012,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,DSC-012,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,DSC-012,CVSS_privileges_required,High,None,High,N/A
+Attack labels,DSC-012,CVSS_attack_complexity,Low,High,Low,N/A
+Attack labels,DSC-012,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-013,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,DSC-013,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,DSC-013,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,DSC-013,CVSS_privileges_required,High,None,High,N/A
+Attack labels,DSC-013,CVSS_attack_complexity,Low,High,Low,N/A
+Attack labels,DSC-013,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-014,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,DSC-014,Vulnerability_class_ID,VC-07,VC-07,VC-07,N/A
+Attack labels,DSC-014,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,DSC-014,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-014,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-014,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-015,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,DSC-015,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,DSC-015,Affected_component,Deposit contract or observer,Deposit contract or observer,Deposit contract or observer,N/A
+Attack labels,DSC-015,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-015,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-015,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-016,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,DSC-016,Vulnerability_class_ID,VC-04,VC-01,VC-04,"Heimdall misparsed a genuine Ethereum log by argument count without checking the event signature, fitting VC-04."
+Attack labels,DSC-016,Affected_component,Off-chain relayer,Off-chain relayer,Off-chain relayer,N/A
+Attack labels,DSC-016,CVSS_privileges_required,Low,Low,Low,N/A
+Attack labels,DSC-016,CVSS_attack_complexity,High,High,High,N/A
+Attack labels,DSC-016,CVSS_attack_requirements,None,Present,None,N/A
+Attack labels,DSC-017,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,DSC-017,Vulnerability_class_ID,VC-02,VC-02,VC-02,N/A
+Attack labels,DSC-017,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,DSC-017,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-017,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-017,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,DSC-018,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,DSC-018,Vulnerability_class_ID,VC-04,VC-04,VC-04,N/A
+Attack labels,DSC-018,Affected_component,Proof verification,Proof verification,Proof verification,N/A
+Attack labels,DSC-018,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-018,CVSS_attack_complexity,Low,High,Low,N/A
+Attack labels,DSC-018,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-019,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,DSC-019,Vulnerability_class_ID,VC-07,VC-07,VC-07,N/A
+Attack labels,DSC-019,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,DSC-019,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-019,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-019,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-020,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,DSC-020,Vulnerability_class_ID,VC-10,VC-10,VC-10,N/A
+Attack labels,DSC-020,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,DSC-020,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-020,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-020,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-021,Transaction_stage,Attestation,Attestation,Attestation,N/A
+Attack labels,DSC-021,Vulnerability_class_ID,VC-03,VC-03,VC-03,N/A
+Attack labels,DSC-021,Affected_component,Signature or threshold verification,Signature or threshold verification,Signature or threshold verification,N/A
+Attack labels,DSC-021,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-021,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-021,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-022,Transaction_stage,Attestation,Observation,Attestation,Treating an embedded P2SH script in a P2PKH output as valid SPV proof defeats attestation.
+Attack labels,DSC-022,Vulnerability_class_ID,VC-04,VC-01,VC-04,Accepting an invalid SPV proof for the wrong script fits VC-04 rather than VC-01.
+Attack labels,DSC-022,Affected_component,Proof verification,Deposit contract or observer,Proof verification,The flaw sits in the SPV proof verification library.
+Attack labels,DSC-022,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-022,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-022,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,DSC-023,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,DSC-023,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,DSC-023,Affected_component,Off-chain relayer,Off-chain relayer,Off-chain relayer,N/A
+Attack labels,DSC-023,CVSS_privileges_required,None,None,None,N/A
+Attack labels,DSC-023,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,DSC-023,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-010,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-010,Vulnerability_class_ID,VC-10,VC-10,VC-10,N/A
+Attack labels,EXP-010,Affected_component,Accounting logic,Accounting logic,Accounting logic,N/A
+Attack labels,EXP-010,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-010,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-010,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-032,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-032,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-032,Affected_component,Deposit contract or observer,Deposit contract or observer,Deposit contract or observer,N/A
+Attack labels,EXP-032,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-032,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-032,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-056,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-056,Vulnerability_class_ID,VC-07,VC-07,VC-07,N/A
+Attack labels,EXP-056,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,EXP-056,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-056,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-056,CVSS_attack_requirements,Present,Present,Present,N/A
+Attack labels,EXP-057,Transaction_stage,Execution,Attestation,Execution,"The class follows the mechanism, not the consequence. The vulnerability is the call forwarding of the SAND token, an unchecked external call, and the access check of the bridge worked as designed."
+Attack labels,EXP-057,Vulnerability_class_ID,VC-09,VC-11,VC-09,"The class follows the mechanism, not the consequence. The vulnerability is the call forwarding of the SAND token, an unchecked external call, and the access check of the bridge worked as designed."
+Attack labels,EXP-057,Affected_component,Approval and external-call handling,Message attestation,Approval and external-call handling,The stage and class follow the decision for EXP-057.
+Attack labels,EXP-057,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-057,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-057,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-035,Transaction_stage,Observation,Observation,Observation,N/A
+Attack labels,EXP-035,Vulnerability_class_ID,VC-01,VC-01,VC-01,N/A
+Attack labels,EXP-035,Affected_component,Deposit contract or observer,Deposit contract or observer,Deposit contract or observer,N/A
+Attack labels,EXP-035,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-035,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-035,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-037,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-037,Vulnerability_class_ID,VC-11,VC-11,VC-11,N/A
+Attack labels,EXP-037,Affected_component,Mint or release contract,Mint or release contract,Mint or release contract,N/A
+Attack labels,EXP-037,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-037,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-037,CVSS_attack_requirements,None,None,None,N/A
+Attack labels,EXP-019,Transaction_stage,Execution,Execution,Execution,N/A
+Attack labels,EXP-019,Vulnerability_class_ID,VC-09,VC-09,VC-09,N/A
+Attack labels,EXP-019,Affected_component,Approval and external-call handling,Approval and external-call handling,Approval and external-call handling,N/A
+Attack labels,EXP-019,CVSS_privileges_required,None,None,None,N/A
+Attack labels,EXP-019,CVSS_attack_complexity,Low,Low,Low,N/A
+Attack labels,EXP-019,CVSS_attack_requirements,None,Present,Present,"The attack needed a standing unlimited approval from a victim, which is outside the control of the attacker, so the attack requirements are Present."
+Scope and runtime,EXP-001,Vulnerability_scope,Off-chain,Off-chain,Off-chain,N/A
+Scope and runtime,EXP-001,Affected_runtime,Off-chain software: Go,Off-chain software: Go,Off-chain software: Go,N/A
+Scope and runtime,EXP-002,Vulnerability_scope,Off-chain,Off-chain,Off-chain,N/A
+Scope and runtime,EXP-002,Affected_runtime,Off-chain software: unstated,Off-chain software: unstated,Off-chain software: unstated,N/A
+Scope and runtime,EXP-003,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-003,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-004,Vulnerability_scope,Off-chain,Local,Off-chain,"The vulnerable component is Bifrost, the off-chain observer of THORChain."
+Scope and runtime,EXP-004,Affected_runtime,Off-chain software: Go,EVM,Off-chain software: Go,"The vulnerable component is Bifrost, the off-chain observer of THORChain, written in Go."
+Scope and runtime,EXP-005,Vulnerability_scope,Off-chain,Off-chain,Off-chain,N/A
+Scope and runtime,EXP-005,Affected_runtime,Off-chain software: Go,Off-chain software: Go,Off-chain software: Go,N/A
+Scope and runtime,EXP-006,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-006,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-007,Vulnerability_scope,Off-chain,Off-chain,Off-chain,N/A
+Scope and runtime,EXP-007,Affected_runtime,Off-chain software: unstated,Off-chain software: Rust,Off-chain software: Rust,The main post-mortem of pNetwork states that the vulnerable event-log extraction code is written in Rust.
+Scope and runtime,EXP-008,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-008,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-009,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-009,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-011,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-011,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-012,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-012,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-013,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-013,Affected_runtime,SVM,SVM,SVM,N/A
+Scope and runtime,EXP-014,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-014,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-015,Vulnerability_scope,Off-chain,Off-chain,Off-chain,N/A
+Scope and runtime,EXP-015,Affected_runtime,Off-chain software: unstated,Off-chain software: unstated,Off-chain software: unstated,N/A
+Scope and runtime,EXP-016,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-016,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-017,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-017,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-018,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-018,Affected_runtime,Chain module: Go,Chain module: Go,Chain module: Go,N/A
+Scope and runtime,EXP-020,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-020,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-021,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-021,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-022,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-022,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-023,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-023,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-024,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-024,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-025,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-025,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-026,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-026,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-027,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-027,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-028,Vulnerability_scope,Cross-chain,Local,Cross-chain,The mint can be validated only against a lock recorded on the other chain.
+Scope and runtime,EXP-028,Affected_runtime,EVM,CosmWasm,EVM,The token manager is an EVM contract on the EVM-compatible chain of Zilliqa.
+Scope and runtime,EXP-029,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-029,Affected_runtime,Chain module: Go,Chain module: Go,Chain module: Go,N/A
+Scope and runtime,EXP-030,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-030,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-031,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-031,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-032,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-032,Affected_runtime,Chain module: Go,Chain module: Go,Chain module: Go,N/A
+Scope and runtime,EXP-033,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-033,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-034,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-034,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-036,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-036,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-038,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-038,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-039,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-039,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-040,Vulnerability_scope,Off-chain,Off-chain,Off-chain,N/A
+Scope and runtime,EXP-040,Affected_runtime,Off-chain software: unstated,Off-chain software: unstated,Off-chain software: unstated,N/A
+Scope and runtime,EXP-041,Vulnerability_scope,Off-chain,Off-chain,Off-chain,N/A
+Scope and runtime,EXP-041,Affected_runtime,Off-chain software: Go,Off-chain software: Go,Off-chain software: Go,N/A
+Scope and runtime,EXP-042,Vulnerability_scope,Local,Cross-chain,Local,The destination chain held the declared input value of the export and did not check it against the payout.
+Scope and runtime,EXP-042,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-043,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-043,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-044,Vulnerability_scope,Off-chain,Off-chain,Off-chain,N/A
+Scope and runtime,EXP-044,Affected_runtime,Off-chain software: unstated,Off-chain software: unstated,Off-chain software: unstated,N/A
+Scope and runtime,EXP-045,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-045,Affected_runtime,EVM,Chain module: Go,Chain module: Go,"The missing collision check is in handleErc20Deployed of the Gravity chain module, written in Go, as QuillAudits reports."
+Scope and runtime,EXP-046,Vulnerability_scope,Cross-chain,Local,Cross-chain,"The check needs the parsing of the proof on the source chain, which only the other chain holds."
+Scope and runtime,EXP-046,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-047,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-047,Affected_runtime,CosmWasm,CosmWasm,CosmWasm,N/A
+Scope and runtime,EXP-048,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-048,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-049,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-049,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-050,Vulnerability_scope,Off-chain,Off-chain,Off-chain,N/A
+Scope and runtime,EXP-050,Affected_runtime,Off-chain software: TypeScript,Off-chain software: unstated,Off-chain software: TypeScript,The sources name the language of the relayer.
+Scope and runtime,EXP-051,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-051,Affected_runtime,SVM,SVM,SVM,N/A
+Scope and runtime,EXP-052,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-052,Affected_runtime,Cardano,Cardano (Plutus),Cardano,The two labels name the same runtime.
+Scope and runtime,EXP-053,Vulnerability_scope,Local,Cross-chain,Local,The destination chain held the declared input value of the export and did not check it against the payout.
+Scope and runtime,EXP-053,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-054,Vulnerability_scope,Off-chain,Off-chain,Off-chain,N/A
+Scope and runtime,EXP-054,Affected_runtime,Off-chain software: unstated,Off-chain software: Go,Off-chain software: unstated,The sources do not name the language of the relayer.
+Scope and runtime,EXP-055,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-055,Affected_runtime,Chain module: Go,Chain module: Go,Chain module: Go,N/A
+Scope and runtime,EXP-010,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-010,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-056,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-056,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-057,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-057,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-035,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-035,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-037,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-037,Affected_runtime,EVM,EVM,EVM,N/A
+Scope and runtime,EXP-019,Vulnerability_scope,Local,Local,Local,N/A
+Scope and runtime,EXP-019,Affected_runtime,EVM,EVM,EVM,N/A
+Trusted asset,CMP-001,Compromise_class_ID,CC-01,CC-01,CC-01,N/A
+Trusted asset,CMP-002,Compromise_class_ID,CC-01,CC-01,CC-01,N/A
+Trusted asset,CMP-005,Compromise_class_ID,CC-02,CC-02,CC-02,N/A
+Trusted asset,CMP-007,Compromise_class_ID,CC-02,CC-02,CC-02,N/A
+Trusted asset,CMP-006,Compromise_class_ID,CC-01,CC-02,CC-01,"The admin wallet operated the transfers of the RBC/BRBC bridge, so its key is a signer key. An administrator reading is also defensible."
+Trusted asset,CMP-008,Compromise_class_ID,CC-01,CC-01,CC-01,N/A
+Trusted asset,CMP-009,Compromise_class_ID,CC-01,CC-01,CC-01,N/A
+Trusted asset,CMP-011,Compromise_class_ID,CC-01,CC-01,CC-01,N/A
+Trusted asset,CMP-012,Compromise_class_ID,CC-01,CC-01,CC-01,N/A
+Trusted asset,CMP-013,Compromise_class_ID,CC-02,CC-02,CC-02,N/A
+Trusted asset,CMP-018,Compromise_class_ID,CC-02,CC-02,CC-02,N/A
+Trusted asset,CMP-016,Compromise_class_ID,CC-02,CC-02,CC-02,N/A
+Trusted asset,CMP-017,Compromise_class_ID,CC-02,CC-02,CC-02,N/A
+Trusted asset,CMP-015,Compromise_class_ID,CC-01,CC-01,CC-01,N/A
+Trusted asset,CMP-020,Compromise_class_ID,CC-02,CC-02,CC-02,N/A
+Trusted asset,CMP-023,Compromise_class_ID,CC-02,CC-01,CC-01,"The minter role only authorizes mints and cannot change code, roles or configuration, as DarkNavy reports, so its key is a signer key."
+Trusted asset,CMP-014,Compromise_class_ID,CC-02,CC-01,CC-01,"The keys unlocked tokens held under the multisignature of the bridge, as Halborn and crypto.news report, so they authorize releases."
+Trusted asset,CMP-025,Compromise_class_ID,CC-01,CC-01,CC-01,N/A
+Trusted asset,CMP-026,Compromise_class_ID,CC-01,CC-01,CC-01,N/A
+Trusted asset,CMP-004,Compromise_class_ID,CC-03,CC-03,CC-03,N/A
+Trusted asset,CMP-010,Compromise_class_ID,CC-03,CC-03,CC-03,N/A
+Trusted asset,CMP-021,Compromise_class_ID,CC-03,CC-03,CC-03,N/A
+Trusted asset,CMP-003,Compromise_class_ID,CC-01,CC-01,CC-01,N/A
+Trusted asset,CMP-027,Compromise_class_ID,CC-03,CC-03,CC-03,N/A
+Trusted asset,EXC-024,Compromise_class_ID,CC-02,CC-01,Excluded (scope test failed),"The event is not a compromise. It is a swap-logic exploit of the SQUID Game Coin token on BNB Chain, so it fails the scope test."
+Trusted asset,CMP-024,Compromise_class_ID,CC-02,CC-02,CC-02,N/A
+Trusted asset,CMP-022,Compromise_class_ID,CC-02,CC-02,CC-02,N/A
+Trusted asset,CMP-019,Compromise_class_ID,CC-02,CC-02,CC-02,N/A
+Defense labels,XCL-061,Analysis_approach,Runtime detection,Pre-deployment analysis; Runtime detection,Runtime detection,"The offline analysis examines recorded transactions, which is runtime detection, not analysis before deployment."
+Defense labels,XCL-061,Target_class_IDs,VC-01; VC-07,VC-01; VC-07; VC-11,VC-01; VC-07,"An unauthorized unlock is a release that no lock backs, which the class definitions place in VC-07."
+Defense labels,XCL-061,Analysis_scope,Cross-chain,Cross-chain,Cross-chain,N/A
+Defense labels,XCL-061,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-096,Analysis_approach,Runtime detection,Runtime detection,Runtime detection,N/A
+Defense labels,XCL-096,Target_class_IDs,VC-07,Class-agnostic; VC-07,VC-07,"The evaluation detects double spends, a named class, so the technique is not also labeled class-agnostic."
+Defense labels,XCL-096,Analysis_scope,Cross-chain,Cross-chain,Cross-chain,N/A
+Defense labels,XCL-096,Target_runtimes,EVM; Hyperledger Fabric,EVM; Off-chain software: unstated,EVM; Hyperledger Fabric,N/A
+Defense labels,XCL-140,Analysis_approach,Enabler (data or tracing infrastructure),Enabler (data or tracing infrastructure),Enabler (data or tracing infrastructure),N/A
+Defense labels,XCL-140,Target_class_IDs,N/A,Class-agnostic,Class-agnostic,A tool that names no vulnerability type is class-agnostic.
+Defense labels,XCL-140,Analysis_scope,Cross-chain,Cross-chain,Cross-chain,N/A
+Defense labels,XCL-140,Target_runtimes,EVM; SVM,EVM,EVM; SVM,N/A
+Defense labels,XCL-351,Analysis_approach,Runtime detection,Runtime detection,Runtime detection,N/A
+Defense labels,XCL-351,Target_class_IDs,Class-agnostic,Class-agnostic,Class-agnostic,N/A
+Defense labels,XCL-351,Analysis_scope,Cross-chain,Cross-chain,Cross-chain,N/A
+Defense labels,XCL-351,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-372,Analysis_approach,Runtime detection,Runtime detection,Runtime detection,N/A
+Defense labels,XCL-372,Target_class_IDs,VC-07,VC-01; VC-07,VC-01; VC-07,"The deposit rule names the forged deposit attack, so the specification addresses VC-01."
+Defense labels,XCL-372,Analysis_scope,Cross-chain,Cross-chain,Cross-chain,N/A
+Defense labels,XCL-372,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-506,Analysis_approach,Formal verification,Formal verification,Formal verification,N/A
+Defense labels,XCL-506,Target_class_IDs,Other; VC-10; VC-11,Other; VC-10,Other; VC-10; VC-11,The work names the authority control issue among the issues it verifies.
+Defense labels,XCL-506,Analysis_scope,Single contract,Single contract,Single contract,N/A
+Defense labels,XCL-506,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-511,Analysis_approach,Pre-deployment analysis,Pre-deployment analysis,Pre-deployment analysis,N/A
+Defense labels,XCL-511,Target_class_IDs,Other; VC-10,Other; VC-09; VC-10,Other; VC-09; VC-10,"The evaluation includes the unchecked-calls class, which is labeled VC-09 as for other works."
+Defense labels,XCL-511,Analysis_scope,Single contract,Single contract,Single contract,N/A
+Defense labels,XCL-511,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-584,Analysis_approach,Pre-deployment analysis,Pre-deployment analysis,Pre-deployment analysis,N/A
+Defense labels,XCL-584,Target_class_IDs,VC-08,VC-08,VC-08,N/A
+Defense labels,XCL-584,Analysis_scope,"Multiple contracts, single chain","Multiple contracts, single chain","Multiple contracts, single chain",N/A
+Defense labels,XCL-584,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-623,Analysis_approach,Formal verification,Formal verification,Formal verification,N/A
+Defense labels,XCL-623,Target_class_IDs,Class-agnostic,Other; VC-11,Other; VC-11,"The work verifies properties of roles, access control and time-based conditions."
+Defense labels,XCL-623,Analysis_scope,Single contract,Single contract,Single contract,N/A
+Defense labels,XCL-623,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-633,Analysis_approach,Pre-deployment analysis,Pre-deployment analysis,Pre-deployment analysis,N/A
+Defense labels,XCL-633,Target_class_IDs,Other; VC-09,Other,Other; VC-09,"The vulnerability types include unchecked calls, which is VC-09."
+Defense labels,XCL-633,Analysis_scope,"Multiple contracts, single chain",Single contract,Single contract,The detector checks a vulnerable function of one contract.
+Defense labels,XCL-633,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-664,Analysis_approach,Pre-deployment analysis,Pre-deployment analysis,Pre-deployment analysis,N/A
+Defense labels,XCL-664,Target_class_IDs,Other; VC-01; VC-11,Other; VC-01; VC-11,Other; VC-01; VC-11,N/A
+Defense labels,XCL-664,Analysis_scope,Single contract,Single contract,Single contract,N/A
+Defense labels,XCL-664,Target_runtimes,EOSIO (Wasm),Wasm (EOSIO),EOSIO (Wasm),N/A
+Defense labels,XCL-677,Analysis_approach,Pre-deployment analysis,Pre-deployment analysis,Pre-deployment analysis,N/A
+Defense labels,XCL-677,Target_class_IDs,Other; VC-10; VC-11,Other; VC-09; VC-10; VC-11,Other; VC-10; VC-11,The injected vulnerability types name no external-call class.
+Defense labels,XCL-677,Analysis_scope,Single contract,Single contract,Single contract,N/A
+Defense labels,XCL-677,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-709,Analysis_approach,Pre-deployment analysis,Pre-deployment analysis,Pre-deployment analysis,N/A
+Defense labels,XCL-709,Target_class_IDs,Other; VC-09; VC-10,Other; VC-09; VC-10,Other; VC-09; VC-10,N/A
+Defense labels,XCL-709,Analysis_scope,Single contract,Single contract,Single contract,N/A
+Defense labels,XCL-709,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-727,Analysis_approach,Pre-deployment analysis,Pre-deployment analysis,Pre-deployment analysis,N/A
+Defense labels,XCL-727,Target_class_IDs,Other; VC-10; VC-11,Other; VC-09; VC-10; VC-11,Other; VC-10; VC-11,The repaired vulnerability types name no external-call class.
+Defense labels,XCL-727,Analysis_scope,Single contract,Single contract,Single contract,N/A
+Defense labels,XCL-727,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-889,Analysis_approach,Pre-deployment analysis,Pre-deployment analysis,Pre-deployment analysis,N/A
+Defense labels,XCL-889,Target_class_IDs,VC-09,VC-09,VC-09,N/A
+Defense labels,XCL-889,Analysis_scope,"Multiple contracts, single chain","Multiple contracts, single chain","Multiple contracts, single chain",N/A
+Defense labels,XCL-889,Target_runtimes,Hyperledger Fabric,Off-chain software: Go,Hyperledger Fabric,N/A
+Defense labels,XCL-923,Analysis_approach,Runtime enforcement,Runtime detection; Runtime enforcement,Runtime enforcement,"The invariants block transactions, which is runtime enforcement. There is no separate detector."
+Defense labels,XCL-923,Target_class_IDs,Other; VC-10; VC-11,Other; VC-10; VC-11,Other; VC-10; VC-11,N/A
+Defense labels,XCL-923,Analysis_scope,"Multiple contracts, single chain",Single contract,"Multiple contracts, single chain",The invariants relate calls between contracts on one chain.
+Defense labels,XCL-923,Target_runtimes,EVM,EVM,EVM,N/A
+Defense labels,XCL-011,Verification_mechanism,Other,"Committee, threshold or MPC",Other,"The witnesses form a permissionless blockchain, not a signing committee."
+Defense labels,XCL-011,Trust_assumptions,Committee honesty,Committee honesty,Committee honesty,N/A
+Defense labels,XCL-046,Verification_mechanism,ZK proof,Light client or SPV,ZK proof,"The design aims only at privacy, latency or identity, so it does not address the security of verification."
+Defense labels,XCL-046,Trust_assumptions,Cryptographic setup,Cryptographic setup; Source-chain consensus,Cryptographic setup,"The design aims only at privacy, latency or identity, so it does not address the security of verification."
+Defense labels,XCL-054,Verification_mechanism,"Committee, threshold or MPC; TEE","Committee, threshold or MPC; TEE","Committee, threshold or MPC; TEE",N/A
+Defense labels,XCL-054,Trust_assumptions,Committee honesty; TEE integrity,Committee honesty; TEE integrity,Committee honesty; TEE integrity,N/A
+Defense labels,XCL-094,Verification_mechanism,Light client or SPV; Optimistic (fraud proof),Light client or SPV,Light client or SPV; Optimistic (fraud proof),"The verifier accepts competing proofs with at least one honest prover, an optimistic element."
+Defense labels,XCL-094,Trust_assumptions,One honest watcher; Source-chain consensus,Source-chain consensus,One honest watcher; Source-chain consensus,Safety rests on one honest prover as well as the source chain.
+Defense labels,XCL-098,Verification_mechanism,Other,Other,Other,N/A
+Defense labels,XCL-098,Trust_assumptions,Source-chain consensus,Source-chain consensus,Source-chain consensus,N/A
+Defense labels,XCL-106,Verification_mechanism,"Committee, threshold or MPC","Committee, threshold or MPC","Committee, threshold or MPC",N/A
+Defense labels,XCL-106,Trust_assumptions,Committee honesty,Committee honesty,Committee honesty,N/A
+Defense labels,XCL-132,Verification_mechanism,Other,"Committee, threshold or MPC",Other,"The design aims only at privacy, latency or identity, so it does not address the security of verification."
+Defense labels,XCL-132,Trust_assumptions,Not stated,Committee honesty,Not stated,"The design aims only at privacy, latency or identity, so it does not address the security of verification."
+Defense labels,XCL-291,Verification_mechanism,"Committee, threshold or MPC",Other,"Committee, threshold or MPC",A proof-of-stake validator set counts as a signing committee.
+Defense labels,XCL-291,Trust_assumptions,Committee honesty,Committee honesty,Committee honesty,N/A
+Defense labels,XCL-319,Verification_mechanism,"Committee, threshold or MPC",Other,"Committee, threshold or MPC",A notary oracle counts as a signing committee.
+Defense labels,XCL-319,Trust_assumptions,Committee honesty,Committee honesty,Committee honesty; Off-chain infrastructure,The design also states reliance on off-chain infrastructure.
+Defense labels,XCL-322,Verification_mechanism,"Committee, threshold or MPC; Hash-time-locked swap","Committee, threshold or MPC; Hash-time-locked swap","Committee, threshold or MPC; Hash-time-locked swap",N/A
+Defense labels,XCL-322,Trust_assumptions,Committee honesty; Source-chain consensus,Committee honesty,Committee honesty; Source-chain consensus,"The time lock rests on the consensus of the source chain, as in every time-locked design."
+Defense labels,XCL-325,Verification_mechanism,"Committee, threshold or MPC","Committee, threshold or MPC","Committee, threshold or MPC",N/A
+Defense labels,XCL-325,Trust_assumptions,Committee honesty,Committee honesty,Committee honesty,N/A
+Upgrade authority,XCL-009,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-011,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-014,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-018,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-022,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-023,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-027,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-033,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-038,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-047,Upgrade_authority_stated,No,Yes,Yes,The consuls are authorized to update or migrate the system contracts that manage deposits.
+Upgrade authority,XCL-051,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-054,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-062,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-068,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-073,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-074,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-075,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-077,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-080,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-092,Upgrade_authority_stated,Yes,Yes,Yes,N/A
+Upgrade authority,XCL-094,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-095,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-106,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-114,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-136,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-141,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-291,Upgrade_authority_stated,No,Yes,No,"Governance decides which parachain tokens enter the staking whitelist, which is not authority to upgrade contracts."
+Upgrade authority,XCL-305,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-316,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-318,Upgrade_authority_stated,No,Yes,No,"The work defines access roles of application contracts, not authority to upgrade the bridge contracts."
+Upgrade authority,XCL-319,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-322,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-325,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-327,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-334,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-339,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-343,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-349,Upgrade_authority_stated,No,Yes,No,"The work defines manager roles for routing cross-chain messages, not authority to upgrade contracts."
+Upgrade authority,XCL-410,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-411,Upgrade_authority_stated,No,No,No,N/A
+Upgrade authority,XCL-434,Upgrade_authority_stated,No,No,No,N/A
+Infrastructure reliance,XCL-009,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-011,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-014,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-018,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-022,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-023,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-027,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-033,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-038,Infrastructure_reliance_stated,Yes,No,Yes,An off-chain component that connects to the bridge and plays a role in it is infrastructure. The trusted Membership Service Provider decides which Poster peers join.
+Infrastructure reliance,XCL-047,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-051,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-054,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-062,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-068,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-073,Infrastructure_reliance_stated,Yes,No,Yes,An off-chain component that connects to the bridge and plays a role in it is infrastructure. The security model assumes that all SATP gateways behave correctly.
+Infrastructure reliance,XCL-074,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-075,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-077,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-080,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-092,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-094,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-095,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-106,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-114,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-136,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-141,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-291,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-305,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-316,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-318,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-319,Infrastructure_reliance_stated,Yes,Yes,Yes,N/A
+Infrastructure reliance,XCL-322,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-325,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-327,Infrastructure_reliance_stated,Yes,Yes,Yes,N/A
+Infrastructure reliance,XCL-334,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-339,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-343,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-349,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-410,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-411,Infrastructure_reliance_stated,No,No,No,N/A
+Infrastructure reliance,XCL-434,Infrastructure_reliance_stated,No,No,No,N/A

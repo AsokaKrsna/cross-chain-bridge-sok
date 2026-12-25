@@ -1,0 +1,93 @@
+Catalog,Catalog_row,Name_in_catalog,Date_in_catalog,Loss_in_catalog_USD,Register_record_ID,Reason_not_in_registers
+Azad et al. (2025),1,Thorchain,2021-06-29,140000,EXP-001,N/A
+Azad et al. (2025),2,ChainSwap,2021-07-02,800000,WCH-001,N/A
+Azad et al. (2025),3,ChainSwap 2,2021-07-11,4000000,EXP-003,N/A
+Azad et al. (2025),4,Multichain,2021-07-10,7900000,EXP-002,N/A
+Azad et al. (2025),5,Thorchain 2,2021-07-15,7600000,EXP-004,N/A
+Azad et al. (2025),6,Thorchain 3,2021-07-22,8000000,EXP-005,N/A
+Azad et al. (2025),7,Thorchain 4,2021-07-24,76000,N/A,Not in the corpus
+Azad et al. (2025),8,Poly Network,2021-08-10,611000000,EXP-006,N/A
+Azad et al. (2025),9,pNetwork,2021-09-20,13000000,EXP-007,N/A
+Azad et al. (2025),10,Plasma Bridge,2021-10-05,,DSC-001,N/A
+Azad et al. (2025),11,Optics Bridge,2021-11-23,,N/A,Not in the corpus
+Azad et al. (2025),12,Multichain 2,2022-01-18,1400000,EXP-011,N/A
+Azad et al. (2025),13,Qubit Finance,2022-01-28,80000000,EXP-012,N/A
+Azad et al. (2025),14,Wormhole,2022-02-02,326000000,EXP-013,N/A
+Azad et al. (2025),15,Meter,2022-02-06,7700000,EXP-014,N/A
+Azad et al. (2025),16,Ronin,2022-03-23,624000000,CMP-001,N/A
+Azad et al. (2025),17,Marvin Inu,2022-04-11,350000,WCH-009,N/A
+Azad et al. (2025),18,QANX Bridge,2022-05-18,2200000,CMP-005,N/A
+Azad et al. (2025),19,Horizon Bridge,2022-06-23,100000000,CMP-002,N/A
+Azad et al. (2025),20,Nomad,2022-08-01,190000000,EXP-016,N/A
+Azad et al. (2025),21,Celer,2022-08-18,240000,CMP-004,N/A
+Azad et al. (2025),22,Omni Bridge,2022-09-18,290000,EXP-017,N/A
+Azad et al. (2025),23,Binance Bridge,2022-10-06,570000000,EXP-018,N/A
+Azad et al. (2025),24,QANX Bridge 2,2022-10-11,2000000,CMP-005,N/A
+Azad et al. (2025),25,Thorchain 5,2022-10-28,,N/A,Not in the corpus
+Azad et al. (2025),26,pNetwork,2022-11-04,10800000,CMP-007,N/A
+Azad et al. (2025),27,Multichain 3,2023-02-15,130000,EXP-020,N/A
+Azad et al. (2025),28,Dexible,2023-02-20,2000000,EXC-006,N/A
+Azad et al. (2025),29,Allbridge,2023-04-02,570000,EXP-021,N/A
+Azad et al. (2025),30,Celer,2023-05-24,,DSC-009,N/A
+Azad et al. (2025),31,Poly Network,2023-07-02,10000000,CMP-009,N/A
+Azad et al. (2025),32,Poly Network,2023-07-03,4400000,CMP-009,N/A
+Azad et al. (2025),33,Multichain 4,2023-07-07,126000000,CMP-008,N/A
+Azad et al. (2025),34,Multichain 5,2023-07-14,,CMP-008,N/A
+Azad et al. (2025),35,Shibarium,2023-08-17,,N/A,Not in the corpus
+Azad et al. (2025),36,HTX,2023-11-22,12500000,CMP-011,N/A
+Azad et al. (2025),37,HECO Bridge,2023-11-22,86600000,CMP-011,N/A
+Azad et al. (2025),38,HYPR Network,2023-12-13,220000,EXP-022,N/A
+Azad et al. (2025),39,Socket's Bungee,2024-01-16,3300000,EXC-014,N/A
+Azad et al. (2025),40,Alex,2024-05-14,4300000,CMP-013,N/A
+Azad et al. (2025),41,Lifi/Jumper,2024-07-16,9730000,EXC-016,N/A
+Azad et al. (2025),42,Ronin 2,2024-08-06,12000000,EXP-026,N/A
+Azad et al. (2025),43,Feed Every Gorilla,2024-12-30,1300000,EXP-027,N/A
+Wu et al. (2025),1,THORChain #2,2021-07-16,5000000,EXP-004,N/A
+Wu et al. (2025),2,Qubit,2022-01-01,80000000,EXP-012,N/A
+Wu et al. (2025),3,Meterio,2022-02-06,4200000,EXP-014,N/A
+Wu et al. (2025),4,THORChain #1,2021-06-29,350000,EXP-001,N/A
+Wu et al. (2025),5,THORChain #3,2021-07-23,8000000,EXP-005,N/A
+Wu et al. (2025),6,QAN Platform,2022-10-11,2000000,CMP-005,N/A
+Wu et al. (2025),7,Anyswap #1,2021-07-10,7900000,EXP-002,N/A
+Wu et al. (2025),8,Levyathan,2021-07-30,1500000,N/A,Report excluded at the LLM screen
+Wu et al. (2025),9,Ronin #1,2022-03-29,625000000,CMP-001,N/A
+Wu et al. (2025),10,Rainbow(NEAR) #1,2022-05-02,0,N/A,Not in the corpus
+Wu et al. (2025),11,Nomad,2022-08-01,190000000,EXP-016,N/A
+Wu et al. (2025),12,Binance bridge,2022-10-08,566000000,EXP-018,N/A
+Wu et al. (2025),13,Poly Network #2,2023-07-01,10200000,CMP-009,N/A
+Wu et al. (2025),14,Ronin #2,2024-08-06,12000000,EXP-026,N/A
+Wu et al. (2025),15,Poly Network #1,2021-08-11,600000000,EXP-006,N/A
+Wu et al. (2025),16,ChainSwap,2021-07-11,8000000,EXP-003,N/A
+Wu et al. (2025),17,pNetwork,2021-09-20,13000000,EXP-007,N/A
+Wu et al. (2025),18,wormhole,2022-02-03,320000000,EXP-013,N/A
+Wu et al. (2025),19,Ankr,2022-12-02,24000000,N/A,Report excluded at the LLM screen
+Wu et al. (2025),20,Hypr bridge,2023-12-14,220000,EXP-022,N/A
+Wu et al. (2025),21,X bridge,2024-04-24,1440000,EXP-023,N/A
+Wu et al. (2025),22,Polygon Plasma,2021-10-21,850000000,DSC-001,N/A
+Wu et al. (2025),23,Zapper,2021-06-10,0,N/A,Not in the corpus
+Wu et al. (2025),24,Anyswap #2,2022-01-18,3000000,EXP-011,N/A
+Wu et al. (2025),25,Li Finance,2022-03-20,600000,EXC-011,N/A
+Wu et al. (2025),26,Badger,2022-12-02,120000000,N/A,Report excluded at the LLM screen
+Wu et al. (2025),27,Rubic,2022-12-25,1400000,EXC-013,N/A
+Wu et al. (2025),28,Hashflow,2023-07-14,600000,N/A,Report excluded at the LLM screen
+Wu et al. (2025),29,Socket tech,2024-01-16,3300000,EXC-014,N/A
+Wu et al. (2025),30,ALEX Lab,2024-05-15,4300000,CMP-013,N/A
+Wu et al. (2025),31,Hector Network,2024-01-15,27000000,N/A,"Report excluded at the LLM screen; a compromise, counted in the sensitivity analysis"
+Wu et al. (2025),32,Orbit chain,2023-12-31,81500000,CMP-012,N/A
+Wu et al. (2025),33,Heco bridge,2023-11-22,99100000,CMP-011,N/A
+Wu et al. (2025),34,pGala,2022-11-04,10800000,CMP-007,N/A
+Wu et al. (2025),35,Harmony,2022-06-23,100000000,CMP-002,N/A
+Wu et al. (2025),36,Marvin Inu,2022-04-11,350000,WCH-009,N/A
+Wu et al. (2025),37,Allbridge,2023-04-01,57000000,EXP-021,N/A
+Wu et al. (2025),38,Zenon,2021-11-21,1000000,EXP-010,N/A
+Wu et al. (2025),39,Multichain,2023-07-06,126300000,CMP-008,N/A
+Wu et al. (2025),40,Ordizk,2024-03-05,14000000,N/A,Not in the corpus
+Wu et al. (2025),41,Bondly,2021-07-15,5900000,N/A,Report excluded at the LLM screen
+Wu et al. (2025),42,LayerSwap,2024-03-20,100000,N/A,"Report excluded at the LLM screen; a compromise, counted in the sensitivity analysis"
+Wu et al. (2025),43,Celer Bridge,2022-08-18,20000,CMP-004,N/A
+Wu et al. (2025),44,EvoDeFi Bridge,2022-03-08,0,N/A,Not in the corpus
+Wu et al. (2025),45,deBridge,2022-08-06,0,N/A,Not in the corpus
+Wu et al. (2025),46,Rainbow(Aurora),2022-05-02,0,DSC-004,N/A
+Wu et al. (2025),47,Rainbow(NEAR),2022-08-22,0,EXC-023,N/A
+Wu et al. (2025),48,Omni Bridge,2022-09-16,4200000,EXP-017,N/A
+Wu et al. (2025),49,Meson Finance,2024-04-19,0,N/A,Not in the corpus

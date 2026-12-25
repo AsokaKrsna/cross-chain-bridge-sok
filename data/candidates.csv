@@ -1,0 +1,254 @@
+Candidate_ID,Event_name_or_report_title,Event_date,Date_precision,Collection_route,Source_feed,Report_ID,Scope_test,Threat_enabler_test,Stage_test,Admission_decision,Registered_as,Reason_for_exclusion,Exclusion_rationale
+CAN-001,Sky Remote Code Execution Bugfix Review,Not reported,N/A,Public feeds and web search,Immunefi Bug Bounty Reviews,RAW-0001,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-002,Top 3 Bugs from the ThunderNFT Invite Only Program,Not reported,N/A,Public feeds and web search,Immunefi Bug Bounty Reviews,RAW-0002,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-003,Top 3 Bugs from the Shardeum Ancillaries Audit Competition,Not reported,N/A,Public feeds and web search,Immunefi Bug Bounty Reviews,RAW-0003,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-004,Top 3 Bugs from the Shardeum Core Audit Competition,Not reported,N/A,Public feeds and web search,Immunefi Bug Bounty Reviews,RAW-0004,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-005,Top 5 Bugs from the Fuel Attackathon,Not reported,N/A,Public feeds and web search,Immunefi Bug Bounty Reviews,RAW-0005,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-006,Raydium Tick Manipulation Bugfix Review,Not reported,N/A,Public feeds and web search,Immunefi Bug Bounty Reviews,RAW-0006,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-007,Every Major DeFi Hack in 2026 So Far | Bridge Exploits Dominate - Phemex,Not reported,N/A,Public feeds and web search,Web search,RAW-0007,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-008,Bridge Exploit attacks in 2026 - Blockchain Breaches,Not reported,N/A,Public feeds and web search,Web search,RAW-0008,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-009,Crypto Bridge Hacks Top $328M in 2026 as Cross-Chain Exploits Accelerate,Not reported,N/A,Public feeds and web search,Web search,RAW-0009,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-010,The 2026 DeFi Bridge Hack Wave | Answer | Studio Global AI,Not reported,N/A,Public feeds and web search,Web search,RAW-0010,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-011,$340M Lost: 14 Crypto Hacks 2026 Targeting Bridges,Not reported,N/A,Public feeds and web search,Web search,RAW-0011,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-012,Top Crypto Hacks of 2026: Bridge Exploits Lead $750M+ in Losses,Not reported,N/A,Public feeds and web search,Web search,RAW-0012,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-013,Why crypto bridges still get hacked in 2026 | 1inch Blog,Not reported,N/A,Public feeds and web search,Web search,RAW-0013,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-014,Top Crypto Hacks of 2026: Bridge Exploits and Sophisticated ... - KuCoin,Not reported,N/A,Public feeds and web search,Web search,RAW-0014,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-015,Bridge hacks back in vogue as Verus exploit brings 2026 total to $329M,Not reported,N/A,Public feeds and web search,Web search,RAW-0015,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-016,Anatomy of 2026&#x27;s Bridge Exploits | Mintlayer Blog,Not reported,N/A,Public feeds and web search,Web search,RAW-0016,Failed,Not assessed,Not assessed,Excluded,N/A,"Listing or summary page, not an attack report",N/A
+CAN-017,Eminence in prod,2020-09-28,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0110,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-018,Eminence,2020-09-28,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0111,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-019,Kucoin,2020-09-29,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0112,Failed,Not assessed,Not assessed,Excluded,N/A,"Compromise of an exchange or custodian, not a bridge",N/A
+CAN-020,WLEO,2020-10-11,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0113,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-021,Harvest Finance,2020-10-26,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0114,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-022,EtherCrash,2020-10-30,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0115,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-023,Axion,2020-11-02,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0116,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-024,Ledger,2020-11-06,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0117,Failed,Not assessed,Not assessed,Excluded,N/A,"Compromise of an exchange or custodian, not a bridge",N/A
+CAN-025,Grin,2020-11-08,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0118,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-026,Akropolis,2020-11-12,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0119,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-027,Value DeFi,2020-11-14,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0120,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-028,CheeseBank,2020-11-16,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0121,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-029,Hack Epidemic (Origin Protocol),2020-11-17,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0122,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-030,Origin Protocol,2020-11-17,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0123,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-031,Pickle Finance,2020-11-22,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0124,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-032,Pickle,2020-11-22,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0125,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-033,Compounder Finance,2020-12-02,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0126,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-034,Aeternity,2020-12-08,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0127,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-035,Nexus Mutual,2020-12-14,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0128,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-036,Warp Finance,2020-12-18,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0129,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-037,Warp Protocol,2020-12-18,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0130,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-038,The One That Got Away,2020-12-20,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0131,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-039,Exmo,2020-12-21,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0132,Failed,Not assessed,Not assessed,Excluded,N/A,"Compromise of an exchange or custodian, not a bridge",N/A
+CAN-040,Livecoin,2020-12-24,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0133,Failed,Not assessed,Not assessed,Excluded,N/A,"Compromise of an exchange or custodian, not a bridge",N/A
+CAN-041,Altilly,2020-12-26,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0134,Failed,Not assessed,Not assessed,Excluded,N/A,"Compromise of an exchange or custodian, not a bridge",N/A
+CAN-042,LuBian,2020-12-28,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0135,Failed,Not assessed,Not assessed,Excluded,N/A,"Compromise of an exchange or custodian, not a bridge",N/A
+CAN-043,Cover,2020-12-29,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0136,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-044,Cover Protocol,2020-12-29,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0137,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-045,Saddle Finance,2021-01-20,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0138,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-046,Badger DAO,2021-01-25,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0139,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-047,Cryptopia,2021-02-01,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0140,Failed,Not assessed,Not assessed,Excluded,N/A,"Compromise of an exchange or custodian, not a bridge",N/A
+CAN-048,Yearn,2021-02-05,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0141,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-049,Yearn Finance,2021-02-05,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0142,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-050,The Big Combo (Growth DeFi),2021-02-09,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0143,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-051,Growth DeFi,2021-02-09,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0144,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-052,BT Finance,2021-02-12,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0145,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-053,Alpha Finance,2021-02-13,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0146,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-054,Furucombo,2021-02-27,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0147,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-055,Seascape,2021-03-01,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0148,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-056,Meerkat Finance - BSC,2021-03-04,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0149,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-057,Meerkat Finance,2021-03-04,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0150,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-058,Paid Network,2021-03-05,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0151,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-059,DODO,2021-03-09,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0152,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-060,DODO AMM,2021-03-09,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0153,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-061,Roll,2021-03-14,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0154,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-062,Deus DAO,2021-03-15,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0155,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-063,DEUS Finance,2021-03-15,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0156,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-064,PancakeSwap / Cream Finance,2021-03-15,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0157,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-065,TSD (True Seigniorage Dollar),2021-03-15,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0158,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-066,Iron Finance,2021-03-16,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0159,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-067,Turtle Dex,2021-03-20,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0160,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-068,Force DAO,2021-04-04,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0161,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-069,Polkatrain,2021-04-05,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0162,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-070,Elephant Money,2021-04-12,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0163,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-071,PancakeSwap,2021-04-12,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0164,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-072,EasyFi,2021-04-19,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0165,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-073,Uranium Finance,2021-04-28,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0166,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-074,Spartan Protocol,2021-05-02,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0167,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-075,Spartan,2021-05-02,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0168,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-076,Value DeFi 2,2021-05-05,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0169,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-077,Value DeFi 3,2021-05-07,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0170,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-078,ValueDefi,2021-05-07,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0171,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-079,Rari Capital,2021-05-08,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0172,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-080,LNDFi,2021-05-09,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0173,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-081,XToken,2021-05-12,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0174,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-082,flash.sx / vaults.sx,2021-05-14,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0175,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-083,bEarn,2021-05-17,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0176,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-084,FinNexus,2021-05-17,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0177,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-085,BearnFi,2021-05-17,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0178,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-086,PancakeBunny,2021-05-19,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0179,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-087,Bogged Finance,2021-05-23,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0180,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-088,Autoshark,2021-05-24,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0181,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-089,Merlin Labs,2021-05-26,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0182,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-090,Merlin Labs 2,2021-05-26,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0183,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-091,BurgerSwap,2021-05-28,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0184,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-092,Belt,2021-05-29,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0185,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-093,Belt Finance,2021-05-29,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0186,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-094,Hunny Finance,2021-06-03,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0187,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-095,Fetch.ai,2021-06-06,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0188,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-096,88mph,2021-06-07,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0189,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-097,EvoDefi,2021-06-10,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0190,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-098,Alchemix,2021-06-16,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0191,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-099,Alchemix V2,2021-06-16,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0192,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-100,Polydex,2021-06-20,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0193,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-101,StakeHound / Fireblocks,2021-06-21,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0194,Failed,Not assessed,Not assessed,Excluded,N/A,"Compromise of an exchange or custodian, not a bridge",N/A
+CAN-102,Impossible Finance,2021-06-21,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0195,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-103,Eleven Finance,2021-06-22,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0196,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-104,StableMagnet,2021-06-23,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0197,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-105,SharedStake,2021-06-24,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0198,Failed,Not assessed,Not assessed,Excluded,N/A,Single-chain event,N/A
+CAN-106,THORChain,2021-06-28,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0204,Passed,Passed,Passed,Attack,EXP-001,N/A,N/A
+CAN-107,Anyswap,2021-07-10,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0207,Passed,Passed,Passed,Attack,EXP-002,N/A,N/A
+CAN-108,ChainSwap,2021-07-10,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0208,Passed,Passed,Passed,Attack,EXP-003,N/A,N/A
+CAN-109,THORChain,2021-07-16,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0213,Passed,Passed,Passed,Attack,EXP-004,N/A,N/A
+CAN-110,THORChain,2021-07-23,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-005,N/A,N/A
+CAN-111,Poly Network,2021-08-10,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0222,Passed,Passed,Passed,Attack,EXP-006,N/A,N/A
+CAN-112,pNetwork,2021-09-19,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0246,Passed,Passed,Passed,Attack,EXP-007,N/A,N/A
+CAN-113,Synapse,2021-11-06,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-008,N/A,N/A
+CAN-114,Nerve,2021-11-15,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0258,Passed,Passed,Passed,Attack,EXP-009,N/A,N/A
+CAN-115,Multichain,2022-01-18,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0289,Passed,Passed,Passed,Attack,EXP-011,N/A,N/A
+CAN-116,QBridge,2022-01-27,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0291,Passed,Passed,Passed,Attack,EXP-012,N/A,N/A
+CAN-117,Wormhole,2022-02-02,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0294,Passed,Passed,Passed,Attack,EXP-013,N/A,N/A
+CAN-118,Meter Passport,2022-02-05,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0297,Passed,Passed,Passed,Attack,EXP-014,N/A,N/A
+CAN-119,CENNZnet,2022-05-08,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-015,N/A,N/A
+CAN-120,Nomad,2022-08-01,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0382,Passed,Passed,Passed,Attack,EXP-016,N/A,N/A
+CAN-121,Omnibridge (Gnosis),2022-09-16,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-017,N/A,N/A
+CAN-122,BSC Token Hub,2022-10-06,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0413,Passed,Passed,Passed,Attack,EXP-018,N/A,N/A
+CAN-123,Multichain,2023-02-15,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-020,N/A,N/A
+CAN-124,Allbridge Core,2023-04-02,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-021,N/A,N/A
+CAN-125,Hypr OP Stack,2023-12-12,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-022,N/A,N/A
+CAN-126,XBridge (SaitaChain),2024-04-24,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0763,Passed,Passed,Passed,Attack,EXP-023,N/A,N/A
+CAN-127,Pike Finance,2024-04-26,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0768,Passed,Passed,Passed,Attack,EXP-024,N/A,N/A
+CAN-128,Pike Finance,2024-04-30,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0768,Passed,Passed,Passed,Attack,EXP-025,N/A,N/A
+CAN-129,Ronin,2024-08-06,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0830,Passed,Passed,Passed,Attack,EXP-026,N/A,N/A
+CAN-130,FEG SmartBridge,2024-12-29,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-027,N/A,N/A
+CAN-131,X-Bridge (Zilliqa),2025-02-06,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-028,N/A,N/A
+CAN-132,Router Protocol,2025-07-02,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-029,N/A,N/A
+CAN-133,ZKSwap,2025-07-09,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0999,Passed,Passed,Passed,Attack,EXP-030,N/A,N/A
+CAN-134,PORT3 (token),2025-11-22,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-031,N/A,N/A
+CAN-135,SagaEVM (IBC transfer),2026-01-21,Day,Public feeds and web search,Rekt News Leaderboard,RAW-1080,Passed,Passed,Passed,Attack,EXP-032,N/A,N/A
+CAN-136,Gyroscope (GYD),2026-01-30,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-033,N/A,N/A
+CAN-137,CrossCurve,2026-02-01,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-1086,Passed,Passed,Passed,Attack,EXP-034,N/A,N/A
+CAN-138,Messina (OPUL),2026-03-13,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-036,N/A,N/A
+CAN-139,Hyperbridge,2026-04-13,Day,Public feeds and web search,Rekt News Leaderboard,RAW-1130,Passed,Passed,Passed,Attack,EXP-038,N/A,N/A
+CAN-140,ZetaChain (GatewayEVM),2026-04-26,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-1150,Passed,Passed,Passed,Attack,EXP-039,N/A,N/A
+CAN-141,TAC,2026-05-11,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1167,Passed,Passed,Passed,Attack,EXP-040,N/A,N/A
+CAN-142,THORChain,2026-05-15,Day,Public feeds and web search,Rekt News Leaderboard,RAW-1178,Passed,Passed,Passed,Attack,EXP-041,N/A,N/A
+CAN-143,Verus–Ethereum,2026-05-18,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1182,Passed,Passed,Passed,Attack,EXP-042,N/A,N/A
+CAN-144,Butter (MAP Protocol),2026-05-20,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1186,Passed,Passed,Passed,Attack,EXP-043,N/A,N/A
+CAN-145,Alephium,2026-05-30,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1199,Passed,Passed,Passed,Attack,EXP-044,N/A,N/A
+CAN-146,Gravity,2026-05-30,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1200,Passed,Passed,Passed,Attack,EXP-045,N/A,N/A
+CAN-147,Syscoin,2026-06-07,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1211,Passed,Passed,Passed,Attack,EXP-046,N/A,N/A
+CAN-148,Secret–Axelar IBC,2026-06-10,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1218,Passed,Passed,Passed,Attack,EXP-047,N/A,N/A
+CAN-149,Aztec Connect,2026-06-14,Day,Public feeds and web search,Rekt News Leaderboard,RAW-1220,Passed,Passed,Passed,Attack,EXP-048,N/A,N/A
+CAN-150,Aztec 2.0,2026-06-17,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-049,N/A,N/A
+CAN-151,Across Protocol,2026-07-17,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1256,Passed,Passed,Passed,Attack,EXP-050,N/A,N/A
+CAN-152,Allbridge Core,2026-07-19,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1258,Passed,Passed,Passed,Attack,EXP-051,N/A,N/A
+CAN-153,Wanchain (Cardano–BNB),2026-07-20,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1259,Passed,Passed,Passed,Attack,EXP-052,N/A,N/A
+CAN-154,Verus–Ethereum,2026-07-23,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1267,Passed,Passed,Passed,Attack,EXP-053,N/A,N/A
+CAN-155,Coreum–XRPL,2026-08-09,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1293,Passed,Passed,Passed,Attack,EXP-054,N/A,N/A
+CAN-156,Maya Protocol,2026-08-18,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-1299,Passed,Passed,Passed,Attack,EXP-055,N/A,N/A
+CAN-157,Zenon (wZNN),2021-11-20,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-010,N/A,N/A
+CAN-158,Allbridge Core,2026-08-19,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-1301,Passed,Passed,Passed,Attack,EXP-056,N/A,N/A
+CAN-159,The Sandbox (SAND),2026-08-21,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-057,N/A,N/A
+CAN-160,DGLD (Ethereum–Base),2026-02-23,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-035,N/A,N/A
+CAN-161,Aethir (ATH adapter),2026-04-09,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-037,N/A,N/A
+CAN-162,Multichain (Router V4),2022-11-23,Day,Targeted search,Targeted search: advisories and post-mortems,N/A,Passed,Passed,Passed,Attack,EXP-019,N/A,N/A
+CAN-163,Polygon Plasma,2021-10-05,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-001,N/A,N/A
+CAN-164,Polygon PoS,2022-01-15,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-002,N/A,N/A
+CAN-165,Wormhole,2022-02-24,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-003,N/A,N/A
+CAN-166,Rainbow (Aurora),2022-06-10,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-004,N/A,N/A
+CAN-167,Rainbow (Aurora),2022-06-16,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-005,N/A,N/A
+CAN-168,Arbitrum Nitro,2022-09-19,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-006,N/A,N/A
+CAN-169,Cosmos IBC,2022-10-13,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-007,N/A,N/A
+CAN-170,Cosmos IBC,2023-05-24,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-008,N/A,N/A
+CAN-171,Celer cBridge (SGNv2),2023-05-24,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-009,N/A,N/A
+CAN-172,Threshold tBTC (v2),2023-08-20,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-010,N/A,N/A
+CAN-173,Aztec Connect,2023-09-12,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-011,N/A,N/A
+CAN-174,zkSync Era,2023-09-19,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-012,N/A,N/A
+CAN-175,zkSync Lite,2023-10-05,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-013,N/A,N/A
+CAN-176,"Threshold tBTC (v2, Wormhole gateway)",2023-10-09,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-014,N/A,N/A
+CAN-177,Wormhole (Aptos),2023-12-05,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-015,N/A,N/A
+CAN-178,Polygon PoS,2024-02-08,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-016,N/A,N/A
+CAN-179,Cosmos IBC,2024-04-05,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-017,N/A,N/A
+CAN-180,Polygon Plasma,2024-07-01,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-018,N/A,N/A
+CAN-181,Circle CCTP (Noble),2024-08-27,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-019,N/A,N/A
+CAN-182,Across Protocol (v3),2025-01-28,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-020,N/A,N/A
+CAN-183,Relay Protocol,2025-09-22,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-021,N/A,N/A
+CAN-184,Threshold tBTC (v2),2026-03-02,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-022,N/A,N/A
+CAN-185,Across Protocol (Solana),2026-04-22,Day,Targeted search,Targeted search: bug-bounty reports and security advisories,N/A,Passed,Passed,Passed,Disclosure,DSC-023,N/A,N/A
+CAN-186,Ronin,2022-03-23,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0320,Passed,Passed,N/A,Attack,CMP-001,N/A,N/A
+CAN-187,Horizon,2022-06-24,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0367,Passed,Passed,N/A,Attack,CMP-002,N/A,N/A
+CAN-188,QANX,2022-10-11,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0418,Passed,Passed,N/A,Attack,CMP-005,N/A,N/A
+CAN-189,pNetwork (pGALA),2022-11-03,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,N/A,Attack,CMP-007,N/A,N/A
+CAN-190,Rubic (RBC–BRBC),2022-11,Month,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0435,Passed,Passed,N/A,Attack,CMP-006,N/A,N/A
+CAN-191,Multichain,2023-07,Month,Public feeds and web search,Rekt News Leaderboard,RAW-0573,Passed,Passed,N/A,Attack,CMP-008,N/A,N/A
+CAN-192,Poly Network,2023-07,Month,Public feeds and web search,Rekt News Leaderboard,RAW-0570,Passed,Passed,N/A,Attack,CMP-009,N/A,N/A
+CAN-193,HECO,2023-11-22,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0655,Passed,Passed,N/A,Attack,CMP-011,N/A,N/A
+CAN-194,Orbit,2023-12-31,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0683,Passed,Passed,N/A,Attack,CMP-012,N/A,N/A
+CAN-195,PlayDapp,2024-02-09,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0704,Failed,Not assessed,Not assessed,Excluded,EXC-001,Attacked system is not a bridge,"A stolen deployer key let the attacker mint PLA tokens through the token contract on Ethereum. The attacked system was a token contract, not a bridge, so the event fails the scope test."
+CAN-196,XLink (ALEX Lab),2024-05,Month,Public feeds and web search,Rekt News Leaderboard,RAW-0778,Passed,Passed,N/A,Attack,CMP-013,N/A,N/A
+CAN-197,GriffinAI (GAIN OFT),2025-09-24,Day,Public feeds and web search,Rekt News Leaderboard,RAW-1031,Passed,Passed,N/A,Attack,CMP-018,N/A,N/A
+CAN-198,Yala (YU OFT),2025-09-14,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-1025,Passed,Passed,N/A,Attack,CMP-016,N/A,N/A
+CAN-199,Seedify (SFUND),2025-09-23,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-1028,Passed,Passed,N/A,Attack,CMP-017,N/A,N/A
+CAN-200,Shibarium,2025-09-12,Day,Public feeds and web search,Rekt News Leaderboard,RAW-1023,Passed,Passed,N/A,Attack,CMP-015,N/A,N/A
+CAN-201,ioTube,2026-02-21,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0931,Passed,Passed,N/A,Attack,CMP-020,N/A,N/A
+CAN-202,Adshares (wADS),2026-05-17,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1177,Passed,Passed,N/A,Attack,CMP-023,N/A,N/A
+CAN-203,Force,2025-06-02,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0980,Passed,Passed,N/A,Attack,CMP-014,N/A,N/A
+CAN-204,Taiko,2026-06-21,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1230,Passed,Passed,N/A,Attack,CMP-025,N/A,N/A
+CAN-205,AFX,2026-07-22,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1263,Passed,Passed,N/A,Attack,CMP-026,N/A,N/A
+CAN-206,Celer cBridge,2022-08-17,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0395,Passed,Passed,N/A,Attack,CMP-004,N/A,N/A
+CAN-207,Mixin Network,2023-09-23,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0625,Passed,Passed,N/A,Attack,CMP-010,N/A,N/A
+CAN-208,Kelp DAO (rsETH),2026-04-18,Day,Public feeds and web search,Rekt News Leaderboard,RAW-1138,Passed,Passed,N/A,Attack,CMP-021,N/A,N/A
+CAN-209,Hundred Finance,2023-04-15,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0527,Passed,Passed,Failed,Excluded,EXC-002,Vulnerability confined to a single-chain application,N/A
+CAN-210,Atlantis Loans,2023-06-10,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0556,Passed,Passed,Failed,Excluded,EXC-003,Vulnerability confined to a single-chain application,N/A
+CAN-211,Curio,2024-03-23,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0742,Passed,Passed,Failed,Excluded,EXC-004,Vulnerability confined to a single-chain application,N/A
+CAN-212,Omni Protocol,2022-07-10,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0372,Failed,Not assessed,Not assessed,Excluded,EXC-005,Attacked system is not a bridge,N/A
+CAN-213,Dexible,2023-02-20,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0495,Failed,Not assessed,Not assessed,Excluded,EXC-006,Attacked system is not a bridge,N/A
+CAN-214,SquidMulticall Approval Drain,2026-04-07,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-1127,Passed,Failed,Not assessed,Excluded,EXC-007,"User error, not a vulnerability",N/A
+CAN-215,Interlay / interBTC fraud proofs,2022-08,Month,Targeted search,Targeted search: primary sources,N/A,Passed,Failed,Not assessed,Excluded,EXC-008,Vulnerability never reachable in production,N/A
+CAN-216,deBridge Solana signature verification,2022-03-11,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Failed,Not assessed,Excluded,EXC-009,Vulnerability never reachable in production,N/A
+CAN-217,ALEX Protocol,2025-06-06,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0982,Failed,Not assessed,Not assessed,Excluded,EXC-010,Attacked system is not a bridge,N/A
+CAN-218,Li.Fi,2022-03-20,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0319,Passed,Passed,Failed,Excluded,EXC-011,Vulnerability in an aggregator or router,N/A
+CAN-219,Transit Swap,2022-10-02,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0409,Passed,Passed,Failed,Excluded,EXC-012,Vulnerability in an aggregator or router,N/A
+CAN-220,Rubic,2022-12-25,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,Failed,Excluded,EXC-013,Vulnerability in an aggregator or router,N/A
+CAN-221,Socket Protocol,2024-01-16,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0690,Passed,Passed,Failed,Excluded,EXC-014,Vulnerability in an aggregator or router,N/A
+CAN-222,Magpie Protocol,2024-04-23,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0762,Passed,Passed,Failed,Excluded,EXC-015,Vulnerability in an aggregator or router,N/A
+CAN-223,Li.Fi,2024-07-16,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,Failed,Excluded,EXC-016,Vulnerability in an aggregator or router,N/A
+CAN-224,Transit Finance,2026-05-13,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1175,Passed,Passed,Failed,Excluded,EXC-017,Vulnerability in an aggregator or router,N/A
+CAN-225,Zcash Counterfeiting Flaw,2019-02-05,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,Failed,Excluded,EXC-018,Vulnerability in an underlying chain or execution engine,N/A
+CAN-226,Optimism Infinite OETH Duplication,2022-02-02,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,Failed,Excluded,EXC-019,Vulnerability in an underlying chain or execution engine,N/A
+CAN-227,Aurora Engine Infinite ETH Inflation,2022-04-26,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,Failed,Excluded,EXC-020,Vulnerability in an underlying chain or execution engine,N/A
+CAN-228,Fuel Network Bridge reverted-message withdrawal,2024-07-08,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Failed,Not assessed,Excluded,EXC-021,Vulnerability never reachable in production,N/A
+CAN-229,Wintermute,2022-09-20,Day,Public feeds and web search,Rekt News Leaderboard,RAW-0407,Failed,Not assessed,Not assessed,Excluded,EXC-022,Attacked system is not a bridge,"A key of a market maker was compromised. The attacked system was not a bridge, so the event fails the scope test."
+CAN-230,Rainbow Bridge Fake Block Attempt,2022-08-20,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Failed,Not assessed,Excluded,EXC-023,Bridge checks rejected the attack attempt,N/A
+CAN-231,BiFi (BTC deposit service),2022-07-08,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,N/A,Attack,CMP-003,N/A,N/A
+CAN-232,ChainSwap (first exploit),2021-07-02,Day,Targeted search,Targeted search: primary sources,N/A,Unresolved,Unresolved,Unresolved,Watchlist,WCH-001,Insufficient evidence to resolve admission tests,N/A
+CAN-233,TeleSwap,2026-07-15,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-1252,Unresolved,Unresolved,Unresolved,Watchlist,WCH-002,Insufficient evidence to resolve admission tests,N/A
+CAN-234,Threshold tBTC optimistic mint attempt,2026-05-19,Day,Targeted search,Targeted search: primary sources,N/A,Unresolved,Unresolved,Unresolved,Watchlist,WCH-003,Insufficient evidence to resolve admission tests,"This attempted mint in May 2026 is separate from the March 2026 tBTC disclosure. Sources do not describe it in enough detail to apply the admission tests, so it remains on the watchlist."
+CAN-235,ChainConnect,2026-07-26,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1273,Unresolved,Unresolved,Unresolved,Watchlist,WCH-004,Insufficient evidence to resolve admission tests,N/A
+CAN-236,Oraichain EVM cross-chain mint,2026-08-09,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-1292,Unresolved,Unresolved,Unresolved,Watchlist,WCH-005,Insufficient evidence to resolve admission tests,N/A
+CAN-237,Quicksilver unbacked qAsset mint,2026-06-21,Day,Targeted search,Targeted search: primary sources,N/A,Unresolved,Unresolved,Unresolved,Watchlist,WCH-006,Insufficient evidence to resolve admission tests,N/A
+CAN-238,VIA Labs gateway authentication,2026-07-13,Day,Targeted search,Targeted search: primary sources,N/A,Unresolved,Unresolved,Unresolved,Watchlist,WCH-007,Insufficient evidence to resolve admission tests,N/A
+CAN-239,ZKCross off-chain release handler,2025-08-20,Day,Targeted search,Targeted search: primary sources,N/A,Unresolved,Unresolved,Unresolved,Watchlist,WCH-008,Insufficient evidence to resolve admission tests,N/A
+CAN-240,Marvin Inu,2022-04-15,Day,Targeted search,Targeted search: primary sources,N/A,Unresolved,Unresolved,Unresolved,Watchlist,WCH-009,Insufficient evidence to resolve admission tests,"One study lists a leaked private key of an attester custodian, and the bridge was paused, but no source quantifies the loss or gives a technical account. The evidence does not decide the admission tests, so the event remains on the watchlist."
+CAN-241,Garden Finance (solver),2026-07-26,Day,Public feeds and web search,SlowMist Hacked (Bridge Category),RAW-1274,Passed,Passed,N/A,Attack,CMP-027,N/A,N/A
+CAN-242,Squid Game Coin (2024),2024-04-09,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0751,Failed,Not assessed,Not assessed,Excluded,EXC-024,Attacked system is not a bridge,"The attacker used a swap-logic flaw in a single-chain token contract on BNB Chain, and no value crossed between chains. The attacked system was not a bridge, so the event fails the scope test."
+CAN-243,Poly Network CMCC,2024-08-12,Day,Public feeds and web search,DeFiLlama Hacks Dataset,RAW-0833,Unresolved,Unresolved,Unresolved,Watchlist,WCH-010,Insufficient evidence to resolve admission tests,"A bridge-contract exploit of about $5M took place in August 2024, but no root-cause analysis has been published. The stage and class cannot be assigned, so the event remains on the watchlist."
+CAN-244,MANTRA Chain (Cosmos EVM),2026-08-20,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,Failed,Excluded,EXC-025,Vulnerability in an underlying chain or execution engine,"An accounting inconsistency between Cosmos EVM and the Cosmos SDK let the attacker create token balances on MANTRA Chain, and IBC and bridges only carried the stolen tokens away. The vulnerability was in the underlying chain, so the event fails the stage test."
+CAN-245,TAC (Cosmos EVM),2026-08-22,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,Failed,Excluded,EXC-026,Vulnerability in an underlying chain or execution engine,"The attacker used the same accounting inconsistency between Cosmos EVM and the Cosmos SDK on TAC, and bridges only carried the stolen tokens away. The vulnerability was in the underlying chain, so the event fails the stage test."
+CAN-246,KiiChain (Cosmos EVM),2026-08-22,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,Failed,Excluded,EXC-027,Vulnerability in an underlying chain or execution engine,"The attacker used the same accounting inconsistency between Cosmos EVM and the Cosmos SDK on KiiChain, and part of the tokens left through a bridge afterwards. The vulnerability was in the underlying chain, so the event fails the stage test."
+CAN-247,Stake DAO (vsdCRV OFT),2026-05-27,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,N/A,Attack,CMP-024,N/A,N/A
+CAN-248,Garden Finance (2025 solver key),2025-10-30,Day,Targeted search,Targeted search: primary sources,N/A,Failed,Not assessed,Not assessed,Excluded,EXC-028,Attacked system is not a bridge,"The attacker obtained the SSH key of an independent solver and drained the balances of the solver, and no bridge contract was compromised. The attacked system was not a bridge, so the event fails the scope test."
+CAN-249,Syndicate (Commons),2026-04-29,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,N/A,Attack,CMP-022,N/A,N/A
+CAN-250,DIMO (Wormhole),2025-11-07,Day,Targeted search,Targeted search: primary sources,N/A,Passed,Passed,N/A,Attack,CMP-019,N/A,N/A
+CAN-251,Namada MASP IBC drain,2026-06-18,Day,Targeted search,Targeted search: primary sources,N/A,Unresolved,Unresolved,Unresolved,Watchlist,WCH-011,Insufficient evidence to resolve admission tests,"About $600K was swept from the shielded pool of Namada over IBC, but Namada has not published a root cause. The stage and class cannot be assigned, so the event remains on the watchlist."
+CAN-252,Hector Network bridge,2023-06-02,Day,Targeted search,Targeted search: primary sources,N/A,Unresolved,Unresolved,Unresolved,Watchlist,WCH-012,Insufficient evidence to resolve admission tests,"An unlimited USDC approval to a bridge contract in beta was abused for 650,000 USDC, but no technical account identifies the contract or the failed check. The event cannot be classified, so it remains on the watchlist."
+CAN-253,402bridge,2025-10-28,Day,Targeted search,Targeted search: primary sources,N/A,Unresolved,Unresolved,Unresolved,Watchlist,WCH-013,Insufficient evidence to resolve admission tests,"The attacker obtained an admin key stored on the server of the team and moved USDC that users had approved. The sources do not show value crossing chains through the service, so the scope test cannot be decided, and the event remains on the watchlist."

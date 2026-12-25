@@ -1,0 +1,58 @@
+Record_ID,Transaction_stage,Affected_runtime,Vulnerability_class_ID,Corresponding_technique
+EXP-001,Observation,Off-chain software,VC-01,No
+EXP-002,Attestation,Off-chain software,VC-03,No
+EXP-003,Attestation,EVM,VC-03,No
+EXP-004,Observation,Off-chain software,VC-01,No
+EXP-005,Observation,Off-chain software,VC-01,No
+EXP-006,Attestation,EVM,VC-11,Yes
+EXP-007,Observation,Off-chain software,VC-01,No
+EXP-008,Execution,EVM,VC-10,Yes
+EXP-009,Execution,EVM,VC-10,Yes
+EXP-011,Execution,EVM,VC-09,Yes
+EXP-012,Observation,EVM,VC-01,Yes
+EXP-013,Attestation,SVM,VC-03,Yes
+EXP-014,Observation,EVM,VC-01,Yes
+EXP-015,Observation,Off-chain software,VC-01,No
+EXP-016,Attestation,EVM,VC-08,Yes
+EXP-017,Attestation,EVM,VC-02,No
+EXP-018,Attestation,Chain module,VC-04,No
+EXP-020,Execution,EVM,VC-09,Yes
+EXP-021,Execution,EVM,VC-10,Yes
+EXP-022,Execution,EVM,VC-08,Yes
+EXP-023,Execution,EVM,VC-11,Yes
+EXP-024,Execution,EVM,VC-07,Yes
+EXP-025,Execution,EVM,VC-08,Yes
+EXP-026,Attestation,EVM,VC-08,Yes
+EXP-027,Attestation,EVM,VC-11,Yes
+EXP-028,Execution,EVM,VC-07,Yes
+EXP-029,Observation,Chain module,VC-01,No
+EXP-030,Attestation,EVM,VC-04,No
+EXP-031,Attestation,EVM,VC-03,No
+EXP-032,Observation,Chain module,VC-01,No
+EXP-033,Execution,EVM,VC-09,Yes
+EXP-034,Attestation,EVM,VC-11,Yes
+EXP-036,Execution,EVM,VC-02,No
+EXP-038,Attestation,EVM,VC-04,No
+EXP-039,Execution,EVM,VC-09,Yes
+EXP-040,Observation,Off-chain software,VC-01,No
+EXP-041,Attestation,Off-chain software,VC-03,No
+EXP-042,Execution,EVM,VC-07,Yes
+EXP-043,Attestation,EVM,VC-06,No
+EXP-044,Observation,Off-chain software,VC-01,No
+EXP-045,Observation,Chain module,VC-01,No
+EXP-046,Attestation,EVM,VC-04,No
+EXP-047,Execution,CosmWasm,VC-07,No
+EXP-048,Execution,EVM,VC-07,Yes
+EXP-049,Attestation,EVM,VC-04,No
+EXP-050,Observation,Off-chain software,VC-01,No
+EXP-051,Execution,SVM,VC-10,Yes
+EXP-052,Attestation,Cardano,VC-06,No
+EXP-053,Execution,EVM,VC-07,Yes
+EXP-054,Observation,Off-chain software,VC-01,No
+EXP-055,Execution,Chain module,VC-10,No
+EXP-010,Execution,EVM,VC-10,Yes
+EXP-056,Execution,EVM,VC-07,Yes
+EXP-057,Execution,EVM,VC-09,Yes
+EXP-035,Observation,EVM,VC-01,Yes
+EXP-037,Execution,EVM,VC-11,Yes
+EXP-019,Execution,EVM,VC-09,Yes

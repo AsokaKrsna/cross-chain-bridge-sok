@@ -1,0 +1,758 @@
+{
+ "admitted": 107,
+ "admitted_feeds": 60,
+ "admitted_targeted": 47,
+ "alternative_exploit_loss_pct": 59.727599,
+ "alternative_exploit_share_pct": 72.619048,
+ "alternative_exploits": 61,
+ "attacks": 84,
+ "attacks_100m": 8,
+ "attacks_100m_by_type": {
+  "CBA": 4,
+  "EBA": 4
+ },
+ "attacks_2026": {
+  "CBA": 8,
+  "EBA": 26,
+  "total": 34
+ },
+ "attestation_100m": {
+  "BSC Token Hub": 110000000.0,
+  "Nomad": 190000000.0,
+  "Poly Network": 600000000.0,
+  "Wormhole": 320000000.0
+ },
+ "attestation_100m_loss": 1220000000.0,
+ "attestation_classes": 6,
+ "big_compromise_total_pct": 39.060545,
+ "big_exploit_total_pct": 41.187437,
+ "bridge_before_deployment": [
+  "BridgeFuzz",
+  "SmartAxe"
+ ],
+ "bridge_cross_chain_scope": 11,
+ "bridge_on_deployed": 10,
+ "bridge_specific_defense_works": 86,
+ "bridge_techniques": 12,
+ "candidates": 253,
+ "catalog_azad": {
+  "in_registers": 39,
+  "rows": 43
+ },
+ "catalog_wu": {
+  "in_registers": 36,
+  "rows": 49
+ },
+ "cc02_split_2023": {
+  "after": 8,
+  "after_n": 20,
+  "before": 2,
+  "before_n": 7
+ },
+ "cc02_split_2024": {
+  "after": 8,
+  "after_n": 15,
+  "before": 2,
+  "before_n": 12
+ },
+ "cc02_split_2025": {
+  "after": 7,
+  "after_n": 14,
+  "before": 3,
+  "before_n": 13
+ },
+ "class_agnostic_techniques": 14,
+ "class_disclosures": {
+  "VC-01": 4,
+  "VC-02": 2,
+  "VC-03": 3,
+  "VC-04": 8,
+  "VC-07": 2,
+  "VC-08": 2,
+  "VC-10": 2
+ },
+ "class_exploits": {
+  "VC-01": 15,
+  "VC-02": 2,
+  "VC-03": 5,
+  "VC-04": 5,
+  "VC-06": 2,
+  "VC-07": 7,
+  "VC-08": 4,
+  "VC-09": 6,
+  "VC-10": 6,
+  "VC-11": 5
+ },
+ "classes_before_2024": {
+  "CC-01": 8,
+  "CC-02": 2,
+  "CC-03": 2
+ },
+ "classes_from_2024": {
+  "CC-01": 5,
+  "CC-02": 8,
+  "CC-03": 2
+ },
+ "classes_with_disclosures": 7,
+ "classes_with_exploits": 10,
+ "classified_records": 80,
+ "classified_records_by_type": {
+  "disclosures": 23,
+  "exploits": 57
+ },
+ "components": {
+  "Accounting logic": 6,
+  "Approval and external-call handling": 6,
+  "Cryptographic primitive": 2,
+  "Deposit contract or observer": 7,
+  "Message attestation": 3,
+  "Mint or release contract": 10,
+  "Off-chain relayer": 8,
+  "Proof verification": 6,
+  "Signature or threshold verification": 7,
+  "Upgrade management": 2
+ },
+ "components_total": 10,
+ "compromise_classes": {
+  "CC-01": 13,
+  "CC-02": 10,
+  "CC-03": 4
+ },
+ "compromise_loss": 1493384000.0,
+ "compromise_loss_pct": 50.416934,
+ "compromise_share_bootstrap": [
+  20.904086,
+  82.041297
+ ],
+ "compromise_verification": {
+  "Externally verified": 24,
+  "Hash-time-locked swap": 1,
+  "Natively verified": 1,
+  "Optimistically verified": 1
+ },
+ "compromises": 27,
+ "corresponding": 30,
+ "corresponding_by_class": {
+  "VC-01": 3,
+  "VC-03": 1,
+  "VC-07": 6,
+  "VC-08": 4,
+  "VC-09": 6,
+  "VC-10": 5,
+  "VC-11": 5
+ },
+ "corresponding_by_runtime": {
+  "EVM": 28,
+  "SVM": 2
+ },
+ "corresponding_by_stage": {
+  "Attestation": 6,
+  "Execution": 21,
+  "Observation": 3
+ },
+ "corresponding_reviewer2": 30,
+ "corresponding_reviewer2_agnostic": 44,
+ "corresponding_timing": {
+  "Earlier year": 26,
+  "Later year": 1,
+  "Same year": 3
+ },
+ "corresponding_with_agnostic": 39,
+ "cwe_agreed": 8,
+ "cwe_verdicts": {
+  "Clean": 2,
+  "Contested": 5,
+  "No counterpart": 2,
+  "Uncodeable": 2
+ },
+ "defense_works": 166,
+ "designs": 71,
+ "designs_other_property": 30,
+ "designs_security": 41,
+ "designs_total": 71,
+ "disclosure_components": {
+  "Accounting logic": 1,
+  "Deposit contract or observer": 4,
+  "Mint or release contract": 5,
+  "Off-chain relayer": 1,
+  "Proof verification": 7,
+  "Signature or threshold verification": 3,
+  "Upgrade management": 2
+ },
+ "disclosure_stages": {
+  "Attestation": 10,
+  "Execution": 8,
+  "Observation": 5
+ },
+ "disclosures": 23,
+ "disclosures_by_runtime": {
+  "Chain module": 6,
+  "EVM": 9,
+  "Move": 1,
+  "NEAR": 2,
+  "Off-chain software": 1,
+  "SVM": 1,
+  "ZK circuit": 3
+ },
+ "disclosures_corresponding": 5,
+ "disclosures_corresponding_by_runtime": {
+  "EVM": 4,
+  "SVM": 1
+ },
+ "disclosures_corresponding_by_stage": {
+  "Attestation": 1,
+  "Execution": 4
+ },
+ "disclosures_corresponding_timing": {
+  "Earlier year": 3,
+  "Same year": 2
+ },
+ "disclosures_outside_evm": 14,
+ "disclosures_targeted": 23,
+ "disclosures_without_outside_evm": 13,
+ "disclosures_without_technique": 18,
+ "duplicates": 19,
+ "early": {
+  "attacks": 50,
+  "exploits": 31,
+  "pct": 62.0,
+  "wilson": [
+   48.150447,
+   74.137211
+  ]
+ },
+ "events": 217,
+ "exclusion_reasons": {
+  "Attacked system is not a bridge": 7,
+  "Bridge checks rejected the attack attempt": 1,
+  "Insufficient evidence to resolve admission tests": 13,
+  "User error, not a vulnerability": 1,
+  "Vulnerability confined to a single-chain application": 3,
+  "Vulnerability in an aggregator or router": 7,
+  "Vulnerability in an underlying chain or execution engine": 6,
+  "Vulnerability never reachable in production": 3
+ },
+ "exclusion_test": {
+  "Attacked system is not a bridge": [
+   "Scope test"
+  ],
+  "Bridge checks rejected the attack attempt": [
+   "Threat-enabler test"
+  ],
+  "User error, not a vulnerability": [
+   "Threat-enabler test"
+  ],
+  "Vulnerability confined to a single-chain application": [
+   "Stage test"
+  ],
+  "Vulnerability in an aggregator or router": [
+   "Stage test"
+  ],
+  "Vulnerability in an underlying chain or execution engine": [
+   "Stage test"
+  ],
+  "Vulnerability never reachable in production": [
+   "Threat-enabler test"
+  ]
+ },
+ "execution_classes": {
+  "VC-02": 1,
+  "VC-07": 7,
+  "VC-08": 2,
+  "VC-09": 6,
+  "VC-10": 6,
+  "VC-11": 2
+ },
+ "exploit_loss": 1468684248.0,
+ "exploit_loss_pct": 49.583066,
+ "exploit_share_bootstrap": [
+  17.958703,
+  79.095914
+ ],
+ "exploit_share_pct": 67.857143,
+ "exploit_share_wilson": [
+  57.278561,
+  76.873877
+ ],
+ "exploits": 57,
+ "exploits_2026": 26,
+ "exploits_2026_pct": 45.614035,
+ "exploits_baseline": 44,
+ "exploits_beyond_baseline": [
+  "EXP-002",
+  "EXP-006",
+  "EXP-017",
+  "EXP-019",
+  "EXP-021",
+  "EXP-030",
+  "EXP-036",
+  "EXP-041",
+  "EXP-043",
+  "EXP-045",
+  "EXP-049",
+  "EXP-052",
+  "EXP-056"
+ ],
+ "exploits_low_complexity": 52,
+ "exploits_no_privileges": 54,
+ "exploits_no_requirements": 47,
+ "exploits_outside_evm": 20,
+ "exploits_with_loss": 57,
+ "extra_with_agnostic_runtimes": {
+  "EVM": 9
+ },
+ "failed_first_review": 105,
+ "failed_other_test": 21,
+ "failed_scope_test": 112,
+ "feed_2026_pct": 43.333333,
+ "feed_attacks": 60,
+ "feed_attacks_2026": 26,
+ "fisher_p_2024": 0.107094,
+ "focus": {
+  "Bridge-specific": 120,
+  "Contract-specific": 181,
+  "Neither": 4
+ },
+ "focus_defense_works": {
+  "Bridge-specific": 86,
+  "Contract-specific": 80
+ },
+ "gap_class_corresponding": 0,
+ "gap_class_disclosures_corresponding": 0,
+ "general_before_deployment": 65,
+ "general_cross_chain_scope": 0,
+ "general_evm": 72,
+ "general_models_only": 1,
+ "general_on_deployed_only": 15,
+ "general_other_onchain": 7,
+ "infrastructure_designs": 4,
+ "lit_excluded": 611,
+ "lit_included": 305,
+ "lit_keyword_removed": 31,
+ "lit_records": 947,
+ "lit_screened": 916,
+ "llm_excluded": 1068,
+ "llm_missed": {
+  "compromises": 2,
+  "exploits": 7
+ },
+ "loss_sandbox": 1496784.0,
+ "no_trusted_asset_designs": 14,
+ "not_admitted": 146,
+ "observation_classes": [
+  "VC-01"
+ ],
+ "observation_not_evm": 12,
+ "other_bridge": 3,
+ "other_works": 139,
+ "outside_attestation": 39,
+ "outside_attestation_by_reviewer": {
+  "final": 39,
+  "reviewer2": 41
+ },
+ "preliminary_out_of_scope": 32,
+ "preliminary_removed": 33,
+ "reliability_asset": {
+  "agreed": 24,
+  "kappa": 0.767635,
+  "n": 28,
+  "pabak": 0.714286,
+  "pct": 85.714286
+ },
+ "reliability_attack_labels": {
+  "Affected_component": {
+   "agreed": 66,
+   "ci": [
+    0.697787,
+    0.896564
+   ],
+   "kappa": 0.799929,
+   "n": 80,
+   "pct": 82.5
+  },
+  "CVSS_attack_complexity": {
+   "agreed": 74,
+   "ci": [
+    0.421053,
+    0.894737
+   ],
+   "kappa": 0.6875,
+   "n": 80,
+   "pct": 92.5
+  },
+  "CVSS_attack_requirements": {
+   "agreed": 68,
+   "ci": [
+    0.333333,
+    0.767667
+   ],
+   "kappa": 0.562044,
+   "n": 80,
+   "pct": 85.0
+  },
+  "CVSS_privileges_required": {
+   "agreed": 77,
+   "ci": [
+    0.478827,
+    1.0
+   ],
+   "kappa": 0.784367,
+   "n": 80,
+   "pct": 96.25
+  },
+  "Transaction_stage": {
+   "agreed": 71,
+   "ci": [
+    0.71415,
+    0.924635
+   ],
+   "kappa": 0.828162,
+   "n": 80,
+   "pct": 88.75
+  },
+  "Vulnerability_class_ID": {
+   "agreed": 69,
+   "ci": [
+    0.742581,
+    0.925331
+   ],
+   "kappa": 0.841241,
+   "n": 80,
+   "pct": 86.25
+  }
+ },
+ "reliability_infrastructure": {
+  "agreed": 39,
+  "kappa": 0.643478,
+  "n": 41,
+  "pabak": 0.902439,
+  "pct": 95.121951
+ },
+ "reliability_runtime": {
+  "agreed": 50,
+  "kappa": 0.774704,
+  "n": 57,
+  "pabak": 0.754386,
+  "pct": 87.719298
+ },
+ "reliability_scope": {
+  "agreed": 52,
+  "kappa": 0.753247,
+  "n": 57,
+  "pabak": 0.824561,
+  "pct": 91.22807
+ },
+ "reliability_upgrade": {
+  "agreed": 37,
+  "kappa": 0.305085,
+  "n": 41,
+  "pabak": 0.804878,
+  "pct": 90.243902
+ },
+ "reports": 1303,
+ "reports_by_feed": {
+  "DeFiLlama Hacks Dataset": 956,
+  "Immunefi Bug Bounty Reviews": 6,
+  "Rekt News Leaderboard": 312,
+  "SlowMist Hacked (Bridge Category)": 19,
+  "Web search": 10
+ },
+ "reports_feeds": 1293,
+ "route_identified": {
+  "Bridge-security query": 372,
+  "Prior-study references": 114,
+  "Smart-contract security query": 455,
+  "Snowballing": 6
+ },
+ "route_included": {
+  "Bridge-security query": 67,
+  "Prior-study references": 99,
+  "Smart-contract security query": 134,
+  "Snowballing": 5
+ },
+ "ruled": 41,
+ "ruled_failed": 28,
+ "runtime": {
+  "Cardano": 1,
+  "Chain module": 5,
+  "CosmWasm": 1,
+  "EVM": 37,
+  "Off-chain software": 11,
+  "SVM": 2
+ },
+ "runtime_by_stage": {
+  "Attestation": {
+   "Cardano": 1,
+   "Chain module": 1,
+   "EVM": 13,
+   "Off-chain software": 2,
+   "SVM": 1
+  },
+  "Execution": {
+   "Chain module": 1,
+   "CosmWasm": 1,
+   "EVM": 21,
+   "SVM": 1
+  },
+  "Observation": {
+   "Chain module": 3,
+   "EVM": 3,
+   "Off-chain software": 9
+  }
+ },
+ "sample_approach": {
+  "agreed": 14,
+  "alpha_masi": 0.877551,
+  "n": 16
+ },
+ "sample_classes": {
+  "agreed": 6,
+  "alpha_masi": 0.517397,
+  "n": 16
+ },
+ "sample_mechanism": {
+  "agreed": 5,
+  "alpha_masi": 0.313021,
+  "n": 11
+ },
+ "sample_scope": {
+  "agreed": 14,
+  "kappa": 0.8,
+  "n": 16
+ },
+ "sample_trust": {
+  "agreed": 7,
+  "alpha_masi": 0.56585,
+  "n": 11
+ },
+ "screen_all": {
+  "agreed": 863,
+  "ci": [
+   0.835995,
+   0.903255
+  ],
+  "disagreements": 53,
+  "kappa": 0.87118,
+  "n": 916,
+  "pct": 94.213974
+ },
+ "settlement": {
+  "disagreements": 55,
+  "reviewer1": 50,
+  "reviewer2": 5
+ },
+ "signer_key_designs": 26,
+ "sources": {
+  "archived": 393,
+  "doi": 2,
+  "not_archivable": 0,
+  "records_sources": 395,
+  "urls": 375
+ },
+ "split_reports": 1,
+ "stage_loss_pct": {
+  "Attestation": 87.594014,
+  "Execution": 3.418553,
+  "Observation": 8.987432
+ },
+ "stage_median_loss": {
+  "Attestation": 6450000.0,
+  "Execution": 755000.0,
+  "Observation": 4250000.0
+ },
+ "stages": {
+  "Attestation": 18,
+  "Execution": 24,
+  "Observation": 15
+ },
+ "table_12": {
+  "disclosures_class": {
+   "VC-01": [
+    4,
+    0,
+    0
+   ],
+   "VC-02": [
+    2,
+    0,
+    0
+   ],
+   "VC-03": [
+    3,
+    1,
+    1
+   ],
+   "VC-04": [
+    8,
+    0,
+    0
+   ],
+   "VC-07": [
+    2,
+    1,
+    1
+   ],
+   "VC-08": [
+    2,
+    2,
+    0
+   ],
+   "VC-10": [
+    2,
+    1,
+    1
+   ]
+  },
+  "disclosures_runtime": {
+   "EVM": [
+    9,
+    4,
+    2
+   ],
+   "Off-chain software": [
+    1,
+    0,
+    0
+   ],
+   "Other on-chain runtimes": [
+    10,
+    1,
+    1
+   ],
+   "ZK circuits": [
+    3,
+    0,
+    0
+   ]
+  },
+  "disclosures_stage": {
+   "Attestation": [
+    10,
+    1,
+    1
+   ],
+   "Execution": [
+    8,
+    4,
+    2
+   ],
+   "Observation": [
+    5,
+    0,
+    0
+   ]
+  },
+  "exploits_class": {
+   "VC-01": [
+    15,
+    3,
+    1
+   ],
+   "VC-02": [
+    2,
+    0,
+    0
+   ],
+   "VC-03": [
+    5,
+    1,
+    0
+   ],
+   "VC-04": [
+    5,
+    0,
+    0
+   ],
+   "VC-06": [
+    2,
+    0,
+    0
+   ],
+   "VC-07": [
+    7,
+    6,
+    6
+   ],
+   "VC-08": [
+    4,
+    4,
+    3
+   ],
+   "VC-09": [
+    6,
+    6,
+    6
+   ],
+   "VC-10": [
+    6,
+    5,
+    5
+   ],
+   "VC-11": [
+    5,
+    5,
+    5
+   ]
+  },
+  "exploits_runtime": {
+   "EVM": [
+    37,
+    28,
+    25
+   ],
+   "Off-chain software": [
+    11,
+    0,
+    0
+   ],
+   "Other on-chain runtimes": [
+    9,
+    2,
+    1
+   ]
+  },
+  "exploits_stage": {
+   "Attestation": [
+    18,
+    6,
+    4
+   ],
+   "Execution": [
+    24,
+    21,
+    21
+   ],
+   "Observation": [
+    15,
+    3,
+    1
+   ]
+  }
+ },
+ "targeted_candidates": 69,
+ "techniques": 92,
+ "techniques_evm": 82,
+ "techniques_evm_only": 80,
+ "total_loss": 2962068248.0,
+ "upgrade_design_names": [
+  "Gravity",
+  "Harmonia"
+ ],
+ "upgrade_designs": 2,
+ "upper_bound_losses": {
+  "Wanchain (Cardano\u2013BNB)": 9000000.0
+ },
+ "watchlist": 13,
+ "with_catalog_compromises": {
+  "attacks": 86,
+  "exploits": 57,
+  "pct": 66.27907
+ },
+ "without_technique": 27,
+ "without_technique_outside_evm": 18,
+ "years": 6,
+ "years_compromises_not_fewer": [
+  2023,
+  2025
+ ]
+}

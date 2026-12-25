@@ -1,0 +1,1304 @@
+Report_ID,Report_title,Source_feed,Reported_date,Date_precision,Original_URL,LLM1_GPT-5.3_verdict,LLM2_Claude-Opus-4.6_verdict,LLM3_Gemini-3.1-Pro_verdict,Screening_verdict,Outcome_after_screening
+RAW-0001,Sky Remote Code Execution Bugfix Review,Immunefi Bug Bounty Reviews,Not reported,N/A,https://immunefi.com/blog/bug-fix-reviews/sky-remote-code-execution-bugfix-review/,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0002,Top 3 Bugs from the ThunderNFT Invite Only Program,Immunefi Bug Bounty Reviews,Not reported,N/A,https://immunefi.com/blog/bug-fix-reviews/top-3-bugs-from-the-thundernft-invite-only-program/,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0003,Top 3 Bugs from the Shardeum Ancillaries Audit Competition,Immunefi Bug Bounty Reviews,Not reported,N/A,https://immunefi.com/blog/bug-fix-reviews/top-3-bugs-from-the-shardeum-ancillaries-audit-competition/,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0004,Top 3 Bugs from the Shardeum Core Audit Competition,Immunefi Bug Bounty Reviews,Not reported,N/A,https://immunefi.com/blog/bug-fix-reviews/top-3-bugs-from-the-shardeum-core-audit-competition/,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0005,Top 5 Bugs from the Fuel Attackathon,Immunefi Bug Bounty Reviews,Not reported,N/A,https://immunefi.com/blog/bug-fix-reviews/top-5-bugs-from-the-fuel-attackathon/,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0006,Raydium Tick Manipulation Bugfix Review,Immunefi Bug Bounty Reviews,Not reported,N/A,https://immunefi.com/blog/bug-fix-reviews/raydium-tick-manipulation-bugfix-review/,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0007,Every Major DeFi Hack in 2026 So Far | Bridge Exploits Dominate - Phemex,Web search,Not reported,N/A,https://phemex.com/blogs/defi-hacks-2026-bridge-exploits-explained,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0008,Bridge Exploit attacks in 2026 - Blockchain Breaches,Web search,Not reported,N/A,https://www.blockchainbreaches.com/en/year/2026/attack/bridge,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0009,Crypto Bridge Hacks Top $328M in 2026 as Cross-Chain Exploits Accelerate,Web search,Not reported,N/A,https://www.cryptotimes.io/2026/05/18/crypto-bridge-hacks-top-328m-in-2026-as-cross-chain-exploits-accelerate/,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0010,The 2026 DeFi Bridge Hack Wave | Answer | Studio Global AI,Web search,Not reported,N/A,https://www.studioglobal.ai/discover/answers/what-happened-in-the-2026-wave-of-6a12703dc9732285162d0f27,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0011,$340M Lost: 14 Crypto Hacks 2026 Targeting Bridges,Web search,Not reported,N/A,https://www.coingabbar.com/en/crypto-currency-news/crypto-hacks-2026-14-bridge-attacks-security-concerns,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0012,Top Crypto Hacks of 2026: Bridge Exploits Lead $750M+ in Losses,Web search,Not reported,N/A,https://coinwy.com/top-crypto-hacks-2026/,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0013,Why crypto bridges still get hacked in 2026 | 1inch Blog,Web search,Not reported,N/A,https://1inch.com/blog/post/the-biggest-bridge-hacks-in-2026,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0014,Top Crypto Hacks of 2026: Bridge Exploits and Sophisticated ... - KuCoin,Web search,Not reported,N/A,https://www.kucoin.com/blog/top-crypto-hacks-2026-bridge-exploits,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0015,Bridge hacks back in vogue as Verus exploit brings 2026 total to $329M,Web search,Not reported,N/A,https://protos.com/bridge-hacks-back-in-vogue-as-verus-exploit-brings-2026-total-to-329m/,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0016,Anatomy of 2026&#x27;s Bridge Exploits | Mintlayer Blog,Web search,Not reported,N/A,https://www.mintlayer.com/blog/anatomy-of-2026-bridge-exploits/,In scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0017,Bitcoinica,DeFiLlama Hacks Dataset,2012-03-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0018,Bitfloor,DeFiLlama Hacks Dataset,2012-09-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0019,Inputs.io,DeFiLlama Hacks Dataset,2013-10-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0020,Bitcash,DeFiLlama Hacks Dataset,2013-11-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0021,Mt. Gox,DeFiLlama Hacks Dataset,2014-02-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0022,Picostocks,DeFiLlama Hacks Dataset,2014-02-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0023,Flexcoin,DeFiLlama Hacks Dataset,2014-03-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0024,Mintpal,DeFiLlama Hacks Dataset,2014-07-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0025,Cryptsy,DeFiLlama Hacks Dataset,2014-07-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0026,Bitstamp,DeFiLlama Hacks Dataset,2015-01-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0027,796,DeFiLlama Hacks Dataset,2015-01-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0028,BTER,DeFiLlama Hacks Dataset,2015-02-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0029,KipCoin,DeFiLlama Hacks Dataset,2015-02-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0030,ShapeShift,DeFiLlama Hacks Dataset,2016-04-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0031,Gatecoin,DeFiLlama Hacks Dataset,2016-05-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0032,The DAO,DeFiLlama Hacks Dataset,2016-06-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0033,Bitfinex,DeFiLlama Hacks Dataset,2016-08-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0034,Bitcurex,DeFiLlama Hacks Dataset,2016-10-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0035,Yapizon,DeFiLlama Hacks Dataset,2017-04-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0036,Parity,DeFiLlama Hacks Dataset,2017-07-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0037,CoinDash,DeFiLlama Hacks Dataset,2017-07-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0038,Parity Multisig,DeFiLlama Hacks Dataset,2017-11-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0039,Tether,DeFiLlama Hacks Dataset,2017-11-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0040,NiceHash,DeFiLlama Hacks Dataset,2017-12-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0041,Youbit,DeFiLlama Hacks Dataset,2017-12-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0042,EtherDelta,DeFiLlama Hacks Dataset,2017-12-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0043,Coincheck,DeFiLlama Hacks Dataset,2018-01-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0044,BitGrail,DeFiLlama Hacks Dataset,2018-02-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0045,Coinsecure,DeFiLlama Hacks Dataset,2018-04-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0046,Gate,DeFiLlama Hacks Dataset,2018-04-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0047,BeautyChain,DeFiLlama Hacks Dataset,2018-04-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0048,SmartMesh,DeFiLlama Hacks Dataset,2018-04-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0049,MonaCoin,DeFiLlama Hacks Dataset,2018-05-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0050,Bitcoin Gold,DeFiLlama Hacks Dataset,2018-05-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0051,Verge,DeFiLlama Hacks Dataset,2018-05-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0052,ZenCash,DeFiLlama Hacks Dataset,2018-06-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0053,Coinrail,DeFiLlama Hacks Dataset,2018-06-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0054,Bithumb,DeFiLlama Hacks Dataset,2018-06-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0055,KICKICO,DeFiLlama Hacks Dataset,2018-07-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0056,EOSBet,DeFiLlama Hacks Dataset,2018-09-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0057,NewDex,DeFiLlama Hacks Dataset,2018-09-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0058,Zaif,DeFiLlama Hacks Dataset,2018-09-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0059,SpankChain,DeFiLlama Hacks Dataset,2018-10-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0060,EosRoyale,DeFiLlama Hacks Dataset,2018-10-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0061,EOSCast,DeFiLlama Hacks Dataset,2018-10-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0062,FFGame,DeFiLlama Hacks Dataset,2018-11-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0063,EOSDice,DeFiLlama Hacks Dataset,2018-11-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0064,EOS.WIN,DeFiLlama Hacks Dataset,2018-11-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0065,AurumCoin,DeFiLlama Hacks Dataset,2018-11-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0066,HireVibes AirDropsDAC,DeFiLlama Hacks Dataset,2018-11-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0067,EOS Lelego,DeFiLlama Hacks Dataset,2018-11-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0068,Vertcoin,DeFiLlama Hacks Dataset,2018-12-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0069,EOS Max,DeFiLlama Hacks Dataset,2018-12-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0070,ToBet,DeFiLlama Hacks Dataset,2018-12-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0071,Ethereum Classic,DeFiLlama Hacks Dataset,2019-01-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0072,LocalBitcoins,DeFiLlama Hacks Dataset,2019-01-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0073,Coinbin,DeFiLlama Hacks Dataset,2019-02-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0074,DragonEx,DeFiLlama Hacks Dataset,2019-03-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0075,Etbox,DeFiLlama Hacks Dataset,2019-03-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0076,Coinbene,DeFiLlama Hacks Dataset,2019-03-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0077,TronCrush,DeFiLlama Hacks Dataset,2019-03-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0078,TronWow,DeFiLlama Hacks Dataset,2019-04-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0079,TronBank,DeFiLlama Hacks Dataset,2019-05-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0080,Binance,DeFiLlama Hacks Dataset,2019-05-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0081,Poker EOS,DeFiLlama Hacks Dataset,2019-05-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0082,Kraken,DeFiLlama Hacks Dataset,2019-06-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0083,GateHub,DeFiLlama Hacks Dataset,2019-06-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0084,Synthetix v1+v2,DeFiLlama Hacks Dataset,2019-06-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0085,Bitrue,DeFiLlama Hacks Dataset,2019-06-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0086,BitPoint,DeFiLlama Hacks Dataset,2019-07-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0087,CoinTiger (PTT),DeFiLlama Hacks Dataset,2019-08-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0088,Chain Fusion,DeFiLlama Hacks Dataset,2019-09-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0089,VinDAX,DeFiLlama Hacks Dataset,2019-11-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0090,Upbit,DeFiLlama Hacks Dataset,2019-11-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0091,VeChain,DeFiLlama Hacks Dataset,2019-12-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0092,Nuls,DeFiLlama Hacks Dataset,2019-12-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0093,LuckLambo104,DeFiLlama Hacks Dataset,2020-02-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0094,Altsbit,DeFiLlama Hacks Dataset,2020-02-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0095,Trinity Wallet,DeFiLlama Hacks Dataset,2020-02-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0096,Ooki,DeFiLlama Hacks Dataset,2020-02-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0097,MakerDAO,DeFiLlama Hacks Dataset,2020-03-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0098,Uniswap V1,DeFiLlama Hacks Dataset,2020-04-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0099,Hegic,DeFiLlama Hacks Dataset,2020-04-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0100,Bancor V3,DeFiLlama Hacks Dataset,2020-06-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0101,Vether,DeFiLlama Hacks Dataset,2020-07-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0102,Cashaa,DeFiLlama Hacks Dataset,2020-07-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0103,2gether,DeFiLlama Hacks Dataset,2020-07-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0104,Opyn,DeFiLlama Hacks Dataset,2020-08-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0105,OKEx,DeFiLlama Hacks Dataset,2020-08-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0106,Eterbase,DeFiLlama Hacks Dataset,2020-09-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0107,Coral,DeFiLlama Hacks Dataset,2020-09-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0108,SYFI,DeFiLlama Hacks Dataset,2020-09-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0109,Soda Protocol,DeFiLlama Hacks Dataset,2020-09-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0110,Eminence in prod,Rekt News Leaderboard,2020-09-28,Day,https://rekt.news/eminence-rekt-in-prod,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0111,Eminence,DeFiLlama Hacks Dataset,2020-09-28,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0112,Kucoin,Rekt News Leaderboard,2020-09-29,Day,https://rekt.news/epic-hack-homie,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0113,WLEO,DeFiLlama Hacks Dataset,2020-10-11,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0114,Harvest Finance,Rekt News Leaderboard,2020-10-26,Day,https://rekt.news/harvest-finance-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0115,EtherCrash,DeFiLlama Hacks Dataset,2020-10-30,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0116,Axion,DeFiLlama Hacks Dataset,2020-11-02,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0117,Ledger,DeFiLlama Hacks Dataset,2020-11-06,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0118,Grin,DeFiLlama Hacks Dataset,2020-11-08,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0119,Akropolis,Rekt News Leaderboard,2020-11-12,Day,https://rekt.news/akropolis-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0120,Value DeFi,Rekt News Leaderboard,2020-11-14,Day,https://rekt.news/value-defi-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0121,CheeseBank,DeFiLlama Hacks Dataset,2020-11-16,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0122,Hack Epidemic (Origin Protocol),Rekt News Leaderboard,2020-11-17,Day,https://rekt.news/hack-epidemic,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0123,Origin Protocol,DeFiLlama Hacks Dataset,2020-11-17,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0124,Pickle Finance,Rekt News Leaderboard,2020-11-22,Day,https://rekt.news/pickle-finance-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0125,Pickle,DeFiLlama Hacks Dataset,2020-11-22,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0126,Compounder Finance,Rekt News Leaderboard,2020-12-02,Day,https://rekt.news/deathbed-confessions-c3pr,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0127,Aeternity,DeFiLlama Hacks Dataset,2020-12-08,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0128,Nexus Mutual,DeFiLlama Hacks Dataset,2020-12-14,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0129,Warp Finance,Rekt News Leaderboard,2020-12-18,Day,https://rekt.news/warp-finance-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0130,Warp Protocol,DeFiLlama Hacks Dataset,2020-12-18,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0131,The One That Got Away,Rekt News Leaderboard,2020-12-20,Day,https://rekt.news/the-one-that-got-away,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0132,Exmo,DeFiLlama Hacks Dataset,2020-12-21,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0133,Livecoin,DeFiLlama Hacks Dataset,2020-12-24,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0134,Altilly,DeFiLlama Hacks Dataset,2020-12-26,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0135,LuBian,DeFiLlama Hacks Dataset,2020-12-28,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0136,Cover,Rekt News Leaderboard,2020-12-29,Day,https://rekt.news/cover-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0137,Cover Protocol,DeFiLlama Hacks Dataset,2020-12-29,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0138,Saddle Finance,Rekt News Leaderboard,2021-01-20,Day,https://rekt.news/saddle-finance-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0139,Badger DAO,DeFiLlama Hacks Dataset,2021-01-25,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0140,Cryptopia,DeFiLlama Hacks Dataset,2021-02-01,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0141,Yearn,Rekt News Leaderboard,2021-02-05,Day,https://rekt.news/yearn-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0142,Yearn Finance,DeFiLlama Hacks Dataset,2021-02-05,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0143,The Big Combo (Growth DeFi),Rekt News Leaderboard,2021-02-09,Day,https://rekt.news/the-big-combo,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0144,Growth DeFi,DeFiLlama Hacks Dataset,2021-02-09,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0145,BT Finance,DeFiLlama Hacks Dataset,2021-02-12,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0146,Alpha Finance,Rekt News Leaderboard,2021-02-13,Day,https://rekt.news/alpha-finance-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0147,Furucombo,Rekt News Leaderboard,2021-02-27,Day,https://rekt.news/furucombo-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0148,Seascape,DeFiLlama Hacks Dataset,2021-03-01,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0149,Meerkat Finance - BSC,Rekt News Leaderboard,2021-03-04,Day,https://rekt.news/meerkat-finance-bsc-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0150,Meerkat Finance,DeFiLlama Hacks Dataset,2021-03-04,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0151,Paid Network,Rekt News Leaderboard,2021-03-05,Day,https://rekt.news/paid-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0152,DODO,Rekt News Leaderboard,2021-03-09,Day,https://rekt.news/au-dodo-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0153,DODO AMM,DeFiLlama Hacks Dataset,2021-03-09,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0154,Roll,Rekt News Leaderboard,2021-03-14,Day,https://rekt.news/roll-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0155,Deus DAO,Rekt News Leaderboard,2021-03-15,Day,https://rekt.news/deus-dao-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0156,DEUS Finance,DeFiLlama Hacks Dataset,2021-03-15,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0157,PancakeSwap / Cream Finance,DeFiLlama Hacks Dataset,2021-03-15,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0158,TSD (True Seigniorage Dollar),DeFiLlama Hacks Dataset,2021-03-15,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0159,Iron Finance,DeFiLlama Hacks Dataset,2021-03-16,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0160,Turtle Dex,DeFiLlama Hacks Dataset,2021-03-20,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0161,Force DAO,DeFiLlama Hacks Dataset,2021-04-04,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0162,Polkatrain,DeFiLlama Hacks Dataset,2021-04-05,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0163,Elephant Money,Rekt News Leaderboard,2021-04-12,Day,https://rekt.news/elephant-money-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0164,PancakeSwap,DeFiLlama Hacks Dataset,2021-04-12,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0165,EasyFi,Rekt News Leaderboard,2021-04-19,Day,https://rekt.news/easyfi-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0166,Uranium Finance,Rekt News Leaderboard,2021-04-28,Day,https://rekt.news/uranium-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0167,Spartan Protocol,Rekt News Leaderboard,2021-05-02,Day,https://rekt.news/spartan-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0168,Spartan,DeFiLlama Hacks Dataset,2021-05-02,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0169,Value DeFi 2,Rekt News Leaderboard,2021-05-05,Day,https://rekt.news/value-rekt2,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0170,Value DeFi 3,Rekt News Leaderboard,2021-05-07,Day,https://rekt.news/value-rekt3,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0171,ValueDefi,DeFiLlama Hacks Dataset,2021-05-07,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0172,Rari Capital,Rekt News Leaderboard,2021-05-08,Day,https://rekt.news/rari-capital-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0173,LNDFi,Rekt News Leaderboard,2021-05-09,Day,https://rekt.news/LNDFi-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0174,XToken,Rekt News Leaderboard,2021-05-12,Day,https://rekt.news/xtoken-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0175,flash.sx / vaults.sx,DeFiLlama Hacks Dataset,2021-05-14,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0176,bEarn,Rekt News Leaderboard,2021-05-17,Day,https://rekt.news/bearn-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0177,FinNexus,DeFiLlama Hacks Dataset,2021-05-17,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0178,BearnFi,DeFiLlama Hacks Dataset,2021-05-17,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0179,PancakeBunny,Rekt News Leaderboard,2021-05-19,Day,https://rekt.news/pancakebunny-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0180,Bogged Finance,DeFiLlama Hacks Dataset,2021-05-23,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0181,Autoshark,Rekt News Leaderboard,2021-05-24,Day,https://rekt.news/autoshark-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0182,Merlin Labs,Rekt News Leaderboard,2021-05-26,Day,https://rekt.news/merlinlabs-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0183,Merlin Labs 2,Rekt News Leaderboard,2021-05-26,Day,https://rekt.news/merlin2-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0184,BurgerSwap,Rekt News Leaderboard,2021-05-28,Day,https://rekt.news/burgerswap-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0185,Belt,Rekt News Leaderboard,2021-05-29,Day,https://rekt.news/belt-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0186,Belt Finance,DeFiLlama Hacks Dataset,2021-05-29,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0187,Hunny Finance,DeFiLlama Hacks Dataset,2021-06-03,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0188,Fetch.ai,DeFiLlama Hacks Dataset,2021-06-06,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0189,88mph,DeFiLlama Hacks Dataset,2021-06-07,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0190,EvoDefi,DeFiLlama Hacks Dataset,2021-06-10,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0191,Alchemix,Rekt News Leaderboard,2021-06-16,Day,https://rekt.news/alchemix-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0192,Alchemix V2,DeFiLlama Hacks Dataset,2021-06-16,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0193,Polydex,DeFiLlama Hacks Dataset,2021-06-20,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0194,StakeHound / Fireblocks,DeFiLlama Hacks Dataset,2021-06-21,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0195,Impossible Finance,DeFiLlama Hacks Dataset,2021-06-21,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0196,Eleven Finance,Rekt News Leaderboard,2021-06-22,Day,https://rekt.news/11-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0197,StableMagnet,Rekt News Leaderboard,2021-06-23,Day,https://rekt.news/stablemagnet-rekt,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0198,SharedStake,DeFiLlama Hacks Dataset,2021-06-24,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0199,xWin Finance,DeFiLlama Hacks Dataset,2021-06-25,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0200,SafeDollar,Rekt News Leaderboard,2021-06-28,Day,https://rekt.news/safedollar-rekt,Borderline,Borderline,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0201,Safe Dollar,DeFiLlama Hacks Dataset,2021-06-28,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0202,Merlin Labs - R3KT,Rekt News Leaderboard,2021-06-29,Day,https://rekt.news/merlin3-rekt,Borderline,Borderline,Borderline,Retained,Duplicate of report RAW-0182
+RAW-0203,Merlin,DeFiLlama Hacks Dataset,2021-06-29,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Duplicate of report RAW-0182
+RAW-0204,THORChain DEX,DeFiLlama Hacks Dataset,2021-06-29,Day,https://defillama.com/hacks,Out of scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0205,XDX Swap,DeFiLlama Hacks Dataset,2021-07-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0206,Haven Protocol,DeFiLlama Hacks Dataset,2021-07-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0207,Anyswap,Rekt News Leaderboard,2021-07-10,Day,https://rekt.news/anyswap-rekt,In scope,In scope,Borderline,Retained,Became a candidate event
+RAW-0208,ChainSwap,Rekt News Leaderboard,2021-07-11,Day,https://rekt.news/chainswap-rekt,In scope,In scope,Borderline,Retained,Became a candidate event
+RAW-0209,ChainSwap Bridge,DeFiLlama Hacks Dataset,2021-07-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Borderline,Retained,Duplicate of report RAW-0208
+RAW-0210,DeFiPie,DeFiLlama Hacks Dataset,2021-07-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0211,ApeRocket,DeFiLlama Hacks Dataset,2021-07-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0212,Bondly,Rekt News Leaderboard,2021-07-15,Day,https://rekt.news/bondly-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0213,THORChain,Rekt News Leaderboard,2021-07-15,Day,https://rekt.news/thorchain-rekt,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-0214,PancakeBunny 2,Rekt News Leaderboard,2021-07-16,Day,https://rekt.news/pancakebunny2-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0215,Bunny,DeFiLlama Hacks Dataset,2021-07-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0216,THORChain 2,Rekt News Leaderboard,2021-07-22,Day,https://rekt.news/thorchain-rekt2,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-110
+RAW-0217,PolyYeld Finance,DeFiLlama Hacks Dataset,2021-07-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0218,Levyathan,Rekt News Leaderboard,2021-07-30,Day,https://rekt.news/levyathan-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0219,Popsicle Finance,Rekt News Leaderboard,2021-08-03,Day,https://rekt.news/popsicle-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0220,WaultSwap,DeFiLlama Hacks Dataset,2021-08-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0221,Zerogoki,DeFiLlama Hacks Dataset,2021-08-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0222,Poly Network,Rekt News Leaderboard,2021-08-10,Day,https://rekt.news/polynetwork-rekt,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-0223,Punk Protocol,Rekt News Leaderboard,2021-08-10,Day,https://rekt.news/punkprotocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0224,Acala Network,Rekt News Leaderboard,2021-08-13,Day,https://rekt.news/acala-network-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0225,NEKO,DeFiLlama Hacks Dataset,2021-08-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0226,Ref Finance,DeFiLlama Hacks Dataset,2021-08-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0227,SurgeBNB,DeFiLlama Hacks Dataset,2021-08-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0228,Pinecone Finance,DeFiLlama Hacks Dataset,2021-08-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0229,Liquid Global,DeFiLlama Hacks Dataset,2021-08-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0230,Solend,DeFiLlama Hacks Dataset,2021-08-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0231,Dot.Finance,DeFiLlama Hacks Dataset,2021-08-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0232,X-Token X2,Rekt News Leaderboard,2021-08-29,Day,https://rekt.news/xtoken-rekt-x2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0233,Bilaxy,DeFiLlama Hacks Dataset,2021-08-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0234,Cream Finance,Rekt News Leaderboard,2021-08-30,Day,https://rekt.news/cream-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0235,CREAM Lending,DeFiLlama Hacks Dataset,2021-08-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0236,Siren,DeFiLlama Hacks Dataset,2021-09-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0237,DAO Maker,Rekt News Leaderboard,2021-09-04,Day,https://rekt.news/daomaker-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0238,DAO Maker Vesting,DeFiLlama Hacks Dataset,2021-09-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0239,Zabu Finance,DeFiLlama Hacks Dataset,2021-09-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0240,NowSwap,DeFiLlama Hacks Dataset,2021-09-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0241,JayPegs Automart,Rekt News Leaderboard,2021-09-17,Day,https://rekt.news/jaypegs-automart-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0242,Vee Finance,Rekt News Leaderboard,2021-09-21,Day,https://rekt.news/veefinance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0243,Compound,Rekt News Leaderboard,2021-09-29,Day,https://rekt.news/compound-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0244,Compound V2,DeFiLlama Hacks Dataset,2021-09-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0245,Coinbase,DeFiLlama Hacks Dataset,2021-10-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0246,pNetwork,DeFiLlama Hacks Dataset,2021-10-04,Day,https://defillama.com/hacks,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-0247,Mirror Protocol,Rekt News Leaderboard,2021-10-08,Day,https://rekt.news/mirror-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0248,Mirror,DeFiLlama Hacks Dataset,2021-10-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0249,Indexed Finance,Rekt News Leaderboard,2021-10-14,Day,https://rekt.news/indexed-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0250,Glide Finance,DeFiLlama Hacks Dataset,2021-10-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0251,Alpha Homora,DeFiLlama Hacks Dataset,2021-10-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0252,Cream Finance 2,Rekt News Leaderboard,2021-10-27,Day,https://rekt.news/cream-rekt-2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0253,AnubisDAO,DeFiLlama Hacks Dataset,2021-10-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0254,BXH,DeFiLlama Hacks Dataset,2021-10-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0255,Vesper Finance,DeFiLlama Hacks Dataset,2021-11-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0256,Squid Games,DeFiLlama Hacks Dataset,2021-11-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0257,bZx,Rekt News Leaderboard,2021-11-05,Day,https://rekt.news/bzx-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0258,Nerve,DeFiLlama Hacks Dataset,2021-11-15,Day,https://defillama.com/hacks,In scope,Out of scope,Borderline,Retained,Became a candidate event
+RAW-0259,Phantom Galaxies,DeFiLlama Hacks Dataset,2021-11-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0260,Ploutoz,DeFiLlama Hacks Dataset,2021-11-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0261,Snowdog,Rekt News Leaderboard,2021-11-25,Day,https://rekt.news/snowdog-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0262,Lever,DeFiLlama Hacks Dataset,2021-11-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0263,MonoX,Rekt News Leaderboard,2021-11-30,Day,https://rekt.news/monox-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0264,Badger,Rekt News Leaderboard,2021-12-02,Day,https://rekt.news/badger-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0265,Saddle Finance 2,Rekt News Leaderboard,2021-12-02,Day,https://rekt.news/saddle-finance-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0266,Polygon,DeFiLlama Hacks Dataset,2021-12-03,Day,https://defillama.com/hacks,Borderline,Out of scope,Out of scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-0267,BitMart,Rekt News Leaderboard,2021-12-04,Day,https://rekt.news/bitmart-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0268,Pizza DeFi,DeFiLlama Hacks Dataset,2021-12-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0269,8ight Finance,Rekt News Leaderboard,2021-12-08,Day,https://rekt.news/8ight-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0270,8ightDAO,DeFiLlama Hacks Dataset,2021-12-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0271,Ascendex,Rekt News Leaderboard,2021-12-12,Day,https://rekt.news/ascendex-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0272,Vulcan Forged,Rekt News Leaderboard,2021-12-13,Day,https://rekt.news/vulcan-forged-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0273,BrincFi Cold Case,Rekt News Leaderboard,2021-12-14,Day,https://rekt.news/brincfi-rekt-coldcase,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0274,NerveBridge,DeFiLlama Hacks Dataset,2021-12-14,Day,https://defillama.com/hacks,In scope,In scope,Borderline,Retained,Duplicate of report RAW-0258
+RAW-0275,Grim Finance,Rekt News Leaderboard,2021-12-18,Day,https://rekt.news/grim-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0276,Visor Finance,Rekt News Leaderboard,2021-12-21,Day,https://rekt.news/visor-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0277,Bent Finance,Rekt News Leaderboard,2021-12-21,Day,https://rekt.news/bent-finance,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0278,Gamma,DeFiLlama Hacks Dataset,2021-12-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0279,Monkey Kingdom,DeFiLlama Hacks Dataset,2021-12-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0280,SashimiSwap,DeFiLlama Hacks Dataset,2021-12-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0281,Tinyman,DeFiLlama Hacks Dataset,2022-01-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0282,Arbix Finance,Rekt News Leaderboard,2022-01-04,Day,https://rekt.news/arbix-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0283,LCX,Rekt News Leaderboard,2022-01-08,Day,https://rekt.news/lcx-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0284,Lympo,DeFiLlama Hacks Dataset,2022-01-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0285,Float Protocol,DeFiLlama Hacks Dataset,2022-01-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0286,CityDAO,DeFiLlama Hacks Dataset,2022-01-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0287,Crypto Burger,DeFiLlama Hacks Dataset,2022-01-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0288,Crypto.com,Rekt News Leaderboard,2022-01-18,Day,https://rekt.news/cryptocom-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0289,Multichain,DeFiLlama Hacks Dataset,2022-01-18,Day,https://defillama.com/hacks,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0290,Crosswise,DeFiLlama Hacks Dataset,2022-01-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0291,Qubit Finance,Rekt News Leaderboard,2022-01-28,Day,https://rekt.news/qubit-rekt,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-0292,Qubit,DeFiLlama Hacks Dataset,2022-01-28,Day,https://defillama.com/hacks,In scope,In scope,Borderline,Retained,Duplicate of report RAW-0291
+RAW-0293,BNS,DeFiLlama Hacks Dataset,2022-02-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0294,Wormhole,Rekt News Leaderboard,2022-02-02,Day,https://rekt.news/wormhole-rekt,In scope,In scope,Borderline,Retained,Became a candidate event
+RAW-0295,Portal,DeFiLlama Hacks Dataset,2022-02-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Duplicate of report RAW-0294
+RAW-0296,KlaySwap,DeFiLlama Hacks Dataset,2022-02-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0297,Meter,Rekt News Leaderboard,2022-02-06,Day,https://rekt.news/meter-rekt,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-0298,Superfluid,Rekt News Leaderboard,2022-02-08,Day,https://rekt.news/superfluid-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0299,Dego Finance,Rekt News Leaderboard,2022-02-10,Day,https://rekt.news/dego-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0300,IRA Financial / Gemini,DeFiLlama Hacks Dataset,2022-02-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0301,Titano Finance,DeFiLlama Hacks Dataset,2022-02-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0302,Build Finance,DeFiLlama Hacks Dataset,2022-02-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0303,TopGoal,DeFiLlama Hacks Dataset,2022-02-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0304,Rigoblock,DeFiLlama Hacks Dataset,2022-02-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0305,OpenSea,DeFiLlama Hacks Dataset,2022-02-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0306,Flurry Finance,DeFiLlama Hacks Dataset,2022-02-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0307,Treasure DAO,Rekt News Leaderboard,2022-03-03,Day,https://rekt.news/treasure-dao-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0308,Treasure,DeFiLlama Hacks Dataset,2022-03-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0309,Bacon Protocol,DeFiLlama Hacks Dataset,2022-03-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0310,Pirate X,DeFiLlama Hacks Dataset,2022-03-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0311,Fantasm Finance,DeFiLlama Hacks Dataset,2022-03-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0312,Paraluni Masterchef,DeFiLlama Hacks Dataset,2022-03-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0313,"Agave DAO, Hundred Finance",Rekt News Leaderboard,2022-03-15,Day,https://rekt.news/agave-hundred-rekt,Borderline,Borderline,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0314,Hundred Finance,DeFiLlama Hacks Dataset,2022-03-15,Day,https://defillama.com/hacks,Borderline,Borderline,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0315,Agave,DeFiLlama Hacks Dataset,2022-03-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0316,ApeCoin,DeFiLlama Hacks Dataset,2022-03-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0317,Umbrella Network,DeFiLlama Hacks Dataset,2022-03-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0318,One Ring Finance,DeFiLlama Hacks Dataset,2022-03-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0319,LI.FI,DeFiLlama Hacks Dataset,2022-03-21,Day,https://defillama.com/hacks,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0320,Ronin Network,Rekt News Leaderboard,2022-03-23,Day,https://rekt.news/ronin-rekt,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0321,Cashio,Rekt News Leaderboard,2022-03-23,Day,https://rekt.news/cashio-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0322,Ronin Bridge,DeFiLlama Hacks Dataset,2022-03-23,Day,https://defillama.com/hacks,Borderline,Out of scope,Out of scope,Retained,Duplicate of report RAW-0320
+RAW-0323,Auctus,DeFiLlama Hacks Dataset,2022-03-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0324,Revest Finance,Rekt News Leaderboard,2022-03-27,Day,https://rekt.news/revest-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0325,Cryptovoxels,DeFiLlama Hacks Dataset,2022-03-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0326,Voltage Finance,Rekt News Leaderboard,2022-03-31,Day,https://rekt.news/voltage-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0327,Ola Finance,DeFiLlama Hacks Dataset,2022-03-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0328,Inverse Finance,Rekt News Leaderboard,2022-04-02,Day,https://rekt.news/inverse-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0329,Inverse Finance Frontier,DeFiLlama Hacks Dataset,2022-04-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0330,WonderHero,DeFiLlama Hacks Dataset,2022-04-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0331,Starstream Finance,DeFiLlama Hacks Dataset,2022-04-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0332,CF Token,DeFiLlama Hacks Dataset,2022-04-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0333,Rikkei Finance,DeFiLlama Hacks Dataset,2022-04-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0334,Beanstalk,Rekt News Leaderboard,2022-04-17,Day,https://rekt.news/beanstalk-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0335,Zeed Finance,DeFiLlama Hacks Dataset,2022-04-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0336,Terra (LUNA),DeFiLlama Hacks Dataset,2022-04-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0337,Wiener DOGE,DeFiLlama Hacks Dataset,2022-04-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0338,Deus DAO 2,Rekt News Leaderboard,2022-04-28,Day,https://rekt.news/deus-dao-rekt-2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0339,Fei Rari 2,Rekt News Leaderboard,2022-05-01,Day,https://rekt.news/fei-rari-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0340,MM Finance,Rekt News Leaderboard,2022-05-04,Day,https://rekt.news/madmeerkat-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0341,MM Finance Cronos,DeFiLlama Hacks Dataset,2022-05-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0342,Fortress Protocol,Rekt News Leaderboard,2022-05-08,Day,https://rekt.news/fortress-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0343,Fortress Loans,DeFiLlama Hacks Dataset,2022-05-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0344,OWNLY,DeFiLlama Hacks Dataset,2022-05-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0345,X2Y2,DeFiLlama Hacks Dataset,2022-05-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0346,Drift Trade,DeFiLlama Hacks Dataset,2022-05-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0347,"Blizz Finance, Venus Protocol",Rekt News Leaderboard,2022-05-13,Day,https://rekt.news/venus-blizz-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0348,Blizz Finance,DeFiLlama Hacks Dataset,2022-05-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0349,SpiritSwap V3,DeFiLlama Hacks Dataset,2022-05-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0350,Quickswap V3,DeFiLlama Hacks Dataset,2022-05-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0351,FEG Token,DeFiLlama Hacks Dataset,2022-05-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0352,QANX Bridge,DeFiLlama Hacks Dataset,2022-05-18,Day,https://defillama.com/hacks,In scope,In scope,Borderline,Retained,Duplicate of report RAW-0418
+RAW-0353,Seth Green NFTs,DeFiLlama Hacks Dataset,2022-05-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0354,Feminist Metaverse,DeFiLlama Hacks Dataset,2022-05-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0355,Llamascape,DeFiLlama Hacks Dataset,2022-05-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0356,HackDao,DeFiLlama Hacks Dataset,2022-05-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0357,Anchor,DeFiLlama Hacks Dataset,2022-05-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0358,BAYC/Otherside,DeFiLlama Hacks Dataset,2022-06-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0359,Wintermute,Rekt News Leaderboard,2022-06-05,Day,https://rekt.news/wintermute-rekt,In scope,In scope,In scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-0360,Elrond,DeFiLlama Hacks Dataset,2022-06-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0361,Equalizer Exchange,DeFiLlama Hacks Dataset,2022-06-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0362,Gym Network,Rekt News Leaderboard,2022-06-08,Day,https://rekt.news/gymnet-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0363,ApolloX,DeFiLlama Hacks Dataset,2022-06-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0364,Osmosis,DeFiLlama Hacks Dataset,2022-06-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0365,Inverse Finance 2,Rekt News Leaderboard,2022-06-16,Day,https://rekt.news/inverse-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0366,pandorachainDAO,DeFiLlama Hacks Dataset,2022-06-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0367,Harmony Bridge,Rekt News Leaderboard,2022-06-23,Day,https://rekt.news/harmony-rekt,Borderline,Borderline,Out of scope,Retained,Became a candidate event
+RAW-0368,Convex Finance,DeFiLlama Hacks Dataset,2022-06-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0369,XCarnival,DeFiLlama Hacks Dataset,2022-06-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0370,Quixotic,DeFiLlama Hacks Dataset,2022-07-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0371,Crema Finance,Rekt News Leaderboard,2022-07-02,Day,https://rekt.news/crema-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0372,Omni,DeFiLlama Hacks Dataset,2022-07-10,Day,https://defillama.com/hacks,Borderline,Out of scope,Out of scope,Retained,Became a candidate event
+RAW-0373,Uniswap (Phishing Attack),DeFiLlama Hacks Dataset,2022-07-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0374,Citizen Finance,DeFiLlama Hacks Dataset,2022-07-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0375,SpaceGodzilla,DeFiLlama Hacks Dataset,2022-07-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0376,Impermax,DeFiLlama Hacks Dataset,2022-07-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0377,Premint,DeFiLlama Hacks Dataset,2022-07-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0378,Audius,Rekt News Leaderboard,2022-07-23,Day,https://rekt.news/audius-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0379,LPC,DeFiLlama Hacks Dataset,2022-07-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0380,Nirvana Finance,Rekt News Leaderboard,2022-07-28,Day,https://rekt.news/nirvana-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0381,Nirvana V1,DeFiLlama Hacks Dataset,2022-07-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0382,Nomad Bridge,Rekt News Leaderboard,2022-08-01,Day,https://rekt.news/nomad-rekt,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-0383,ZB Exchange,DeFiLlama Hacks Dataset,2022-08-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0384,Nomad,DeFiLlama Hacks Dataset,2022-08-01,Day,https://defillama.com/hacks,In scope,Borderline,In scope,Retained,Duplicate of report RAW-0382
+RAW-0385,Reaper Farm,DeFiLlama Hacks Dataset,2022-08-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0386,An Un-SOL-ved Mystery,Rekt News Leaderboard,2022-08-02,Day,https://rekt.news/unsolved-mystery,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0387,Slope Wallet,DeFiLlama Hacks Dataset,2022-08-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0388,EGD Finance,DeFiLlama Hacks Dataset,2022-08-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0389,Dragoma,DeFiLlama Hacks Dataset,2022-08-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0390,Curve Finance,Rekt News Leaderboard,2022-08-09,Day,https://rekt.news/curve-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0391,Curve DEX,DeFiLlama Hacks Dataset,2022-08-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0392,XSTABLE Protocol,DeFiLlama Hacks Dataset,2022-08-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0393,Blur Finance,DeFiLlama Hacks Dataset,2022-08-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0394,Acala,DeFiLlama Hacks Dataset,2022-08-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0395,Celer cBridge,DeFiLlama Hacks Dataset,2022-08-18,Day,https://defillama.com/hacks,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0396,SudoRare,DeFiLlama Hacks Dataset,2022-08-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0397,KaoyaSwap,DeFiLlama Hacks Dataset,2022-08-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0398,KyberSwap Classic,DeFiLlama Hacks Dataset,2022-09-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0399,Bad Guys by RPF,DeFiLlama Hacks Dataset,2022-09-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0400,ShadowFi,DeFiLlama Hacks Dataset,2022-09-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0401,DAO Swap,DeFiLlama Hacks Dataset,2022-09-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0402,Nereus Finance,DeFiLlama Hacks Dataset,2022-09-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0403,GERA,DeFiLlama Hacks Dataset,2022-09-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0404,Ragnarok Online Invasion,DeFiLlama Hacks Dataset,2022-09-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0405,New Free DAO,DeFiLlama Hacks Dataset,2022-09-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0406,GMX V1 Perps,DeFiLlama Hacks Dataset,2022-09-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0407,Wintermute 2,Rekt News Leaderboard,2022-09-20,Day,https://rekt.news/wintermute-rekt-2,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-0408,RIP MEV BOT,Rekt News Leaderboard,2022-09-27,Day,https://rekt.news/ripmevbot,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0409,Transit Swap,Rekt News Leaderboard,2022-10-02,Day,https://rekt.news/transit-swap-rekt,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0410,Sovryn,Rekt News Leaderboard,2022-10-04,Day,https://rekt.news/sovryn-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0411,BNB Bridge,Rekt News Leaderboard,2022-10-06,Day,https://rekt.news/bnb-bridge-rekt,Borderline,Borderline,Out of scope,Retained,Duplicate of report RAW-0413
+RAW-0412,RES Token,DeFiLlama Hacks Dataset,2022-10-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0413,Binance Bridge,DeFiLlama Hacks Dataset,2022-10-06,Day,https://defillama.com/hacks,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-0414,Xave Finance,DeFiLlama Hacks Dataset,2022-10-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0415,Mango Markets,Rekt News Leaderboard,2022-10-11,Day,https://rekt.news/mango-markets-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0416,TempleDAO,Rekt News Leaderboard,2022-10-11,Day,https://rekt.news/templedao-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0417,Mango Markets V3,DeFiLlama Hacks Dataset,2022-10-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0418,QANplatform,DeFiLlama Hacks Dataset,2022-10-11,Day,https://defillama.com/hacks,Out of scope,Borderline,Out of scope,Retained,Became a candidate event
+RAW-0419,FTX,DeFiLlama Hacks Dataset,2022-10-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0420,MTDAO,DeFiLlama Hacks Dataset,2022-10-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0421,LiveArtX,DeFiLlama Hacks Dataset,2022-10-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0422,Moola Market,Rekt News Leaderboard,2022-10-19,Day,https://rekt.news/moola-markets-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0423,Ethereum Alarm Clock,DeFiLlama Hacks Dataset,2022-10-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0424,Bond Protocol,DeFiLlama Hacks Dataset,2022-10-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0425,Layer2DAO,DeFiLlama Hacks Dataset,2022-10-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0426,QuickSwap Market,DeFiLlama Hacks Dataset,2022-10-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0427,ULME,DeFiLlama Hacks Dataset,2022-10-25,Day,https://defillama.com/hacks,In scope,Out of scope,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0428,N00dleSwap,DeFiLlama Hacks Dataset,2022-10-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0429,Team Finance,Rekt News Leaderboard,2022-10-27,Day,https://rekt.news/teamfinance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0430,UvToken,DeFiLlama Hacks Dataset,2022-10-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0431,FriesDAO,DeFiLlama Hacks Dataset,2022-10-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0432,Deribit,Rekt News Leaderboard,2022-11-01,Day,https://rekt.news/deribit-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0433,Save,DeFiLlama Hacks Dataset,2022-11-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0434,Skyward Finance,Rekt News Leaderboard,2022-11-02,Day,https://rekt.news/skyward-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0435,Rubic,DeFiLlama Hacks Dataset,2022-11-02,Day,https://defillama.com/hacks,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0436,Pando Rings,DeFiLlama Hacks Dataset,2022-11-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0437,MooCAKECTX,DeFiLlama Hacks Dataset,2022-11-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0438,Brahma Finance,DeFiLlama Hacks Dataset,2022-11-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0439,DFX V2,DeFiLlama Hacks Dataset,2022-11-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0440,SBF - MASK OFF,Rekt News Leaderboard,Not reported,N/A,https://rekt.news/sbf-mask-off,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0441,SheepFarm,DeFiLlama Hacks Dataset,2022-11-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0442,UEarnPool,DeFiLlama Hacks Dataset,2022-11-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0443,Polynomial,DeFiLlama Hacks Dataset,2022-11-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0444,sDAO,DeFiLlama Hacks Dataset,2022-11-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0445,AUR Protocol,DeFiLlama Hacks Dataset,2022-11-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0446,Numbers Protocol,DeFiLlama Hacks Dataset,2022-11-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-162
+RAW-0447,SEAMAN,DeFiLlama Hacks Dataset,2022-11-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0448,MBC & ZZSH,DeFiLlama Hacks Dataset,2022-11-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0449,APC,DeFiLlama Hacks Dataset,2022-12-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0450,Ankr &amp; Helio,Rekt News Leaderboard,2022-12-02,Day,https://rekt.news/ankr-helio-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0451,Ankr,DeFiLlama Hacks Dataset,2022-12-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0452,Overnight Finance,DeFiLlama Hacks Dataset,2022-12-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0453,BTC.com,DeFiLlama Hacks Dataset,2022-12-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0454,Ratio Finance,DeFiLlama Hacks Dataset,2022-12-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0455,RFB,DeFiLlama Hacks Dataset,2022-12-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0456,BBOX,DeFiLlama Hacks Dataset,2022-12-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0457,AES,DeFiLlama Hacks Dataset,2022-12-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0458,NOVAToken,DeFiLlama Hacks Dataset,2022-12-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0459,Lodestar Finance,Rekt News Leaderboard,2022-12-10,Day,https://rekt.news/lodestar-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0460,Lodestar V0,DeFiLlama Hacks Dataset,2022-12-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0461,MU&MUG,DeFiLlama Hacks Dataset,2022-12-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0462,TiFi,DeFiLlama Hacks Dataset,2022-12-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0463,3Commas,DeFiLlama Hacks Dataset,2022-12-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0464,BGLD,DeFiLlama Hacks Dataset,2022-12-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0465,ElasticSwap,DeFiLlama Hacks Dataset,2022-12-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0466,LastPass Users,Rekt News Leaderboard,2022-12-14,Day,https://rekt.news/lastpass-users-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0467,FPR,DeFiLlama Hacks Dataset,2022-12-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0468,Nimbus,DeFiLlama Hacks Dataset,2022-12-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0469,Raydium,Rekt News Leaderboard,2022-12-16,Day,https://rekt.news/raydium-rekt,Borderline,Out of scope,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0470,Raydium AMM,DeFiLlama Hacks Dataset,2022-12-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0471,Defrost,DeFiLlama Hacks Dataset,2022-12-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0472,Amun,DeFiLlama Hacks Dataset,2022-12-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0473,Jaypeggers,DeFiLlama Hacks Dataset,2022-12-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0474,GDS,DeFiLlama Hacks Dataset,2023-01-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0475,BRA,DeFiLlama Hacks Dataset,2023-01-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0476,Roe Finance,DeFiLlama Hacks Dataset,2023-01-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0477,Midas Capital,Rekt News Leaderboard,2023-01-15,Day,https://rekt.news/midas-capital-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0478,LendHub,DeFiLlama Hacks Dataset,2023-01-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0479,OmniEstate,DeFiLlama Hacks Dataset,2023-01-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0480,Thoreum Finance,DeFiLlama Hacks Dataset,2023-01-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0481,Omm,DeFiLlama Hacks Dataset,2023-01-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0482,Robinhood,DeFiLlama Hacks Dataset,2023-01-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0483,BEVO,DeFiLlama Hacks Dataset,2023-01-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0484,BonqDAO,Rekt News Leaderboard,2023-02-01,Day,https://rekt.news/bonq-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0485,Orion Protocol,Rekt News Leaderboard,2023-02-02,Day,https://rekt.news/orion-protocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0486,Orion Pools,DeFiLlama Hacks Dataset,2023-02-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0487,Sperax USD,DeFiLlama Hacks Dataset,2023-02-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0488,LianGoPay,DeFiLlama Hacks Dataset,2023-02-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0489,CoWSwap,DeFiLlama Hacks Dataset,2023-02-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0490,dForce Network,Rekt News Leaderboard,2023-02-09,Day,https://rekt.news/dforce-network-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0491,Sheep,DeFiLlama Hacks Dataset,2023-02-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0492,dForce Lending,DeFiLlama Hacks Dataset,2023-02-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0493,fcdep,DeFiLlama Hacks Dataset,2023-02-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0494,Platypus Finance,Rekt News Leaderboard,2023-02-17,Day,https://rekt.news/platypus-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0495,Dexible,Rekt News Leaderboard,2023-02-17,Day,https://rekt.news/dexible-rekt,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0496,Hope Finance,Rekt News Leaderboard,2023-02-20,Day,https://rekt.news/hope-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0497,Dexible V2,DeFiLlama Hacks Dataset,2023-02-20,Day,https://defillama.com/hacks,Borderline,Borderline,Out of scope,Retained,Duplicate of report RAW-0495
+RAW-0498,Revert Finance,DeFiLlama Hacks Dataset,2023-02-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0499,LaunchZone,DeFiLlama Hacks Dataset,2023-02-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0500,MyAlgo,DeFiLlama Hacks Dataset,2023-02-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0501,DungeonSwap,DeFiLlama Hacks Dataset,2023-02-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0502,SwapX V2,DeFiLlama Hacks Dataset,2023-02-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0503,ArbiSwap,DeFiLlama Hacks Dataset,2023-03-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0504,Tender Finance,DeFiLlama Hacks Dataset,2023-03-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0505,DKP,DeFiLlama Hacks Dataset,2023-03-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0506,PeopleDAO,DeFiLlama Hacks Dataset,2023-03-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0507,Hedera,Rekt News Leaderboard,2023-03-09,Day,https://rekt.news/hedera-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0508,Euler Finance,Rekt News Leaderboard,2023-03-13,Day,https://rekt.news/euler-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0509,Euler V1,DeFiLlama Hacks Dataset,2023-03-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0510,Poolz Network,DeFiLlama Hacks Dataset,2023-03-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0511,ParaSpace Lending V1,DeFiLlama Hacks Dataset,2023-03-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0512,General Bytes,DeFiLlama Hacks Dataset,2023-03-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0513,Zircon Gamma,DeFiLlama Hacks Dataset,2023-03-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0514,Harvest Keeper,DeFiLlama Hacks Dataset,2023-03-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0515,Swerve,DeFiLlama Hacks Dataset,2023-03-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0516,Kokomo Finance,Rekt News Leaderboard,2023-03-26,Day,https://rekt.news/kokomo-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0517,Safemoon,Rekt News Leaderboard,2023-03-28,Day,https://rekt.news/safemoon-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0518,Rocket Pool,DeFiLlama Hacks Dataset,2023-03-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0519,MEV-Boost Relay,DeFiLlama Hacks Dataset,2023-04-03,Day,https://defillama.com/hacks,Borderline,Borderline,Out of scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-0520,Sentiment,DeFiLlama Hacks Dataset,2023-04-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0521,GDAC,DeFiLlama Hacks Dataset,2023-04-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0522,SushiSwap,Rekt News Leaderboard,2023-04-09,Day,https://rekt.news/sushi-yoink-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0523,Terraport,DeFiLlama Hacks Dataset,2023-04-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0524,Paribus,DeFiLlama Hacks Dataset,2023-04-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0525,MetaPoint,DeFiLlama Hacks Dataset,2023-04-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0526,Yearn 2,Rekt News Leaderboard,2023-04-13,Day,https://rekt.news/yearn2-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0527,Hundred Finance 2,Rekt News Leaderboard,2023-04-15,Day,https://rekt.news/hundred-rekt2,Borderline,Borderline,Borderline,Retained,Became a candidate event
+RAW-0528,Swapos V2,DeFiLlama Hacks Dataset,2023-04-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0529,Tales of Elleria,DeFiLlama Hacks Dataset,2023-04-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0530,FilDA,DeFiLlama Hacks Dataset,2023-04-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0531,Merlin DEX,Rekt News Leaderboard,2023-04-25,Day,https://rekt.news/merlin-dex-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0532,0vix,DeFiLlama Hacks Dataset,2023-04-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0533,Level Finance,Rekt News Leaderboard,2023-05-01,Day,https://rekt.news/level-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0534,Level Perps,DeFiLlama Hacks Dataset,2023-05-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0535,pcash,DeFiLlama Hacks Dataset,2023-05-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0536,Deus DAO - R3KT,Rekt News Leaderboard,2023-05-05,Day,https://rekt.news/deus-dao-r3kt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0537,Melo,DeFiLlama Hacks Dataset,2023-05-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0538,Art Coin,DeFiLlama Hacks Dataset,2023-05-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0539,SNK (Snooker),DeFiLlama Hacks Dataset,2023-05-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0540,LW Token,DeFiLlama Hacks Dataset,2023-05-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0541,Swaprum,Rekt News Leaderboard,2023-05-18,Day,https://rekt.news/swaprum-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0542,WDZD Swap,DeFiLlama Hacks Dataset,2023-05-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0543,Tornado Cash Governance,Rekt News Leaderboard,2023-05-20,Day,https://rekt.news/tornado-gov-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0544,Tornado Cash,DeFiLlama Hacks Dataset,2023-05-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0545,Swap-LP,DeFiLlama Hacks Dataset,2023-05-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0546,LunaFi,DeFiLlama Hacks Dataset,2023-05-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0547,Local Traders,DeFiLlama Hacks Dataset,2023-05-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0548,Patricia,DeFiLlama Hacks Dataset,2023-05-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0549,Jimbo&#x27;s Protocol,Rekt News Leaderboard,2023-05-28,Day,https://rekt.news/jimbo-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0550,Jimbos Protocol,DeFiLlama Hacks Dataset,2023-05-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0551,El Dorado Exchange,DeFiLlama Hacks Dataset,2023-05-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0552,unshETH,DeFiLlama Hacks Dataset,2023-05-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0553,Cellframe,DeFiLlama Hacks Dataset,2023-06-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0554,Atomic Wallet,Rekt News Leaderboard,2023-06-02,Day,https://rekt.news/atomic-wallet-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0555,Hector Lending,DeFiLlama Hacks Dataset,2023-06-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-252
+RAW-0556,Atlantis Loans,Rekt News Leaderboard,2023-06-10,Day,https://rekt.news/atlantis-loans-rekt,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0557,Floating Point Group,DeFiLlama Hacks Dataset,2023-06-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0558,Sturdy Finance,Rekt News Leaderboard,2023-06-12,Day,https://rekt.news/sturdy-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0559,Keep3r Network,DeFiLlama Hacks Dataset,2023-06-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0560,Sturdy V1,DeFiLlama Hacks Dataset,2023-06-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0561,Tropykus RSK,DeFiLlama Hacks Dataset,2023-06-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0562,Hyperliquid,DeFiLlama Hacks Dataset,2023-06-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0563,CFC,DeFiLlama Hacks Dataset,2023-06-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0564,Hashflow,DeFiLlama Hacks Dataset,2023-06-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0565,Midas Capital 2,Rekt News Leaderboard,2023-06-17,Day,https://rekt.news/midas-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0566,Pawnfi,DeFiLlama Hacks Dataset,2023-06-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0567,Ara Finance,DeFiLlama Hacks Dataset,2023-06-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0568,Themis Protocol,DeFiLlama Hacks Dataset,2023-06-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0569,Biswap,DeFiLlama Hacks Dataset,2023-06-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0570,Poly Network 2,Rekt News Leaderboard,2023-07-01,Day,https://rekt.news/poly-network-rekt2,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-0571,AzukiDAO,DeFiLlama Hacks Dataset,2023-07-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0572,Rodeo,DeFiLlama Hacks Dataset,2023-07-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0573,Multichain 2,Rekt News Leaderboard,2023-07-06,Day,https://rekt.news/multichain-rekt2,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-0574,CIVNFT,DeFiLlama Hacks Dataset,2023-07-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0575,CivFund,DeFiLlama Hacks Dataset,2023-07-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0576,Arcadia V1,DeFiLlama Hacks Dataset,2023-07-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0577,Libertify,DeFiLlama Hacks Dataset,2023-07-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0578,Ethscriptions,DeFiLlama Hacks Dataset,2023-07-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0579,BNO,DeFiLlama Hacks Dataset,2023-07-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0580,FFIST,DeFiLlama Hacks Dataset,2023-07-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0581,Utopia,DeFiLlama Hacks Dataset,2023-07-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0582,Conic Finance,Rekt News Leaderboard,2023-07-21,Day,https://rekt.news/conic-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0583,AlphaPo,Rekt News Leaderboard,2023-07-22,Day,https://rekt.news/alphapo-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0584,CoinsPaid,DeFiLlama Hacks Dataset,2023-07-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0585,Palmswap,DeFiLlama Hacks Dataset,2023-07-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0586,EraLend,Rekt News Leaderboard,2023-07-25,Day,https://rekt.news/eralend-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0587,MetaLabz,DeFiLlama Hacks Dataset,2023-07-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0588,Carson DeFi,DeFiLlama Hacks Dataset,2023-07-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0589,DeFiLabs,Rekt News Leaderboard,2023-07-27,Day,https://rekt.news/defilabs-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0590,Pond0x,DeFiLlama Hacks Dataset,2023-07-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0591,Kannagi Finance,Rekt News Leaderboard,2023-07-29,Day,https://rekt.news/kannagi-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0592,"Curve, Vyper",Rekt News Leaderboard,2023-07-30,Day,https://rekt.news/curve-vyper-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0593,Kannagi,DeFiLlama Hacks Dataset,2023-07-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0594,BALD on Base,Rekt News Leaderboard,2023-07-31,Day,https://rekt.news/bald-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0595,LeetSwap,DeFiLlama Hacks Dataset,2023-08-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0596,Neutra Finance,DeFiLlama Hacks Dataset,2023-08-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0597,Uwerx,DeFiLlama Hacks Dataset,2023-08-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0598,Bald,DeFiLlama Hacks Dataset,2023-08-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0599,Steadefi,Rekt News Leaderboard,2023-08-07,Day,https://rekt.news/steadefi-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0600,Cypher,DeFiLlama Hacks Dataset,2023-08-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0601,Earning.Farm,DeFiLlama Hacks Dataset,2023-08-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0602,Zunami Protocol,Rekt News Leaderboard,2023-08-13,Day,https://rekt.news/zunami-protocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0603,RocketSwap,Rekt News Leaderboard,2023-08-14,Day,https://rekt.news/rocketswap-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0604,RocketSwap Base,DeFiLlama Hacks Dataset,2023-08-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0605,Shibarium Bridge,Rekt News Leaderboard,2023-08-17,Day,https://rekt.news/shibarium-bridge-rekt,In scope,In scope,In scope,Retained,Removed in preliminary manual screening: operational failure without an attack
+RAW-0606,Exactly Protocol,Rekt News Leaderboard,2023-08-18,Day,https://rekt.news/exactly-protocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0607,Exactly,DeFiLlama Hacks Dataset,2023-08-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0608,Harbor Protocol,DeFiLlama Hacks Dataset,2023-08-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0609,GSS,DeFiLlama Hacks Dataset,2023-08-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0610,Magnate Finance,DeFiLlama Hacks Dataset,2023-08-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0611,PEPE,DeFiLlama Hacks Dataset,2023-08-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0612,Balancer,Rekt News Leaderboard,2023-08-27,Day,https://rekt.news/balancer-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0613,Balancer V2,DeFiLlama Hacks Dataset,2023-08-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0614,EAC,DeFiLlama Hacks Dataset,2023-08-29,Day,https://defillama.com/hacks,Out of scope,Borderline,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0615,DAppSocial,DeFiLlama Hacks Dataset,2023-09-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0616,Stake,Rekt News Leaderboard,2023-09-04,Day,https://rekt.news/stake-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0617,Stake.com,DeFiLlama Hacks Dataset,2023-09-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0618,Floor Dao,DeFiLlama Hacks Dataset,2023-09-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0619,GMBL.COMPUTER,DeFiLlama Hacks Dataset,2023-09-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0620,Fortress Trust,DeFiLlama Hacks Dataset,2023-09-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0621,Milady Maker,DeFiLlama Hacks Dataset,2023-09-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0622,CoinEx,Rekt News Leaderboard,2023-09-12,Day,https://rekt.news/coinex-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0623,Remitano,Rekt News Leaderboard,2023-09-14,Day,https://rekt.news/remitano-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0624,uniclyNFT,DeFiLlama Hacks Dataset,2023-09-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0625,Mixin Network,Rekt News Leaderboard,2023-09-23,Day,https://rekt.news/mixin-rekt,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0626,HTX (Huobi),Rekt News Leaderboard,2023-09-24,Day,https://rekt.news/htx-huobi-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0627,HTX,DeFiLlama Hacks Dataset,2023-09-25,Day,https://defillama.com/hacks,Borderline,In scope,In scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-0628,Galxe,DeFiLlama Hacks Dataset,2023-10-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0629,Stars Arena,Rekt News Leaderboard,2023-10-07,Day,https://rekt.news/stars-arena-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0630,Arena SocialFi,DeFiLlama Hacks Dataset,2023-10-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0631,"Lucky Star Currency, FSL",Rekt News Leaderboard,2023-10-09,Day,https://rekt.news/LSC-FSL-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0632,Platypus Finance 2,Rekt News Leaderboard,2023-10-12,Day,https://rekt.news/platypus-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0633,BlackHole Token,DeFiLlama Hacks Dataset,2023-10-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0634,WiseLending,DeFiLlama Hacks Dataset,2023-10-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0635,Beluga,DeFiLlama Hacks Dataset,2023-10-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0636,Nightmare on FTM Street,Rekt News Leaderboard,2023-10-17,Day,https://rekt.news/nightmare-ftm,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0637,HOPE Lend,DeFiLlama Hacks Dataset,2023-10-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0638,MicDao,DeFiLlama Hacks Dataset,2023-10-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0639,Synthetify,DeFiLlama Hacks Dataset,2023-10-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0640,Maestro,DeFiLlama Hacks Dataset,2023-10-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0641,Astrid Finance,DeFiLlama Hacks Dataset,2023-10-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0642,Unibot,Rekt News Leaderboard,2023-10-31,Day,https://rekt.news/unibot-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0643,Onyx Protocol,Rekt News Leaderboard,2023-11-01,Day,https://rekt.news/onyx-protocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0644,TheStandard.io,DeFiLlama Hacks Dataset,2023-11-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0645,TrustPad,DeFiLlama Hacks Dataset,2023-11-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0646,RIP MEV Bot 2,Rekt News Leaderboard,2023-11-07,Day,https://rekt.news/ripmevbot2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0647,Curve Finance MEV Bot,DeFiLlama Hacks Dataset,2023-11-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0648,CoinSpot,DeFiLlama Hacks Dataset,2023-11-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0649,Poloniex,Rekt News Leaderboard,2023-11-10,Day,https://rekt.news/poloniex-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0650,Raft,Rekt News Leaderboard,2023-11-10,Day,https://rekt.news/raft-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0651,Samudai,DeFiLlama Hacks Dataset,2023-11-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0652,Kronos Research,Rekt News Leaderboard,2023-11-18,Day,https://rekt.news/kronos-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0653,dYdX,Rekt News Leaderboard,2023-11-18,Day,https://rekt.news/dydx-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0654,SpookySwap,DeFiLlama Hacks Dataset,2023-11-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0655,"HECO Bridge, HTX",Rekt News Leaderboard,2023-11-22,Day,https://rekt.news/heco-htx-rekt,Out of scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0656,KyberSwap,Rekt News Leaderboard,2023-11-22,Day,https://rekt.news/kyberswap-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0657,Heco Bridge,DeFiLlama Hacks Dataset,2023-11-22,Day,https://defillama.com/hacks,Out of scope,Borderline,Out of scope,Retained,Duplicate of report RAW-0655
+RAW-0658,Huobi,DeFiLlama Hacks Dataset,2023-11-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0659,KyberSwap Elastic,DeFiLlama Hacks Dataset,2023-11-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0660,TheNFTV2,DeFiLlama Hacks Dataset,2023-11-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0661,Velodrome,DeFiLlama Hacks Dataset,2023-11-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0662,Florence Finance,DeFiLlama Hacks Dataset,2023-11-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0663,Stargate Finance,DeFiLlama Hacks Dataset,2023-12-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0664,TIME,DeFiLlama Hacks Dataset,2023-12-06,Day,https://defillama.com/hacks,Out of scope,Borderline,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0665,ElephantStatus,DeFiLlama Hacks Dataset,2023-12-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0666,Xai,DeFiLlama Hacks Dataset,2023-12-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0667,Venus Protocol,DeFiLlama Hacks Dataset,2023-12-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0668,OKX DEX,Rekt News Leaderboard,2023-12-12,Day,https://rekt.news/okx-dex-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0669,Levana Protocol,Rekt News Leaderboard,2023-12-13,Day,https://rekt.news/levana-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0670,Hypr Network,Rekt News Leaderboard,2023-12-13,Day,https://rekt.news/hypr-network-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0671,Peapods Finance,DeFiLlama Hacks Dataset,2023-12-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0672,Ledger Connect Kit,DeFiLlama Hacks Dataset,2023-12-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0673,GoodDollar,DeFiLlama Hacks Dataset,2023-12-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0674,NFT Trader,DeFiLlama Hacks Dataset,2023-12-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0675,INX Digital Company,DeFiLlama Hacks Dataset,2023-12-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0676,Pine Protocol,DeFiLlama Hacks Dataset,2023-12-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0677,Telcoin,DeFiLlama Hacks Dataset,2023-12-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0678,Money for nothing?,Rekt News Leaderboard,2023-12-26,Day,https://rekt.news/moneyfornothing,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0679,Levana Perps,DeFiLlama Hacks Dataset,2023-12-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0680,Thunder Terminal,DeFiLlama Hacks Dataset,2023-12-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0681,Channels Finance,DeFiLlama Hacks Dataset,2023-12-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0682,Locus Finance,DeFiLlama Hacks Dataset,2023-12-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0683,Orbit Bridge,Rekt News Leaderboard,2023-12-31,Day,https://rekt.news/orbit-bridge-rekt,Out of scope,Out of scope,Borderline,Retained,Became a candidate event
+RAW-0684,Radiant Capital,Rekt News Leaderboard,2024-01-02,Day,https://rekt.news/radiant-capital-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0685,Radiant V2,DeFiLlama Hacks Dataset,2024-01-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0686,Gamma Strategies,Rekt News Leaderboard,2024-01-04,Day,https://rekt.news/gamma-strategies-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0687,Orange Finance,Rekt News Leaderboard,2024-01-07,Day,https://rekt.news/orange-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0688,MangoFarmSol,DeFiLlama Hacks Dataset,2024-01-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0689,Wise Lending V1,DeFiLlama Hacks Dataset,2024-01-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0690,Socket,Rekt News Leaderboard,2024-01-16,Day,https://rekt.news/socket-rekt,Borderline,Borderline,Out of scope,Retained,Became a candidate event
+RAW-0691,Hector Network,DeFiLlama Hacks Dataset,2024-01-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0692,Bungee,DeFiLlama Hacks Dataset,2024-01-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Duplicate of report RAW-0690
+RAW-0693,BasketDAO,DeFiLlama Hacks Dataset,2024-01-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0694,Concentric,DeFiLlama Hacks Dataset,2024-01-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0695,Gamee,DeFiLlama Hacks Dataset,2024-01-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0696,Nebula Revelation,DeFiLlama Hacks Dataset,2024-01-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0697,Somesing,DeFiLlama Hacks Dataset,2024-01-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0698,Citadel.one,DeFiLlama Hacks Dataset,2024-01-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0699,Goledo,DeFiLlama Hacks Dataset,2024-01-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0700,Barley Finance,DeFiLlama Hacks Dataset,2024-01-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0701,Abracadabra,Rekt News Leaderboard,2024-01-30,Day,https://rekt.news/abra-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0702,Affine Protocol,DeFiLlama Hacks Dataset,2024-02-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0703,Starlay Finance,DeFiLlama Hacks Dataset,2024-02-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0704,PlayDapp,DeFiLlama Hacks Dataset,2024-02-09,Day,https://defillama.com/hacks,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0705,DuelBits,DeFiLlama Hacks Dataset,2024-02-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0706,Miner,DeFiLlama Hacks Dataset,2024-02-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0707,DualPools,DeFiLlama Hacks Dataset,2024-02-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0708,ParticleTrade,DeFiLlama Hacks Dataset,2024-02-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0709,FixedFloat,DeFiLlama Hacks Dataset,2024-02-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0710,RuggedArt,DeFiLlama Hacks Dataset,2024-02-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0711,DeezNutz 404,DeFiLlama Hacks Dataset,2024-02-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0712,Gain,DeFiLlama Hacks Dataset,2024-02-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0713,Tectonic,DeFiLlama Hacks Dataset,2024-02-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0714,Swarm Markets,DeFiLlama Hacks Dataset,2024-02-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0715,Infini,Rekt News Leaderboard,2024-02-24,Day,https://rekt.news/infini-rekt,In scope,Borderline,In scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-0716,ZoomerCoin,DeFiLlama Hacks Dataset,2024-02-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0717,BlueBerry,DeFiLlama Hacks Dataset,2024-02-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0718,RiskOnBlast,DeFiLlama Hacks Dataset,2024-02-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0719,Seneca Protocol,Rekt News Leaderboard,2024-02-28,Day,https://rekt.news/seneca-protocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0720,Smoofs,DeFiLlama Hacks Dataset,2024-02-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0721,Seneca,DeFiLlama Hacks Dataset,2024-02-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0722,Serenity Shield,DeFiLlama Hacks Dataset,2024-02-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0723,Shido,DeFiLlama Hacks Dataset,2024-02-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0724,Woofi,Rekt News Leaderboard,2024-03-05,Day,https://rekt.news/woo-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0725,WOOFi Swap,DeFiLlama Hacks Dataset,2024-03-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0726,ALP,DeFiLlama Hacks Dataset,2024-03-06,Day,https://defillama.com/hacks,Out of scope,In scope,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0727,GHT,DeFiLlama Hacks Dataset,2024-03-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0728,Unizen,Rekt News Leaderboard,2024-03-08,Day,https://rekt.news/unizen-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0729,Juice Finance,DeFiLlama Hacks Dataset,2024-03-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0730,Blastoff,DeFiLlama Hacks Dataset,2024-03-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0731,Polyhedra Network,DeFiLlama Hacks Dataset,2024-03-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0732,BBT,DeFiLlama Hacks Dataset,2024-03-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0733,MOBOX,DeFiLlama Hacks Dataset,2024-03-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0734,NFPrompt,DeFiLlama Hacks Dataset,2024-03-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0735,Mozaic,DeFiLlama Hacks Dataset,2024-03-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0736,Remilia,DeFiLlama Hacks Dataset,2024-03-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0737,ParaSwap,DeFiLlama Hacks Dataset,2024-03-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0738,LayerSwap,DeFiLlama Hacks Dataset,2024-03-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0739,Dolomite,DeFiLlama Hacks Dataset,2024-03-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0740,Super Sushi Samurai,Rekt News Leaderboard,2024-03-21,Day,https://rekt.news/sss-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0741,AirDAO,DeFiLlama Hacks Dataset,2024-03-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0742,Curio,Rekt News Leaderboard,2024-03-23,Day,https://rekt.news/curio-rekt,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0743,ZongZiFa,DeFiLlama Hacks Dataset,2024-03-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0744,Munchables,Rekt News Leaderboard,2024-03-26,Day,https://rekt.news/munchables-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0745,PrismaFi,Rekt News Leaderboard,2024-03-28,Day,https://rekt.news/prismafi-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0746,PrismaLST,DeFiLlama Hacks Dataset,2024-03-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0747,Lava,DeFiLlama Hacks Dataset,2024-03-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0748,Solareum,DeFiLlama Hacks Dataset,2024-03-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0749,ETHFIN,DeFiLlama Hacks Dataset,2024-03-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0750,OpenLeverage,DeFiLlama Hacks Dataset,2024-04-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0751,SQUID,DeFiLlama Hacks Dataset,2024-04-08,Day,https://defillama.com/hacks,Out of scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-0752,xBlast,DeFiLlama Hacks Dataset,2024-04-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0753,Sumer.money,DeFiLlama Hacks Dataset,2024-04-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0754,Zest,DeFiLlama Hacks Dataset,2024-04-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0755,Grand Base,Rekt News Leaderboard,2024-04-15,Day,https://rekt.news/grand-base,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0756,Chainge Finance,DeFiLlama Hacks Dataset,2024-04-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0757,Hedgey Finance,Rekt News Leaderboard,2024-04-19,Day,https://rekt.news/hedgey-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0758,Hedgey,DeFiLlama Hacks Dataset,2024-04-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0759,ZKasino,Rekt News Leaderboard,2024-04-20,Day,https://rekt.news/zkasino-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0760,Rico,DeFiLlama Hacks Dataset,2024-04-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0761,Z123,DeFiLlama Hacks Dataset,2024-04-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0762,Magpie Protocol,DeFiLlama Hacks Dataset,2024-04-23,Day,https://defillama.com/hacks,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-0763,XBridge,DeFiLlama Hacks Dataset,2024-04-24,Day,https://defillama.com/hacks,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-0764,YIEDL,DeFiLlama Hacks Dataset,2024-04-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0765,FENGSHOU,DeFiLlama Hacks Dataset,2024-04-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0766,BNBX,DeFiLlama Hacks Dataset,2024-04-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0767,Rain,DeFiLlama Hacks Dataset,2024-04-29,Day,https://defillama.com/hacks,In scope,Borderline,In scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-0768,Pike Finance,Rekt News Leaderboard,2024-04-30,Day,https://rekt.news/pike-rekt,Borderline,Borderline,Out of scope,Retained,Split into two candidate events
+RAW-0769,Yield Protocol,DeFiLlama Hacks Dataset,2024-04-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0770,Pike V1,DeFiLlama Hacks Dataset,2024-04-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Duplicate of report RAW-0768
+RAW-0771,GeniusAI,DeFiLlama Hacks Dataset,2024-05-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0772,Perpy,DeFiLlama Hacks Dataset,2024-05-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0773,SATURN,DeFiLlama Hacks Dataset,2024-05-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0774,GPU,DeFiLlama Hacks Dataset,2024-05-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0775,Bloom,DeFiLlama Hacks Dataset,2024-05-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0776,Tsuru,DeFiLlama Hacks Dataset,2024-05-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0777,Galaxy Fox,DeFiLlama Hacks Dataset,2024-05-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0778,AlexLab,Rekt News Leaderboard,2024-05-14,Day,https://rekt.news/alexlab-rekt,Out of scope,In scope,Borderline,Retained,Became a candidate event
+RAW-0779,Predy Finance,DeFiLlama Hacks Dataset,2024-05-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0780,Sonne Finance,Rekt News Leaderboard,2024-05-15,Day,https://rekt.news/sonne-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0781,pump.fun,DeFiLlama Hacks Dataset,2024-05-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0782,Gala Games,Rekt News Leaderboard,2024-05-20,Day,https://rekt.news/gala-games-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0783,Gala,DeFiLlama Hacks Dataset,2024-05-20,Day,https://defillama.com/hacks,In scope,Borderline,In scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-0784,TonUP,DeFiLlama Hacks Dataset,2024-05-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0785,YON,DeFiLlama Hacks Dataset,2024-05-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0786,NORMIE,DeFiLlama Hacks Dataset,2024-05-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0787,EXcommunity,DeFiLlama Hacks Dataset,2024-05-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0788,MetaDragon,DeFiLlama Hacks Dataset,2024-05-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0789,Scroll Token,DeFiLlama Hacks Dataset,2024-05-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0790,DMM Bitcoin,Rekt News Leaderboard,2024-05-30,Day,https://rekt.news/dmm-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0791,TLN Protocol,DeFiLlama Hacks Dataset,2024-05-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0792,MixedSwapRouter,DeFiLlama Hacks Dataset,2024-05-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0793,Velocore,Rekt News Leaderboard,2024-06-02,Day,https://rekt.news/velocore-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0794,Velocore V2,DeFiLlama Hacks Dataset,2024-06-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0795,Lykke,DeFiLlama Hacks Dataset,2024-06-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0796,SteamSwap,DeFiLlama Hacks Dataset,2024-06-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0797,Certik/Kraken,Rekt News Leaderboard,2024-06-09,Day,https://rekt.news/certik-kraken-rekt,Out of scope,Borderline,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0798,Loopring,DeFiLlama Hacks Dataset,2024-06-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0799,Uwulend,Rekt News Leaderboard,2024-06-10,Day,https://rekt.news/uwulend-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0800,UwU Lend,DeFiLlama Hacks Dataset,2024-06-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0801,JokInTheBox,DeFiLlama Hacks Dataset,2024-06-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0802,YOLO Games,DeFiLlama Hacks Dataset,2024-06-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0803,Holograph,DeFiLlama Hacks Dataset,2024-06-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0804,AutoChain Global,DeFiLlama Hacks Dataset,2024-06-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0805,WIFCOIN,DeFiLlama Hacks Dataset,2024-06-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0806,OKX NFT Aggregator,DeFiLlama Hacks Dataset,2024-06-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0807,APEMAGA,DeFiLlama Hacks Dataset,2024-06-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0808,Bittensor,Rekt News Leaderboard,2024-07-02,Day,https://rekt.news/bittensor-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0809,MintRisesPrices,DeFiLlama Hacks Dataset,2024-07-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0810,DefiPlaza,DeFiLlama Hacks Dataset,2024-07-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0811,OPSEC,DeFiLlama Hacks Dataset,2024-07-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0812,Dough Finance,DeFiLlama Hacks Dataset,2024-07-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0813,CoinStats,DeFiLlama Hacks Dataset,2024-07-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0814,Minterest,DeFiLlama Hacks Dataset,2024-07-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0815,LiFi/Jumper,Rekt News Leaderboard,2024-07-16,Day,https://rekt.news/lifi-jumper-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0816,LiFi Finance,DeFiLlama Hacks Dataset,2024-07-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-223
+RAW-0817,WazirX,Rekt News Leaderboard,2024-07-18,Day,https://rekt.news/wazirx-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0818,WazirX: India,DeFiLlama Hacks Dataset,2024-07-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0819,Rho Market,Rekt News Leaderboard,2024-07-19,Day,https://rekt.news/rho-market-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0820,Rho Markets,DeFiLlama Hacks Dataset,2024-07-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0821,ETHTrustFund,Rekt News Leaderboard,2024-07-20,Day,https://rekt.news/ethtrustfund-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0822,UtopiaSphere,DeFiLlama Hacks Dataset,2024-07-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0823,dYdX V3,DeFiLlama Hacks Dataset,2024-07-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0824,Spectra Finance,DeFiLlama Hacks Dataset,2024-07-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0825,Solrise Finance,DeFiLlama Hacks Dataset,2024-07-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0826,Astroport,Rekt News Leaderboard,2024-07-30,Day,https://rekt.news/astroport-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0827,Monoswap,DeFiLlama Hacks Dataset,2024-07-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0828,Terra 2.0,DeFiLlama Hacks Dataset,2024-07-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0829,Convergence,DeFiLlama Hacks Dataset,2024-08-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0830,Ronin Network II,Rekt News Leaderboard,2024-08-07,Day,https://rekt.news/roninnetwork-rektII,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-0831,Nexera,DeFiLlama Hacks Dataset,2024-08-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0832,iVest,DeFiLlama Hacks Dataset,2024-08-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0833,PolyNetwork,DeFiLlama Hacks Dataset,2024-08-12,Day,https://defillama.com/hacks,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-0834,Vowcurrency,DeFiLlama Hacks Dataset,2024-08-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0835,Zenterest,DeFiLlama Hacks Dataset,2024-08-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0836,Whale Hunter&#x27;s Payday,Rekt News Leaderboard,2024-08-20,Day,https://rekt.news/whale-hunters-payday,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0837,Pythia,DeFiLlama Hacks Dataset,2024-09-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0838,Penpie,Rekt News Leaderboard,2024-09-03,Day,https://rekt.news/penpie-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0839,Indodax,Rekt News Leaderboard,2024-09-10,Day,https://rekt.news/indodax-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0840,Caterpillar Coin,DeFiLlama Hacks Dataset,2024-09-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0841,Omnipus,DeFiLlama Hacks Dataset,2024-09-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0842,OTSea,DeFiLlama Hacks Dataset,2024-09-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0843,DeltaPrime,Rekt News Leaderboard,2024-09-15,Day,https://rekt.news/deltaprime-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0844,WXETA,DeFiLlama Hacks Dataset,2024-09-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0845,Rivus DAO,DeFiLlama Hacks Dataset,2024-09-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0846,BingX,Rekt News Leaderboard,2024-09-19,Day,https://rekt.news/bingx-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0847,Banana Gun,Rekt News Leaderboard,2024-09-19,Day,https://rekt.news/bananagun-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0848,Shezmu,Rekt News Leaderboard,2024-09-20,Day,https://rekt.news/shezmu-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0849,OcelotDex,DeFiLlama Hacks Dataset,2024-09-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0850,DOGGO,DeFiLlama Hacks Dataset,2024-09-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0851,Onyx Protocol II,Rekt News Leaderboard,2024-09-25,Day,https://rekt.news/onyx-protocol-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0852,Bedrock,Rekt News Leaderboard,2024-09-25,Day,https://rekt.news/bedrock-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0853,Truflation,DeFiLlama Hacks Dataset,2024-09-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0854,Onyx V2,DeFiLlama Hacks Dataset,2024-09-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0855,uniBTC,DeFiLlama Hacks Dataset,2024-09-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0856,ReHold,DeFiLlama Hacks Dataset,2024-09-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0857,FireToken,DeFiLlama Hacks Dataset,2024-10-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0858,EigenLayer,DeFiLlama Hacks Dataset,2024-10-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0859,Kalax,DeFiLlama Hacks Dataset,2024-10-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0860,LeadBlock's Morpho Blue Market,DeFiLlama Hacks Dataset,2024-10-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0861,Radiant Capital II,Rekt News Leaderboard,2024-10-16,Day,https://rekt.news/radiant-capital-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0862,Tapioca DAO,Rekt News Leaderboard,2024-10-18,Day,https://rekt.news/tapioca-dao-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0863,Erc20transfer,DeFiLlama Hacks Dataset,2024-10-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0864,Vista Finance,DeFiLlama Hacks Dataset,2024-10-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0865,Cryptobottle,DeFiLlama Hacks Dataset,2024-10-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0866,Ramses Exchange,DeFiLlama Hacks Dataset,2024-10-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0867,US Government Crypto Wallet,DeFiLlama Hacks Dataset,2024-10-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0868,AARK (Aark Digital),DeFiLlama Hacks Dataset,2024-10-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0869,Base Lending,DeFiLlama Hacks Dataset,2024-10-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0870,BUBAI,DeFiLlama Hacks Dataset,2024-10-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0871,SUNRAY·FINANCE,DeFiLlama Hacks Dataset,2024-10-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0872,Shoebill Finance,DeFiLlama Hacks Dataset,2024-10-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0873,M2 Exchange,Rekt News Leaderboard,2024-10-31,Day,https://rekt.news/m2-exchange-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0874,1inch Swap,DeFiLlama Hacks Dataset,2024-10-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0875,MetaWin,DeFiLlama Hacks Dataset,2024-11-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0876,RPP,DeFiLlama Hacks Dataset,2024-11-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0877,VRug,DeFiLlama Hacks Dataset,2024-11-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0878,ChiSale,DeFiLlama Hacks Dataset,2024-11-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0879,CoW,DeFiLlama Hacks Dataset,2024-11-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0880,CoinPoker,DeFiLlama Hacks Dataset,2024-11-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0881,X319,DeFiLlama Hacks Dataset,2024-11-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0882,BGM,DeFiLlama Hacks Dataset,2024-11-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0883,DeltaPrime II,Rekt News Leaderboard,2024-11-11,Day,https://rekt.news/deltaprime-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0884,zkFinance,DeFiLlama Hacks Dataset,2024-11-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0885,vETH,DeFiLlama Hacks Dataset,2024-11-14,Day,https://defillama.com/hacks,Borderline,Borderline,Out of scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-0886,ThalaSwap,DeFiLlama Hacks Dataset,2024-11-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0887,Polter Finance,Rekt News Leaderboard,2024-11-16,Day,https://rekt.news/polter-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0888,DEXX,DeFiLlama Hacks Dataset,2024-11-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0889,MFT,DeFiLlama Hacks Dataset,2024-11-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0890,MainnetSettler,DeFiLlama Hacks Dataset,2024-11-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0891,Matez,DeFiLlama Hacks Dataset,2024-11-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0892,AK1111,DeFiLlama Hacks Dataset,2024-11-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0893,Proxy_b7e1,DeFiLlama Hacks Dataset,2024-11-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0894,NFTG,DeFiLlama Hacks Dataset,2024-11-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0895,XT Exchange,DeFiLlama Hacks Dataset,2024-11-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0896,Clipper,DeFiLlama Hacks Dataset,2024-12-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0897,Spectral Labs,DeFiLlama Hacks Dataset,2024-12-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0898,BYC Token,DeFiLlama Hacks Dataset,2024-12-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0899,Vestra DAO,DeFiLlama Hacks Dataset,2024-12-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0900,MAAT Protocol,DeFiLlama Hacks Dataset,2024-12-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0901,Clober Dex,Rekt News Leaderboard,2024-12-10,Day,https://rekt.news/cloberdex-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0902,LABUBU Token,DeFiLlama Hacks Dataset,2024-12-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0903,Clober Liquidity Vault,DeFiLlama Hacks Dataset,2024-12-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0904,BNBS,DeFiLlama Hacks Dataset,2024-12-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0905,JHY Token,DeFiLlama Hacks Dataset,2024-12-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0906,BTC24H,DeFiLlama Hacks Dataset,2024-12-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0907,GemPad,Rekt News Leaderboard,2024-12-17,Day,https://rekt.news/gempad-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0908,HarryPotterObamaSonic10Inu,DeFiLlama Hacks Dataset,2024-12-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0909,SlurpyCoin,DeFiLlama Hacks Dataset,2024-12-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0910,Bizness,DeFiLlama Hacks Dataset,2024-12-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0911,Fegex,DeFiLlama Hacks Dataset,2024-12-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-130
+RAW-0912,NoOnes,DeFiLlama Hacks Dataset,2025-01-01,Day,https://defillama.com/hacks,Out of scope,Borderline,Out of scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-0913,MoonHacker,DeFiLlama Hacks Dataset,2025-01-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0914,Sorra Finance,DeFiLlama Hacks Dataset,2025-01-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0915,Mosca,DeFiLlama Hacks Dataset,2025-01-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0916,IPC AI,DeFiLlama Hacks Dataset,2025-01-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0917,Moby Trade,Rekt News Leaderboard,2025-01-08,Day,https://rekt.news/mobytrade-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0918,Moby,DeFiLlama Hacks Dataset,2025-01-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0919,Unilend V2,DeFiLlama Hacks Dataset,2025-01-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0920,Mosca2,DeFiLlama Hacks Dataset,2025-01-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0921,The Idols NFT,Rekt News Leaderboard,2025-01-14,Day,https://rekt.news/theidolsnft-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0922,The Idols,DeFiLlama Hacks Dataset,2025-01-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0923,Phemex,Rekt News Leaderboard,2025-01-23,Day,https://rekt.news/phemex-rekt,In scope,Borderline,In scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-0924,DogWifTools,DeFiLlama Hacks Dataset,2025-01-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0925,Sirio Finance,DeFiLlama Hacks Dataset,2025-02-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0926,Ionic Money,Rekt News Leaderboard,2025-02-04,Day,https://rekt.news/ionic-money-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0927,Ionic Protocol,DeFiLlama Hacks Dataset,2025-02-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0928,zkLend,Rekt News Leaderboard,2025-02-11,Day,https://rekt.news/zklend-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0929,Cardex,DeFiLlama Hacks Dataset,2025-02-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0930,ByBit,Rekt News Leaderboard,2025-02-21,Day,https://rekt.news/bybit-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0931,IoTeX,Rekt News Leaderboard,2025-02-21,Day,https://rekt.news/iotex-rekt,Borderline,Out of scope,Out of scope,Retained,Became a candidate event
+RAW-0932,StepHeroNFTs,DeFiLlama Hacks Dataset,2025-02-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0933,Unverified_35bc,DeFiLlama Hacks Dataset,2025-02-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0934,Zero To Lend,Rekt News Leaderboard,2025-02-23,Day,https://rekt.news/zero-to-lend,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0935,Wemix,DeFiLlama Hacks Dataset,2025-02-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0936,Hegic(old contract),DeFiLlama Hacks Dataset,2025-03-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0937,Zoth ZeUSD,DeFiLlama Hacks Dataset,2025-03-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0938,1Inch,Rekt News Leaderboard,2025-03-05,Day,https://rekt.news/1inch-rekt,Out of scope,In scope,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0939,Pond.fun,DeFiLlama Hacks Dataset,2025-03-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0940,Berally,DeFiLlama Hacks Dataset,2025-03-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0941,WebKeyDAO,DeFiLlama Hacks Dataset,2025-03-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0942,four.meme,DeFiLlama Hacks Dataset,2025-03-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0943,Voltage V3,DeFiLlama Hacks Dataset,2025-03-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0944,BBXToken,DeFiLlama Hacks Dataset,2025-03-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0945,Zoth,Rekt News Leaderboard,2025-03-21,Day,https://rekt.news/zoth-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0946,Abracadabra II,Rekt News Leaderboard,2025-03-25,Day,https://rekt.news/abracadabra-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0947,Abracadabra Spell,DeFiLlama Hacks Dataset,2025-03-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0948,Alkimiya,DeFiLlama Hacks Dataset,2025-03-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0949,SIR Trading,Rekt News Leaderboard,2025-03-30,Day,https://rekt.news/sirtrading-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0950,SIR,DeFiLlama Hacks Dataset,2025-03-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0951,Drift Protocol,Rekt News Leaderboard,2025-04-01,Day,https://rekt.news/drift-protocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0952,Zapper,DeFiLlama Hacks Dataset,2025-04-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0953,UPCX,DeFiLlama Hacks Dataset,2025-04-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0954,AIRWA,DeFiLlama Hacks Dataset,2025-04-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0955,Tenderize V2,DeFiLlama Hacks Dataset,2025-04-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0956,KiloEx,Rekt News Leaderboard,2025-04-14,Day,https://rekt.news/kiloex-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0957,ZKsync,DeFiLlama Hacks Dataset,2025-04-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0958,R0AR,DeFiLlama Hacks Dataset,2025-04-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0959,Numa,DeFiLlama Hacks Dataset,2025-04-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0960,Bitget,DeFiLlama Hacks Dataset,2025-04-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0961,Bitcoin Mission,DeFiLlama Hacks Dataset,2025-04-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0962,ACB,DeFiLlama Hacks Dataset,2025-04-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0963,Loopscale,Rekt News Leaderboard,2025-04-26,Day,https://rekt.news/loopscale-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0964,Term Finance,DeFiLlama Hacks Dataset,2025-04-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0965,QuantMaster,DeFiLlama Hacks Dataset,2025-04-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0966,Aventa,DeFiLlama Hacks Dataset,2025-04-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0967,BitoPro,DeFiLlama Hacks Dataset,2025-05-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0968,LND,DeFiLlama Hacks Dataset,2025-05-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0969,MobiusDAO,Rekt News Leaderboard,2025-05-11,Day,https://rekt.news/mobiusdao-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0970,Mobius Token,DeFiLlama Hacks Dataset,2025-05-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0971,Zunami Protocol II,Rekt News Leaderboard,2025-05-14,Day,https://rekt.news/zunami-protocol-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0972,Demex,DeFiLlama Hacks Dataset,2025-05-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0973,IRYS AI,DeFiLlama Hacks Dataset,2025-05-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0974,Cetus,Rekt News Leaderboard,2025-05-22,Day,https://rekt.news/cetus-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0975,Cetus CLMM,DeFiLlama Hacks Dataset,2025-05-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0976,Dexodus Finance,DeFiLlama Hacks Dataset,2025-05-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0977,Usual USD0,DeFiLlama Hacks Dataset,2025-05-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0978,Cork Protocol,Rekt News Leaderboard,2025-05-28,Day,https://rekt.news/cork-protocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0979,Cork V1,DeFiLlama Hacks Dataset,2025-05-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0980,Force Bridge,Rekt News Leaderboard,2025-06-01,Day,https://rekt.news/force-bridge-rekt,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-0981,AlexLab II,Rekt News Leaderboard,2025-06-06,Day,https://rekt.news/alexlab-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0982,ALEX,DeFiLlama Hacks Dataset,2025-06-06,Day,https://defillama.com/hacks,In scope,In scope,Borderline,Retained,Became a candidate event
+RAW-0983,ForceBridge,DeFiLlama Hacks Dataset,2025-06-06,Day,https://defillama.com/hacks,Borderline,In scope,In scope,Retained,Duplicate of report RAW-0980
+RAW-0984,FixedTokenBSwap,DeFiLlama Hacks Dataset,2025-06-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0985,Meta Pool,DeFiLlama Hacks Dataset,2025-06-17,Day,https://defillama.com/hacks,Out of scope,Borderline,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-0986,Nobitex,DeFiLlama Hacks Dataset,2025-06-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0987,Bankroll Network,DeFiLlama Hacks Dataset,2025-06-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0988,Hacken,Rekt News Leaderboard,2025-06-20,Day,https://rekt.news/hacken-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0989,Hacken Token,DeFiLlama Hacks Dataset,2025-06-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0990,ResupplyFi,Rekt News Leaderboard,2025-06-25,Day,https://rekt.news/resupplyfi-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0991,Resupply,DeFiLlama Hacks Dataset,2025-06-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0992,Silo Finance,DeFiLlama Hacks Dataset,2025-06-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0993,Future Protocol,DeFiLlama Hacks Dataset,2025-07-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0994,RANT,DeFiLlama Hacks Dataset,2025-07-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0995,BonkDAO,Rekt News Leaderboard,2025-07-06,Day,https://rekt.news/bonkdao-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0996,Summer Finance,Rekt News Leaderboard,2025-07-06,Day,https://rekt.news/summer-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0997,GMX,Rekt News Leaderboard,2025-07-09,Day,https://rekt.news/gmx-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0998,Texture,DeFiLlama Hacks Dataset,2025-07-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-0999,ZKSwap,DeFiLlama Hacks Dataset,2025-07-09,Day,https://defillama.com/hacks,Out of scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-1000,Kinto Bridge,DeFiLlama Hacks Dataset,2025-07-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1001,BigONE,Rekt News Leaderboard,2025-07-15,Day,https://rekt.news/bigone-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1002,ArcadiaFi,Rekt News Leaderboard,2025-07-15,Day,https://rekt.news/arcadiafi-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1003,Arcadia V2,DeFiLlama Hacks Dataset,2025-07-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1004,CoinDCX,Rekt News Leaderboard,2025-07-18,Day,https://rekt.news/coindcx-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1005,Stepp2p,DeFiLlama Hacks Dataset,2025-07-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1006,Woo X,Rekt News Leaderboard,2025-07-24,Day,https://rekt.news/woox-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1007,SuperRare,DeFiLlama Hacks Dataset,2025-07-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1008,Credix,Rekt News Leaderboard,2025-08-04,Day,https://rekt.news/credix-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1009,numa.,DeFiLlama Hacks Dataset,2025-08-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1010,Odin.Fun,Rekt News Leaderboard,2025-08-12,Day,https://rekt.news/odin-fun-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1011,Drained By Design,Rekt News Leaderboard,2025-08-13,Day,https://rekt.news/drained-by-design,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1012,Grizzifi,DeFiLlama Hacks Dataset,2025-08-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1013,BTCTurk,Rekt News Leaderboard,2025-08-14,Day,https://rekt.news/btcturk-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1014,Panoptic V1.1,DeFiLlama Hacks Dataset,2025-08-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1015,BetterBank,Rekt News Leaderboard,2025-08-26,Day,https://rekt.news/betterbank-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1016,Cozy V2,DeFiLlama Hacks Dataset,2025-08-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1017,Bunni,Rekt News Leaderboard,2025-09-01,Day,https://rekt.news/bunni-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1018,OlaXBT,DeFiLlama Hacks Dataset,2025-09-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1019,Bunni V2,DeFiLlama Hacks Dataset,2025-09-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1020,Swissborg,Rekt News Leaderboard,2025-09-08,Day,https://rekt.news/swissborg-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1021,Nemo Yield Trading,DeFiLlama Hacks Dataset,2025-09-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1022,Evoq Finance,DeFiLlama Hacks Dataset,2025-09-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1023,Shibarium,Rekt News Leaderboard,2025-09-12,Day,https://rekt.news/shibarium-rekt,Borderline,Out of scope,Borderline,Retained,Became a candidate event
+RAW-1024,Kame Aggregator,DeFiLlama Hacks Dataset,2025-09-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1025,Yala,DeFiLlama Hacks Dataset,2025-09-14,Day,https://defillama.com/hacks,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1026,New Gold Protocol,Rekt News Leaderboard,2025-09-17,Day,https://rekt.news/newgold-protocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1027,UXLink,Rekt News Leaderboard,2025-09-22,Day,https://rekt.news/uxlink-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1028,Seedify,DeFiLlama Hacks Dataset,2025-09-23,Day,https://defillama.com/hacks,Borderline,Out of scope,Out of scope,Retained,Became a candidate event
+RAW-1029,Corepound,DeFiLlama Hacks Dataset,2025-09-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1030,SBI Crypto,Rekt News Leaderboard,2025-09-24,Day,https://rekt.news/sbi-crypto-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1031,GriffinAI,Rekt News Leaderboard,2025-09-24,Day,https://rekt.news/griffinai-rekt,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1032,HyperVault,DeFiLlama Hacks Dataset,2025-09-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1033,Hyperdrive HL Lending,DeFiLlama Hacks Dataset,2025-09-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1034,dTRINITY,DeFiLlama Hacks Dataset,2025-09-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1035,Abracadabra III,Rekt News Leaderboard,2025-10-04,Day,https://rekt.news/abracadabra-rekt3,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1036,TokenHolder,DeFiLlama Hacks Dataset,2025-10-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1037,Astera.fi,DeFiLlama Hacks Dataset,2025-10-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1038,Typus Perp,DeFiLlama Hacks Dataset,2025-10-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1039,Astra Nova,DeFiLlama Hacks Dataset,2025-10-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1040,DoodiPals,DeFiLlama Hacks Dataset,2025-10-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1041,402bridge,DeFiLlama Hacks Dataset,2025-10-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-253
+RAW-1042,Garden,DeFiLlama Hacks Dataset,2025-10-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-248
+RAW-1043,Balancer II,Rekt News Leaderboard,2025-11-03,Day,https://rekt.news/balancer-rekt2,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1044,DIMO,DeFiLlama Hacks Dataset,2025-11-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-250
+RAW-1045,DRLVaultV3,DeFiLlama Hacks Dataset,2025-11-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1046,Impermax V3,DeFiLlama Hacks Dataset,2025-11-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1047,GANA Payment,Rekt News Leaderboard,2025-11-20,Day,https://rekt.news/gana-payment-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1048,Dexmax AI,DeFiLlama Hacks Dataset,2025-11-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1049,Aerodrome V1,DeFiLlama Hacks Dataset,2025-11-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1050,Raga Finance,DeFiLlama Hacks Dataset,2025-11-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1051,Port3 Network,DeFiLlama Hacks Dataset,2025-11-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-134
+RAW-1052,Agentic FoF,DeFiLlama Hacks Dataset,2025-11-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1053,Yearn III,Rekt News Leaderboard,2025-11-30,Day,https://rekt.news/yearn-rekt3,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1054,Yearn Ether,DeFiLlama Hacks Dataset,2025-11-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1055,Goldfinch,DeFiLlama Hacks Dataset,2025-12-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1056,USPD,Rekt News Leaderboard,2025-12-04,Day,https://rekt.news/uspd-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1057,US Permissionless Dollar,DeFiLlama Hacks Dataset,2025-12-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1058,0G Labs,DeFiLlama Hacks Dataset,2025-12-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1059,Aevo,Rekt News Leaderboard,2025-12-12,Day,https://rekt.news/aevo-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1060,ZEROBASE,DeFiLlama Hacks Dataset,2025-12-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1061,Ribbon,DeFiLlama Hacks Dataset,2025-12-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1062,Mars Perps,DeFiLlama Hacks Dataset,2025-12-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1063,Yearn IV,Rekt News Leaderboard,2025-12-16,Day,https://rekt.news/yearn-rekt4,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1064,FutureSwap,DeFiLlama Hacks Dataset,2025-12-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1065,Trust Wallet Wallet,DeFiLlama Hacks Dataset,2025-12-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1066,Flow,DeFiLlama Hacks Dataset,2025-12-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1067,MSCST,DeFiLlama Hacks Dataset,2025-12-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1068,Unleash Protocol,DeFiLlama Hacks Dataset,2025-12-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1069,PRXVT,DeFiLlama Hacks Dataset,2026-01-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1070,TMXTribe,Rekt News Leaderboard,2026-01-05,Day,https://rekt.news/tmztribe-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1071,USDGambit and TLP,DeFiLlama Hacks Dataset,2026-01-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1072,TMX TRIBE,DeFiLlama Hacks Dataset,2026-01-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1073,Fusion by IPOR,DeFiLlama Hacks Dataset,2026-01-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1074,Polycule,DeFiLlama Hacks Dataset,2026-01-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1075,Truebit,Rekt News Leaderboard,2026-01-08,Day,https://rekt.news/truebit-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1076,YO Protocol,DeFiLlama Hacks Dataset,2026-01-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1077,Meteora DAMM V2,DeFiLlama Hacks Dataset,2026-01-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1078,Makina,Rekt News Leaderboard,2026-01-20,Day,https://rekt.news/makina-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1079,SynapLogic,DeFiLlama Hacks Dataset,2026-01-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1080,Saga,Rekt News Leaderboard,2026-01-21,Day,https://rekt.news/saga-rekt,In scope,In scope,Borderline,Retained,Became a candidate event
+RAW-1081,Aperture LM,DeFiLlama Hacks Dataset,2026-01-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1082,Matcha,DeFiLlama Hacks Dataset,2026-01-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1083,PGNLZ,DeFiLlama Hacks Dataset,2026-01-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1084,Revert Lend,DeFiLlama Hacks Dataset,2026-01-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1085,Step Finance,Rekt News Leaderboard,2026-01-31,Day,https://rekt.news/step-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1086,CrossCurve,DeFiLlama Hacks Dataset,2026-02-01,Day,https://defillama.com/hacks,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-1087,Moonwell,Rekt News Leaderboard,2026-02-15,Day,https://rekt.news/moonwell-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1088,Velar Perps,DeFiLlama Hacks Dataset,2026-02-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1089,Veil Cash,DeFiLlama Hacks Dataset,2026-02-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1090,Yieldblox,Rekt News Leaderboard,2026-02-22,Day,https://rekt.news/yieldblox-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1091,Blend Pools V2,DeFiLlama Hacks Dataset,2026-02-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1092,LAXO,DeFiLlama Hacks Dataset,2026-02-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1093,DGLD,DeFiLlama Hacks Dataset,2026-02-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-160
+RAW-1094,Ploutos Money,DeFiLlama Hacks Dataset,2026-02-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1095,Wise Lending V2,DeFiLlama Hacks Dataset,2026-02-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1096,Curve LlamaLend,DeFiLlama Hacks Dataset,2026-03-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1097,FOOM Cash,DeFiLlama Hacks Dataset,2026-03-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1098,Solv,Rekt News Leaderboard,2026-03-05,Day,https://rekt.news/solv-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1099,SolvBTC,DeFiLlama Hacks Dataset,2026-03-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1100,Molt EVM,DeFiLlama Hacks Dataset,2026-03-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1101,Gondi V3,DeFiLlama Hacks Dataset,2026-03-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1102,Aave,Rekt News Leaderboard,2026-03-10,Day,https://rekt.news/aave-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1103,Movie Token,DeFiLlama Hacks Dataset,2026-03-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1104,DBXen,DeFiLlama Hacks Dataset,2026-03-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1105,BONK Fun,DeFiLlama Hacks Dataset,2026-03-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1106,Stake DAO,DeFiLlama Hacks Dataset,2026-03-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1107,AM,DeFiLlama Hacks Dataset,2026-03-12,Day,https://defillama.com/hacks,Out of scope,Borderline,Out of scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-1108,Aave V3,DeFiLlama Hacks Dataset,2026-03-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1109,Goose Finance,DeFiLlama Hacks Dataset,2026-03-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1110,Venus Protocol IV,Rekt News Leaderboard,2026-03-15,Day,https://rekt.news/venus-protocol-rekt4,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1111,Venus Core Pool,DeFiLlama Hacks Dataset,2026-03-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1112,CheckoutPool,DeFiLlama Hacks Dataset,2026-03-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1113,dTRINITY dLEND,DeFiLlama Hacks Dataset,2026-03-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1114,Neutrl,DeFiLlama Hacks Dataset,2026-03-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1115,Resolv USR,DeFiLlama Hacks Dataset,2026-03-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1116,Resolv Labs,Rekt News Leaderboard,2026-03-22,Day,https://rekt.news/resolv-labs-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1117,Cyrus Finance,DeFiLlama Hacks Dataset,2026-03-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1118,BCE,DeFiLlama Hacks Dataset,2026-03-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1119,TUR Staking,DeFiLlama Hacks Dataset,2026-03-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1120,VTSwapHook,DeFiLlama Hacks Dataset,2026-03-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1121,GoonFi,DeFiLlama Hacks Dataset,2026-03-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1122,WhaleBit,DeFiLlama Hacks Dataset,2026-03-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1123,LML/USDT staking protocol,DeFiLlama Hacks Dataset,2026-03-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1124,Silo V2,DeFiLlama Hacks Dataset,2026-04-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1125,BSC TMM/USDT,DeFiLlama Hacks Dataset,2026-04-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1126,Denaria,DeFiLlama Hacks Dataset,2026-04-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1127,SquidMulticall,DeFiLlama Hacks Dataset,2026-04-07,Day,https://defillama.com/hacks,Borderline,Out of scope,Out of scope,Retained,Became a candidate event
+RAW-1128,Aethir,DeFiLlama Hacks Dataset,2026-04-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-161
+RAW-1129,SubQuery Network,DeFiLlama Hacks Dataset,2026-04-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1130,Hyperbridge,Rekt News Leaderboard,2026-04-13,Day,https://rekt.news/hyperbridge-rekt,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-1131,MONA,DeFiLlama Hacks Dataset,2026-04-13,Day,https://defillama.com/hacks,Out of scope,Borderline,Out of scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-1132,Dango,DeFiLlama Hacks Dataset,2026-04-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1133,Zerion Wallet,DeFiLlama Hacks Dataset,2026-04-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1134,CoW Swap,DeFiLlama Hacks Dataset,2026-04-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1135,Rhea Finance,Rekt News Leaderboard,2026-04-16,Day,https://rekt.news/rhea-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1136,Rhea Lend,DeFiLlama Hacks Dataset,2026-04-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1137,Grinex,DeFiLlama Hacks Dataset,2026-04-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1138,KelpDao,Rekt News Leaderboard,2026-04-18,Day,https://rekt.news/kelpdao-rekt,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1139,Kelp,DeFiLlama Hacks Dataset,2026-04-18,Day,https://defillama.com/hacks,Borderline,In scope,In scope,Retained,Duplicate of report RAW-1138
+RAW-1140,Custom sAVAX Rebalancer,DeFiLlama Hacks Dataset,2026-04-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1141,Thetanuts Finance,DeFiLlama Hacks Dataset,2026-04-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1142,Juicebox V3,DeFiLlama Hacks Dataset,2026-04-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1143,Volo,Rekt News Leaderboard,2026-04-21,Day,https://rekt.news/volo-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1144,Volo Vault,DeFiLlama Hacks Dataset,2026-04-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1145,Kipseli,DeFiLlama Hacks Dataset,2026-04-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1146,Giddy,DeFiLlama Hacks Dataset,2026-04-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1147,Purrlend,DeFiLlama Hacks Dataset,2026-04-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1148,Scallop Lend,DeFiLlama Hacks Dataset,2026-04-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1149,Litecoin,DeFiLlama Hacks Dataset,2026-04-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1150,ZetaChain,DeFiLlama Hacks Dataset,2026-04-27,Day,https://defillama.com/hacks,Borderline,Borderline,Out of scope,Retained,Became a candidate event
+RAW-1151,Singularity Finance,DeFiLlama Hacks Dataset,2026-04-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1152,Quant,DeFiLlama Hacks Dataset,2026-04-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1153,YieldCore,DeFiLlama Hacks Dataset,2026-04-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1154,JUDAO,DeFiLlama Hacks Dataset,2026-04-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1155,Aftermath Perps,DeFiLlama Hacks Dataset,2026-04-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1156,Syndicate,DeFiLlama Hacks Dataset,2026-04-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-249
+RAW-1157,Sweat Foundation,DeFiLlama Hacks Dataset,2026-04-29,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1158,Wasabi Protocol,Rekt News Leaderboard,2026-04-30,Day,https://rekt.news/wasabi-protocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1159,Wasabi Perps,DeFiLlama Hacks Dataset,2026-04-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1160,Sharwa.Finance,DeFiLlama Hacks Dataset,2026-05-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1161,Bisq,DeFiLlama Hacks Dataset,2026-05-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1162,SmartCredit,DeFiLlama Hacks Dataset,2026-05-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1163,SquidRouterModule,DeFiLlama Hacks Dataset,2026-05-04,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1164,Ekubo,DeFiLlama Hacks Dataset,2026-05-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1165,TrustedVolumes,Rekt News Leaderboard,2026-05-07,Day,https://rekt.news/trustedvolumes-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1166,Renegade,DeFiLlama Hacks Dataset,2026-05-10,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1167,TAC,SlowMist Hacked (Bridge Category),2026-05-11,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1168,TAC Protocol,DeFiLlama Hacks Dataset,2026-05-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Duplicate of report RAW-1167
+RAW-1169,Huma Finance V2,DeFiLlama Hacks Dataset,2026-05-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1170,INK Finance,DeFiLlama Hacks Dataset,2026-05-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1171,Aurellion,DeFiLlama Hacks Dataset,2026-05-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1172,IEXCBP,DeFiLlama Hacks Dataset,2026-05-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1173,BoostHook,DeFiLlama Hacks Dataset,2026-05-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1174,SQ Protocol,DeFiLlama Hacks Dataset,2026-05-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1175,Transit Finance,SlowMist Hacked (Bridge Category),2026-05-13,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1176,ShapeShift FOX Colony,DeFiLlama Hacks Dataset,2026-05-13,Day,https://defillama.com/hacks,Borderline,Out of scope,Out of scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-1177,Adshares Bridge,SlowMist Hacked (Bridge Category),2026-05-15,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1178,THORChain III,Rekt News Leaderboard,2026-05-15,Day,https://rekt.news/thorchain-rekt3,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1179,Adshares,DeFiLlama Hacks Dataset,2026-05-16,Day,https://defillama.com/hacks,In scope,Out of scope,Borderline,Retained,Duplicate of report RAW-1177
+RAW-1180,MetaSea,DeFiLlama Hacks Dataset,2026-05-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1181,SEA Token,DeFiLlama Hacks Dataset,2026-05-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1182,Verus-Ethereum Bridge,SlowMist Hacked (Bridge Category),2026-05-18,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1183,Echo Bridge,DeFiLlama Hacks Dataset,2026-05-18,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1184,HermesVault,DeFiLlama Hacks Dataset,2026-05-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1185,ElevateFi,DeFiLlama Hacks Dataset,2026-05-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1186,Butter Bridge,SlowMist Hacked (Bridge Category),2026-05-20,Day,https://hacked.slowmist.io/?c=Bridge,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-1187,MAP Protocol,DeFiLlama Hacks Dataset,2026-05-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Borderline,Retained,Duplicate of report RAW-1186
+RAW-1188,Polymarket,DeFiLlama Hacks Dataset,2026-05-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1189,Mure,DeFiLlama Hacks Dataset,2026-05-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1190,StablR,DeFiLlama Hacks Dataset,2026-05-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1191,Fractal Protocol,DeFiLlama Hacks Dataset,2026-05-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1192,New Market Trading,Rekt News Leaderboard,2026-05-25,Day,https://rekt.news/newmarkettrading-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1193,WUSD.fi/Glove,DeFiLlama Hacks Dataset,2026-05-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1194,Bitmor,DeFiLlama Hacks Dataset,2026-05-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1195,SKP,DeFiLlama Hacks Dataset,2026-05-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1196,DxSale,Rekt News Leaderboard,2026-05-27,Day,https://rekt.news/dxsale-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1197,SUPERFORTUNE AI,DeFiLlama Hacks Dataset,2026-05-27,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1198,ONTR,DeFiLlama Hacks Dataset,2026-05-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1199,Alephium Bridge,SlowMist Hacked (Bridge Category),2026-05-30,Day,https://hacked.slowmist.io/?c=Bridge,Borderline,Borderline,Out of scope,Retained,Became a candidate event
+RAW-1200,Gravity Bridge,SlowMist Hacked (Bridge Category),2026-05-30,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1201,AFI Protocol,DeFiLlama Hacks Dataset,2026-05-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1202,Fluid Lending,DeFiLlama Hacks Dataset,2026-05-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1203,AROS,DeFiLlama Hacks Dataset,2026-05-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1204,TesseraDao,Rekt News Leaderboard,2026-06-01,Day,https://rekt.news/tesseradao-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1205,Gnosis Pay,DeFiLlama Hacks Dataset,2026-06-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1206,TSR,DeFiLlama Hacks Dataset,2026-06-01,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1207,GPU.NET,DeFiLlama Hacks Dataset,2026-06-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1208,ATM,DeFiLlama Hacks Dataset,2026-06-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1209,Syscoin,Rekt News Leaderboard,2026-06-07,Day,https://rekt.news/syscoin-rekt,In scope,Borderline,In scope,Retained,Duplicate of report RAW-1211
+RAW-1210,Ambient,DeFiLlama Hacks Dataset,2026-06-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1211,Syscoin Bridge,SlowMist Hacked (Bridge Category),2026-06-08,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1212,Humanity Protocol,Rekt News Leaderboard,2026-06-08,Day,https://rekt.news/humanity-protocol-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1213,Humanity,DeFiLlama Hacks Dataset,2026-06-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1214,Flooring Protocol,DeFiLlama Hacks Dataset,2026-06-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1215,NovaBox,DeFiLlama Hacks Dataset,2026-06-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1216,Asterix,DeFiLlama Hacks Dataset,2026-06-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1217,Token of Power,DeFiLlama Hacks Dataset,2026-06-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1218,Secret Network,SlowMist Hacked (Bridge Category),2026-06-10,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1219,Axelar Secret IBC Bridge,DeFiLlama Hacks Dataset,2026-06-10,Day,https://defillama.com/hacks,Out of scope,Borderline,Borderline,Retained,Duplicate of report RAW-1218
+RAW-1220,Aztec Connect,Rekt News Leaderboard,2026-06-14,Day,https://rekt.news/aztec-connect-rekt,Out of scope,Borderline,Out of scope,Retained,Became a candidate event
+RAW-1221,RetoSwap,DeFiLlama Hacks Dataset,2026-06-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1222,Aztec Bridge,SlowMist Hacked (Bridge Category),2026-06-17,Day,https://hacked.slowmist.io/?c=Bridge,Borderline,Borderline,Out of scope,Retained,Duplicate of report RAW-1220
+RAW-1223,DIP,DeFiLlama Hacks Dataset,2026-06-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1224,Little Boy Plus,DeFiLlama Hacks Dataset,2026-06-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1225,mySwap CL,DeFiLlama Hacks Dataset,2026-06-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1226,JB,DeFiLlama Hacks Dataset,2026-06-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1227,Namada Shielded Pools,DeFiLlama Hacks Dataset,2026-06-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-251
+RAW-1228,LABUBU/OLPC,DeFiLlama Hacks Dataset,2026-06-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1229,JaredFromSubway MEV Bot,DeFiLlama Hacks Dataset,2026-06-20,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1230,Taiko Bridge,SlowMist Hacked (Bridge Category),2026-06-21,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1231,SecondFi,Rekt News Leaderboard,2026-06-21,Day,https://rekt.news/secondfi-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1232,Quicksilver Zone,DeFiLlama Hacks Dataset,2026-06-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1233,Royal.io,DeFiLlama Hacks Dataset,2026-06-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1234,DLMC,DeFiLlama Hacks Dataset,2026-06-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1235,Ocean Protocol,DeFiLlama Hacks Dataset,2026-06-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1236,Lixir Finance,DeFiLlama Hacks Dataset,2026-06-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1237,Polymarket International,DeFiLlama Hacks Dataset,2026-06-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1238,AIDC,DeFiLlama Hacks Dataset,2026-06-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1239,Edel,DeFiLlama Hacks Dataset,2026-06-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1240,Hinkal,DeFiLlama Hacks Dataset,2026-07-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1241,Lazy Summer Protocol,DeFiLlama Hacks Dataset,2026-07-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1242,BFB,DeFiLlama Hacks Dataset,2026-07-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1243,Bonzo Finance,Rekt News Leaderboard,2026-07-11,Day,https://rekt.news/bonzo-finance-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1244,Bonzo Lend,DeFiLlama Hacks Dataset,2026-07-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1245,BlueMove DEX,DeFiLlama Hacks Dataset,2026-07-11,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1246,PHX,DeFiLlama Hacks Dataset,2026-07-12,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1247,Lumi Finance,DeFiLlama Hacks Dataset,2026-07-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1248,Chi Protocol,DeFiLlama Hacks Dataset,2026-07-13,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1249,Drips Network,DeFiLlama Hacks Dataset,2026-07-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1250,BarnBridge,DeFiLlama Hacks Dataset,2026-07-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1251,Ostium,Rekt News Leaderboard,2026-07-15,Day,https://rekt.news/ostium-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1252,TeleSwap,DeFiLlama Hacks Dataset,2026-07-15,Day,https://defillama.com/hacks,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1253,Cascade Liquidity Strategy,DeFiLlama Hacks Dataset,2026-07-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1254,DefiTuna Lending,DeFiLlama Hacks Dataset,2026-07-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1255,CrowdRingCircle,DeFiLlama Hacks Dataset,2026-07-16,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1256,Across,SlowMist Hacked (Bridge Category),2026-07-17,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1257,FlyCow,DeFiLlama Hacks Dataset,2026-07-17,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1258,Allbridge Core,SlowMist Hacked (Bridge Category),2026-07-19,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1259,Wanchain Cardano-BNB Chain Bridge,SlowMist Hacked (Bridge Category),2026-07-21,Day,https://hacked.slowmist.io/?c=Bridge,Borderline,In scope,In scope,Retained,Became a candidate event
+RAW-1260,FlashTrade,DeFiLlama Hacks Dataset,2026-07-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1261,42DAO,DeFiLlama Hacks Dataset,2026-07-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1262,Wanchain,DeFiLlama Hacks Dataset,2026-07-21,Day,https://defillama.com/hacks,Borderline,In scope,In scope,Retained,Duplicate of report RAW-1259
+RAW-1263,AFX Bridge,SlowMist Hacked (Bridge Category),2026-07-22,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1264,AFX Trade,Rekt News Leaderboard,2026-07-22,Day,https://rekt.news/afx-trade-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1265,VerusCoin,Rekt News Leaderboard,2026-07-22,Day,https://rekt.news/veruscoin-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1266,Zilliqa,DeFiLlama Hacks Dataset,2026-07-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Borderline,Retained,Removed in preliminary manual screening: out of scope
+RAW-1267,Verus Ethereum Bridge,SlowMist Hacked (Bridge Category),2026-07-23,Day,https://hacked.slowmist.io/?c=Bridge,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-1268,Solido Cash,DeFiLlama Hacks Dataset,2026-07-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1269,Lien,DeFiLlama Hacks Dataset,2026-07-23,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1270,Triple-A,DeFiLlama Hacks Dataset,2026-07-24,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1271,Bankr,DeFiLlama Hacks Dataset,2026-07-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1272,Projekt,DeFiLlama Hacks Dataset,2026-07-25,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1273,ChainConnect,SlowMist Hacked (Bridge Category),2026-07-26,Day,https://hacked.slowmist.io/?c=Bridge,In scope,In scope,In scope,Retained,Became a candidate event
+RAW-1274,Garden Finance,SlowMist Hacked (Bridge Category),2026-07-26,Day,https://hacked.slowmist.io/?c=Bridge,Out of scope,Borderline,Borderline,Retained,Became a candidate event
+RAW-1275,WEMIX.FI Lend,DeFiLlama Hacks Dataset,2026-07-26,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1276,Crypto DAO,DeFiLlama Hacks Dataset,2026-07-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1277,LULA,DeFiLlama Hacks Dataset,2026-07-28,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1278,Cold Card,Rekt News Leaderboard,2026-07-30,Day,https://rekt.news/coldcard-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1279,Swan Treasury,DeFiLlama Hacks Dataset,2026-07-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1280,Set Protocol,DeFiLlama Hacks Dataset,2026-07-30,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1281,COLDCARD,DeFiLlama Hacks Dataset,2026-07-31,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1282,MOKE,DeFiLlama Hacks Dataset,2026-08-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1283,LOOPSDAO,DeFiLlama Hacks Dataset,2026-08-02,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1284,RISEx,DeFiLlama Hacks Dataset,2026-08-03,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1285,KITE Foundation,DeFiLlama Hacks Dataset,2026-08-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1286,Unistreets,DeFiLlama Hacks Dataset,2026-08-05,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1287,Panther Protocol,DeFiLlama Hacks Dataset,2026-08-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1288,Hyperliquid Malaysia,DeFiLlama Hacks Dataset,2026-08-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1289,RRWallet,DeFiLlama Hacks Dataset,2026-08-06,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1290,Ravencoin,DeFiLlama Hacks Dataset,2026-08-07,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1291,Atomic Green,DeFiLlama Hacks Dataset,2026-08-08,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1292,Oraichain,DeFiLlama Hacks Dataset,2026-08-08,Day,https://defillama.com/hacks,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-1293,Coreum Bridge,SlowMist Hacked (Bridge Category),2026-08-09,Day,https://hacked.slowmist.io/?c=Bridge,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-1294,Coinsbuy,Rekt News Leaderboard,2026-08-09,Day,https://rekt.news/coinsbuy-rekt,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1295,USM,DeFiLlama Hacks Dataset,2026-08-09,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1296,Harmony,Rekt News Leaderboard,2026-08-12,Day,https://rekt.news/harmony-rekt2,In scope,Borderline,In scope,Retained,Removed in preliminary manual screening: out of scope
+RAW-1297,Bodega Market,DeFiLlama Hacks Dataset,2026-08-14,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1298,Fox Market,DeFiLlama Hacks Dataset,2026-08-15,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1299,Maya Protocol,DeFiLlama Hacks Dataset,2026-08-18,Day,https://defillama.com/hacks,Out of scope,In scope,Borderline,Retained,Became a candidate event
+RAW-1300,BounceBit,DeFiLlama Hacks Dataset,2026-08-19,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,N/A
+RAW-1301,Allbridge,DeFiLlama Hacks Dataset,2026-08-19,Day,https://defillama.com/hacks,In scope,Borderline,In scope,Retained,Became a candidate event
+RAW-1302,MANTRA Chain,DeFiLlama Hacks Dataset,2026-08-21,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-244
+RAW-1303,The Sandbox,DeFiLlama Hacks Dataset,2026-08-22,Day,https://defillama.com/hacks,Out of scope,Out of scope,Out of scope,Excluded,Event found later by the targeted search as CAN-159
